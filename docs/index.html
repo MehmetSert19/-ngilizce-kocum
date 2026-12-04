@@ -3,13 +3,13 @@
 <meta name="theme-color" content="#0B3954">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="İngilizce Koçum">
+<meta name="apple-mobile-web-app-title" content="Dilmaç">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head><body>
-<title>İngilizce Koçum</title>
+<title>Dilmaç</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
@@ -1785,7 +1785,7 @@ function renderNav(cur){
   $('#bottom').replaceChildren(...NAV.map(([id,ic,l])=>h('a',{href:'#'+id,'aria-current':id===top?'page':null},icon(ic),l)));
   const side=[['bugun','home','Bugün'],['kelime','cards','Kelime'],['gramer','puzzle','Gramer'],null,['okuma','book','Okuma'],['dinleme','ear','Dinleme'],['yazma','pen','Yazma'],['konusma','mic','Konuşma'],null,['hatalar','alert','Hata defteri'],['ilerleme','chart','İlerleme'],['yol','map','Yol haritası'],['ayarlar','gear','Ayarlar']];
   let g=0; const groups=['Beceriler','Sen'];
-  $('#side').replaceChildren(h('div',{class:'logo'},icon('coin'),'İngilizce Koçum'),...side.map(x=>x?h('a',{href:'#'+x[0],'aria-current':x[0]===cur?'page':null},icon(x[1]),x[2]):h('div',{class:'grp'},groups[g++])));
+  $('#side').replaceChildren(h('div',{class:'logo'},icon('coin'),'Dilmaç'),...side.map(x=>x?h('a',{href:'#'+x[0],'aria-current':x[0]===cur?'page':null},icon(x[1]),x[2]):h('div',{class:'grp'},groups[g++])));
 }
 function updateStatus(){ /* chips live on Today; nav has no counters */ }
 function route(){

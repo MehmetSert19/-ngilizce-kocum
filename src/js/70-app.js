@@ -169,7 +169,7 @@ function renderNav(cur){
   $('#bottom').replaceChildren(...NAV.map(([id,ic,l])=>h('a',{href:'#'+id,'aria-current':id===top?'page':null},icon(ic),l)));
   const side=[['bugun','home','Bugün'],['kelime','cards','Kelime'],['gramer','puzzle','Gramer'],null,['okuma','book','Okuma'],['dinleme','ear','Dinleme'],['yazma','pen','Yazma'],['konusma','mic','Konuşma'],null,['hatalar','alert','Hata defteri'],['ilerleme','chart','İlerleme'],['yol','map','Yol haritası'],['ayarlar','gear','Ayarlar']];
   let g=0; const groups=['Beceriler','Sen'];
-  $('#side').replaceChildren(h('div',{class:'logo'},icon('coin'),'İngilizce Koçum'),...side.map(x=>x?h('a',{href:'#'+x[0],'aria-current':x[0]===cur?'page':null},icon(x[1]),x[2]):h('div',{class:'grp'},groups[g++])));
+  $('#side').replaceChildren(h('div',{class:'logo'},icon('coin'),'Dilmaç'),...side.map(x=>x?h('a',{href:'#'+x[0],'aria-current':x[0]===cur?'page':null},icon(x[1]),x[2]):h('div',{class:'grp'},groups[g++])));
 }
 function updateStatus(){ /* chips live on Today; nav has no counters */ }
 function route(){

@@ -1,4 +1,4 @@
-# İngilizce Koçum
+# Dilmaç – İngilizce Koçun
 
 Kişisel İngilizce öğretmeni: dört beceride C1 hedefi için günlük 60 dakikalık çalışma sistemi.
 
