@@ -185,7 +185,7 @@ addEventListener('hashchange',route);
   await initStore(); applyTheme();
   await loadWords();
   const [s,t,d]=await Promise.all([use('sample'),use('tts'),use('dictation')]);
-  caps.sample=s; caps.tts=t; caps.dict=d||browserDictation(); setupDictation();
-  route();
+  caps.sample=s; caps.tts=t; caps.dict=d||browserDictation(); setupDictation(); setupTapGloss();
+  route(); tgHintOnce();
   if('serviceWorker' in navigator && !APP.isArtifact && location.protocol==='https:' && typeof PWA_BUILD!=='undefined'){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
 })();

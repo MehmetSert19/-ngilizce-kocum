@@ -204,6 +204,26 @@ details summary{cursor:pointer;font-weight:600}
 .pop{animation:pop .35s ease}
 @keyframes pop{0%{transform:scale(.96);opacity:.4}100%{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.spin,.mic.on,.pop{animation:none}.bar>i{transition:none}}
+/* dokun-çevir */
+.tg-bubble{position:fixed;z-index:60;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(8,30,45,.22);padding:10px 12px;display:flex;flex-direction:column;gap:6px;animation:tgIn .14s ease-out}
+.tg-bubble::after{content:"";position:absolute;left:calc(var(--ax,50%) - 7px);bottom:-7px;width:12px;height:12px;background:var(--surface);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}
+.tg-bubble.below::after{bottom:auto;top:-7px;transform:rotate(225deg)}
+.tg-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tg-top b{font-size:1.02rem}
+.tg-pos{font-size:.76rem;color:var(--muted)}
+.tg-tr{font-weight:700;color:var(--teal);font-size:1rem}
+.tg-note{font-size:.83rem;color:var(--muted)}
+.tg-acts{display:flex;gap:6px;flex-wrap:wrap}
+.tg-mini{min-height:32px;padding:4px 10px;font-size:.8rem;border-radius:9px}
+.tg-mini svg{width:16px;height:16px}
+.tg-under{display:block;margin:4px 0 8px;padding:6px 10px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 9px 9px 0;font-size:.88em;font-weight:500;line-height:1.5;color:var(--fg);text-align:left;white-space:normal;animation:tgIn .14s ease-out}
+button .tg-under,.btn .tg-under{width:100%;margin:6px 0 0;pointer-events:none}
+.tg-under.bad{border-left-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.tg-hint{display:block;font-size:.85em;color:var(--muted);margin-top:2px}
+.tg-under .spin{width:12px;height:12px;vertical-align:-1px}
+@keyframes tgIn{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+@media (pointer:coarse){ #app{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none} #app input,#app textarea{-webkit-user-select:text;user-select:text} }
+@media (prefers-reduced-motion:reduce){ .tg-bubble,.tg-under{animation:none} }
 
 </style>
 <div class="shell"><nav class="side" id="side" aria-label="Bölümler"></nav><main id="app"><p>Yükleniyor…</p></main></div>
@@ -244,7 +264,7 @@ const ICONS = {
   bolt:'<path d="M13 3 5 14h6l-1 7 8-11h-6z"/>',
   play:'<path d="M7 5v14l12-7z"/>', stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',
   vol:'<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 0 1 0 6"/>',
-  check:'<path d="M5 12l5 5 9-10"/>', lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+  check:'<path d="M5 12l5 5 9-10"/>', plus:'<path d="M12 5v14M5 12h14"/>', lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
   chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', alert:'<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/>',
   map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>', gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
   turtle:'<path d="M4 15a8 6 0 0 1 16 0z"/><path d="M20 15h2M6 15l-1 3M18 15l1 3"/>',
@@ -586,6 +606,180 @@ a|exceed|v|aşmak|Demand *exceeded* supply.
 a|implement|v|uygulamak, hayata geçirmek|The company *implemented* a new system.
 a|imply|v|ima etmek|What does the author *imply* in the last paragraph?
 a|obtain|v|elde etmek|You must *obtain* permission first.`;
+
+/* ================= dokun-çevir: her yerde =================
+   Kelimeye dokun  -> üstünde küçük baloncuk: bu cümledeki Türkçe anlamı
+   Uzun bas        -> cümlenin Türkçesi hemen altında açılır/kapanır (butonlarda da çalışır)
+   Metin yer değiştirmez; sadece İngilizce görünen metinde devreye girer. */
+const TG = {bubble:null, cache:null, press:null, swallow:0};
+const TG_SKIP = 'input,textarea,select,[contenteditable],nav,.side,.bottom,.toast,.tg-bubble,.tg-under,[data-notr],[lang=tr]:not(html),svg,code,.ipa,.blank';
+const TG_INTERACTIVE = 'button,a,label,summary,[role=button]:not(.tok)';
+const TR_CH = /[çğışöüÇĞİŞÖÜâî]/;
+const EN_HINT = /\b(the|a|an|is|are|am|was|were|be|been|to|of|and|or|in|on|at|for|from|with|by|you|i|it|its|that|this|these|those|there|have|has|had|do|does|did|will|would|can|could|should|my|your|our|their|what|how|why|when|where|who|not|they|we|he|she|if|but|so|as|about|than|more)\b/i;
+
+function tgLooksEnglish(t){
+  t=String(t||'').trim(); if(!/[A-Za-z]{2}/.test(t) || TR_CH.test(t)) return false;
+  const ws=t.match(/[A-Za-z']+/g)||[];
+  if (ws.length>=3) return EN_HINT.test(t);
+  return ws.length>0 && ws.every(w=>WMAP.has(slug(w)) || EN_HINT.test(w));
+}
+function tgCacheGet(k){ if(!TG.cache) TG.cache=lsGet('tgc')||{}; return TG.cache[k]; }
+function tgCacheSet(k,v){ if(!TG.cache) TG.cache=lsGet('tgc')||{}; TG.cache[k]=v; const ks=Object.keys(TG.cache); if(ks.length>400) ks.slice(0,ks.length-400).forEach(x=>delete TG.cache[x]); lsSet('tgc',TG.cache); }
+
+function tgCaret(x,y){
+  try{
+    if (document.caretPositionFromPoint){ const p=document.caretPositionFromPoint(x,y); if(p) return {node:p.offsetNode, off:p.offset}; }
+    if (document.caretRangeFromPoint){ const r=document.caretRangeFromPoint(x,y); if(r) return {node:r.startContainer, off:r.startOffset}; }
+  }catch(e){}
+  return null;
+}
+/* the English word under a screen point, or null */
+function tgWordAt(x,y){
+  const c=tgCaret(x,y); if(!c||!c.node||c.node.nodeType!==3) return null;
+  const node=c.node, txt=node.data, par=node.parentElement; if(!par||par.closest(TG_SKIP)) return null;
+  let a=Math.min(c.off,txt.length), b=a; const isW=ch=>/[A-Za-z'’-]/.test(ch);
+  if (!isW(txt[a]||'') && isW(txt[a-1]||'')) a--, b--;
+  while(a>0 && isW(txt[a-1])) a--; while(b<txt.length && isW(txt[b])) b++;
+  let word=txt.slice(a,b).replace(/^['’-]+|['’-]+$/g,''); if(!/[A-Za-z]/.test(word)) return null;
+  const r=document.createRange(); r.setStart(node,a); r.setEnd(node,b); const rect=r.getBoundingClientRect();
+  if (!par.closest(TG_INTERACTIVE) && (x<rect.left-6||x>rect.right+6||y<rect.top-6||y>rect.bottom+6)) return null;   // tapped blank space
+  return {node, a, b, word, rect};
+}
+function tgIsEnglish(hit){ const n=hit.node; if(n.parentElement.closest('[lang=en]')||tgLooksEnglish(n.data)) return true; if(n.data.trim().split(/\s+/).length>2) return false; const t=tgTextNodes(tgBlock(n)).map(x=>x.data).join(''); return t.length<3000 && tgLooksEnglish(t); }
+/* nearest block-level ancestor (buttons count as blocks) */
+function tgBlock(node){
+  let el=node.nodeType===3?node.parentElement:node;
+  while (el && el!==document.body){
+    if (el.matches('button,.btn,[role=button]:not(.tok),label,summary,li,p,h1,h2,h3,h4,td')) return el;
+    const d=getComputedStyle(el).display; if(!d.startsWith('inline') && d!=='contents') return el;
+    el=el.parentElement;
+  }
+  return el;
+}
+function tgTextNodes(el){
+  const out=[]; const tw=document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {acceptNode:n=>n.parentElement&&n.parentElement.closest('.tg-under,.tg-skip,svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  let n; while((n=tw.nextNode())) out.push(n); return out;
+}
+/* sentence around a word: text + the DOM point where it ends */
+function tgSentence(hit){
+  let block=tgBlock(hit.node), nodes=tgTextNodes(block), full=nodes.map(n=>n.data).join('');
+  if (!tgLooksEnglish(full) || full.length>3000){ block=hit.node.parentElement; nodes=[hit.node]; full=hit.node.data; }
+  let pos=0; for(const n of nodes){ if(n===hit.node){ pos+=hit.a; break; } pos+=n.data.length; }
+  const re=/[.!?…]+["'”’)]*\s+|\n+/g; let s=0, e=full.length, m;
+  while((m=re.exec(full))){ const end=m.index+m[0].length; if(end<=pos) s=end; else { e=m.index+m[0].replace(/\s+$/,'').length; break; } }
+  const text=full.slice(s,e).trim();
+  let acc=0, endNode=nodes[nodes.length-1], endOff=endNode?endNode.data.length:0;
+  for(const n of nodes){ if(acc+n.data.length>=e){ endNode=n; endOff=e-acc; break; } acc+=n.data.length; }
+  return {text, block, endNode, endOff, context: full.length<=900?full.trim():''};
+}
+
+/* ---------- A: word bubble ---------- */
+function tgClose(){ if(TG.bubble){ TG.bubble.remove(); TG.bubble=null; } document.querySelectorAll('.tg-hit').forEach(x=>x.classList.remove('tg-hit')); }
+function tgPlace(b, rect){
+  const vw=document.documentElement.clientWidth, vh=window.innerHeight, bw=Math.min(320, vw-16);
+  b.style.width=bw+'px'; const bh=b.offsetHeight;
+  let left=Math.max(8, Math.min(rect.left+rect.width/2-bw/2, vw-bw-8));
+  let top=rect.top-bh-10, below=false; if(top<8){ top=rect.bottom+10; below=true; }
+  if (top+bh>vh-8) top=Math.max(8, vh-bh-8);
+  b.style.left=left+'px'; b.style.top=top+'px'; b.classList.toggle('below',below);
+  b.style.setProperty('--ax', Math.max(14, Math.min(rect.left+rect.width/2-left, bw-14))+'px');
+}
+async function tgShowWord(hit){
+  tgClose();
+  const sent=tgSentence(hit); const id=slug(hit.word.replace(/’/g,"'")); const L=LEX[id];
+  const body=h('div',{class:'tg-body'});
+  const add=WMAP.has(id)&&CARDS[id]?null:h('button',{type:'button',class:'tg-mini',onclick:()=>{ const n=addWordsToDeck([{w:hit.word.toLowerCase(),tr:body.dataset.tr||'',pos:'',s:sent.text}]); toast(n?'Kelime destene eklendi':'Bu kelime zaten destende'); tgClose(); }},icon('plus'),'Desteye');
+  const b=h('div',{class:'tg-bubble',role:'dialog','aria-label':'Kelimenin anlamı'},
+    h('div',{class:'tg-top'},h('b',{lang:'en'},hit.word),h('span',{class:'tg-pos'},L&&L.pos||'')),
+    body,
+    h('div',{class:'tg-acts'},
+      h('button',{type:'button',class:'tg-mini','aria-label':'Dinle',onclick:()=>speak(hit.word)},icon('vol')),
+      h('button',{type:'button',class:'tg-mini',onclick:()=>{ tgClose(); tgToggleSentence(sent); }},'Cümleyi çevir'),
+      add,
+      hit.node.parentElement.closest('.tok')&&hit.node.parentElement.closest('.tok')._explain?h('button',{type:'button',class:'tg-mini',onclick:()=>{ const t=hit.node.parentElement.closest('.tok'); tgClose(); t._explain(); }},'Ayrıntı'):null));
+  document.body.append(b); TG.bubble=b;
+  const quick=L&&L.tr;
+  body.replaceChildren(quick?h('div',{class:'tg-tr'},quick):null, h('div',{class:'tiny muted row'},h('span',{class:'spin'}),'Bu cümledeki anlamı…'));
+  tgPlace(b, hit.rect);
+  const key='w|'+hit.word.toLowerCase()+'|'+hash(sent.text);
+  let x=tgCacheGet(key);
+  if (!x){
+    if (!aiAvailable()){ body.replaceChildren(quick?h('div',{class:'tg-tr'},quick):h('div',{class:'small muted'},'Bağlamdaki anlam için yapay zekâ gerekli (Ayarlar’dan API anahtarı ya da claude.ai linki).')); tgPlace(b,hit.rect); return; }
+    try{
+      x=await askJSON(`Türk bir İngilizce öğrencisi (${S.level||'B1'}) şu İngilizce cümlede "${hit.word}" kelimesine dokundu.\nCümle: "${sent.text}"\nJSON: {"lemma":"sözlük hâli","pos":"Türkçe kısa tür (isim/fiil/sıfat/zarf/edat/bağlaç/zamir/phrasal verb/deyim)","tr":"BU cümledeki Türkçe anlamı, 1-4 kelime","note":"gerekirse tek kısa Türkçe cümle: kalıbın parçasıysa (phrasal verb, deyim) hangi kalıp ve anlamı ya da sık görülen farklı anlamı; yoksa boş"}`,{tier:'quick'});
+      if (!x||!x.tr) throw {code:'invalid_json'};
+      tgCacheSet(key,{lemma:x.lemma||'',pos:x.pos||'',tr:x.tr,note:x.note||''});
+    }catch(e){ if(TG.bubble!==b) return; body.replaceChildren(quick?h('div',{class:'tg-tr'},quick):null, h('div',{class:'small bad'},aiErr(e))); tgPlace(b,hit.rect); return; }
+  }
+  if (TG.bubble!==b) return;
+  body.dataset.tr=x.tr;
+  b.querySelector('.tg-pos').textContent=[x.pos, x.lemma&&x.lemma.toLowerCase()!==hit.word.toLowerCase()?'← '+x.lemma:''].filter(Boolean).join(' ');
+  body.replaceChildren(h('div',{class:'tg-tr'},x.tr), x.note?h('div',{class:'tg-note'},x.note):null);
+  tgPlace(b, hit.rect);
+}
+
+/* ---------- C: sentence translation under the line ---------- */
+async function tgToggleSentence(sent){
+  if (!sent||!sent.text) return;
+  const key='s|'+hash(sent.text);
+  const old=[...sent.block.querySelectorAll('.tg-under')].find(u=>u.dataset.k===key) || (sent.block.nextElementSibling&&sent.block.nextElementSibling.classList.contains('tg-under')&&sent.block.nextElementSibling.dataset.k===key&&sent.block.nextElementSibling);
+  if (old){ old.remove(); return; }
+  const u=h('span',{class:'tg-under','data-k':key,lang:'tr'},h('span',{class:'spin'}),' Çeviriliyor…');
+  const inter=sent.block.matches(TG_INTERACTIVE);
+  if (inter || !sent.endNode) sent.block.append(u);
+  else if (['P','LI','TD','H1','H2','H3','H4','SPAN','DIV','LABEL'].includes(sent.endNode.parentElement.tagName) && sent.endNode.parentElement.closest('.tok')==null){
+    const n=sent.endNode; if(sent.endOff<n.data.length) n.splitText(sent.endOff); n.after(u);
+  } else { const t=sent.endNode.parentElement.closest('.tok')||sent.endNode; t.after(u); }
+  if (navigator.vibrate) try{ navigator.vibrate(12); }catch(e){}
+  let x=tgCacheGet(key);
+  if (!x){
+    if (!aiAvailable()){ u.replaceChildren('Çeviri için yapay zekâ gerekli (Ayarlar’dan API anahtarı ya da claude.ai linki).'); return; }
+    try{
+      x=await askJSON(`Şu İngilizce cümleyi doğal, akıcı Türkçeye çevir; anlamı ve tonu koru, kelime kelime çevirme.${sent.context&&sent.context!==sent.text?`\nBağlam (çevirme, sadece anlamak için): "${sent.context}"`:''}\nCümle: "${sent.text}"\nJSON: {"tr":"çeviri","hint":"cümlede Türk öğrenciye zor gelebilecek tek kalıp/yapı varsa 'kalıp = anlam' biçiminde kısa; yoksa boş"}`,{tier:'quick'});
+      if (!x||!x.tr) throw {code:'invalid_json'};
+      tgCacheSet(key,{tr:x.tr,hint:x.hint||''});
+    }catch(e){ u.replaceChildren(aiErr(e)); u.classList.add('bad'); return; }
+  }
+  u.replaceChildren(x.tr, x.hint?h('span',{class:'tg-hint'},x.hint):null);
+}
+
+/* ---------- event wiring (delegated, works for every screen) ---------- */
+function tgEligible(t){ return t && t.nodeType===1 && !t.closest(TG_SKIP) && t.closest('#app'); }
+function setupTapGloss(){
+  document.addEventListener('click', e=>{
+    if (TG.swallow && Date.now()-TG.swallow<700){ e.preventDefault(); e.stopPropagation(); TG.swallow=0; return; }
+    if (TG.bubble && TG.bubble.contains(e.target)) return;
+    tgClose();
+    const t=e.target; if(!tgEligible(t) || t.closest(TG_INTERACTIVE) || t.closest('.tg-under')) return;
+    if (window.getSelection && String(getSelection()).length>1) return;   // user is selecting text
+    const hit=tgWordAt(e.clientX,e.clientY); if(!hit) return;
+    if (!tgIsEnglish(hit)) return;
+    e.preventDefault(); tgShowWord(hit);
+  }, true);
+  document.addEventListener('pointerdown', e=>{
+    if (e.button>0 || !tgEligible(e.target)) return;
+    const x=e.clientX, y=e.clientY;
+    clearTimeout(TG.press&&TG.press.t);
+    TG.press={x,y,t:setTimeout(()=>{
+      TG.press=null;
+      const hit=tgWordAt(x,y); let sent=null;
+      if (hit && tgIsEnglish(hit)) sent=tgSentence(hit);
+      else { const btn=e.target.closest(TG_INTERACTIVE); const txt=btn&&tgTextNodes(btn).map(n=>n.data).join('').trim(); if(txt && tgLooksEnglish(txt)) sent={text:txt, block:btn, endNode:null, context:''}; }
+      if (!sent) return;
+      TG.swallow=Date.now(); tgClose(); try{ getSelection().removeAllRanges(); }catch(_){}
+      tgToggleSentence(sent);
+    },480)};
+  }, true);
+  const cancel=()=>{ if(TG.press){ clearTimeout(TG.press.t); TG.press=null; } };
+  document.addEventListener('pointermove', e=>{ if(TG.press && Math.hypot(e.clientX-TG.press.x,e.clientY-TG.press.y)>10) cancel(); }, true);
+  document.addEventListener('pointerup', cancel, true);
+  document.addEventListener('pointercancel', cancel, true);
+  document.addEventListener('contextmenu', e=>{ if(TG.swallow && Date.now()-TG.swallow<1500) e.preventDefault(); }, true);
+  window.addEventListener('scroll', ()=>{ cancel(); tgClose(); }, {passive:true, capture:true});
+  window.addEventListener('hashchange', tgClose);
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') tgClose(); });
+}
+function tgHintOnce(){ if(lsGet('tghint')) return; lsSet('tghint',1); setTimeout(()=>toast('İpucu: İngilizce bir kelimeye dokun → anlamı. Uzun bas → cümlenin Türkçesi.'),1200); }
 
 /* ================= vocabulary data =================
    Bands follow real frequency: NGSL 1.2 (2,818 most frequent headwords ≈ the "first 3000"),
@@ -991,7 +1185,7 @@ const R_STAGES = [
 const R_TOPICS=['Psikoloji','Ekonomi','Tarih','Biyoloji','Teknoloji ve yapay zekâ','Çevre ve iklim','Sağlık ve tıp','Eğitim','Sosyoloji','Sanat ve edebiyat','Dilbilim','Astronomi','Antropoloji','İş dünyası','Felsefe','Şehircilik'];
 function rStage(){ const st=S.reading.stage||0; return Math.min(st,R_STAGES.length-1); }
 function vReading(main){
-  main.append(pageHead('Kısa hikâyeden akademik makaleye','Okuma','Metindeki herhangi bir kelimeye dokun: o cümlede ne anlama geldiğini, formlarını ve Türkçesini öğretmenin açıklar. Kumbarandaki kelimelerin altı noktalı görünür.'));
+  main.append(pageHead('Kısa hikâyeden akademik makaleye','Okuma','Bir kelimeye dokun: bu cümledeki anlamı hemen üstünde çıkar, “Ayrıntı” ile formlarını gör. Cümleye uzun bas: Türkçesi hemen altında açılır. Kumbarandaki kelimelerin altı noktalı görünür.'));
   const area=h('div',{class:'stack'}); main.append(area);
   const home=()=>{ area.replaceChildren(); const cur=rStage();
     area.append(h('div',{class:'stack'},R_STAGES.map((s,i)=>{ const done=Object.values(S.reading.done||{}).filter(x=>x.stage===i&&x.score>=70).length; const open=i<=cur;
@@ -1026,7 +1220,7 @@ JSON: {"title":"..","text":"paragraflar \\n\\n ile",
     const bank=new Set(bankWords());
     const textEl=h('div',{class:'reading stack'});
     const paraList=String(r.text||'').split(/\n\s*\n|\n/).filter(p=>p.trim());
-    paraList.forEach((p,pi)=>{ const pe=h('p',{}); p.split(/(\s+)/).forEach((tok,ti)=>{ if(/^\s+$/.test(tok)){ pe.append(tok); return; } const core=tok.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g,''); if(!core){ pe.append(tok); return; } const pre=tok.slice(0,tok.indexOf(core)), post=tok.slice(tok.indexOf(core)+core.length); const sp=h('span',{class:'tok'+(bank.has(slug(core))?' known':''),'data-p':pi,tabindex:'0',role:'button'},core); sp.onclick=()=>explain(sp,paraList[pi]); sp.onkeydown=e=>{ if(e.key==='Enter') explain(sp,paraList[pi]); }; pe.append(pre,sp,post); }); textEl.append(pe); });
+    paraList.forEach((p,pi)=>{ const pe=h('p',{}); p.split(/(\s+)/).forEach((tok,ti)=>{ if(/^\s+$/.test(tok)){ pe.append(tok); return; } const core=tok.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g,''); if(!core){ pe.append(tok); return; } const pre=tok.slice(0,tok.indexOf(core)), post=tok.slice(tok.indexOf(core)+core.length); const sp=h('span',{class:'tok'+(bank.has(slug(core))?' known':''),'data-p':pi,tabindex:'0',role:'button'},core); sp._explain=()=>explain(sp,paraList[pi]); sp.onkeydown=e=>{ if(e.key==='Enter') explain(sp,paraList[pi]); }; pe.append(pre,sp,post); }); textEl.append(pe); });
     area.append(h('div',{class:'row'},h('span',{class:'pill lvl'},R_STAGES[stage].lvl),h('span',{class:'pill'},wordsIn(r.text)+' kelime')),h('h2',{},r.title||''),
       h('div',{class:'row'},speakBtn(String(r.text).replace(/\n+/g,' '),'Metni dinle'),h('button',{onclick:stopSpeak},icon('stop'),'Durdur')),
       h('div',{class:'card'},textEl));
@@ -1596,8 +1790,8 @@ addEventListener('hashchange',route);
   await initStore(); applyTheme();
   await loadWords();
   const [s,t,d]=await Promise.all([use('sample'),use('tts'),use('dictation')]);
-  caps.sample=s; caps.tts=t; caps.dict=d||browserDictation(); setupDictation();
-  route();
+  caps.sample=s; caps.tts=t; caps.dict=d||browserDictation(); setupDictation(); setupTapGloss();
+  route(); tgHintOnce();
   if('serviceWorker' in navigator && !APP.isArtifact && location.protocol==='https:' && typeof PWA_BUILD!=='undefined'){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
 })();
 

@@ -10,7 +10,7 @@ const R_STAGES = [
 const R_TOPICS=['Psikoloji','Ekonomi','Tarih','Biyoloji','Teknoloji ve yapay zekâ','Çevre ve iklim','Sağlık ve tıp','Eğitim','Sosyoloji','Sanat ve edebiyat','Dilbilim','Astronomi','Antropoloji','İş dünyası','Felsefe','Şehircilik'];
 function rStage(){ const st=S.reading.stage||0; return Math.min(st,R_STAGES.length-1); }
 function vReading(main){
-  main.append(pageHead('Kısa hikâyeden akademik makaleye','Okuma','Metindeki herhangi bir kelimeye dokun: o cümlede ne anlama geldiğini, formlarını ve Türkçesini öğretmenin açıklar. Kumbarandaki kelimelerin altı noktalı görünür.'));
+  main.append(pageHead('Kısa hikâyeden akademik makaleye','Okuma','Bir kelimeye dokun: bu cümledeki anlamı hemen üstünde çıkar, “Ayrıntı” ile formlarını gör. Cümleye uzun bas: Türkçesi hemen altında açılır. Kumbarandaki kelimelerin altı noktalı görünür.'));
   const area=h('div',{class:'stack'}); main.append(area);
   const home=()=>{ area.replaceChildren(); const cur=rStage();
     area.append(h('div',{class:'stack'},R_STAGES.map((s,i)=>{ const done=Object.values(S.reading.done||{}).filter(x=>x.stage===i&&x.score>=70).length; const open=i<=cur;
@@ -45,7 +45,7 @@ JSON: {"title":"..","text":"paragraflar \\n\\n ile",
     const bank=new Set(bankWords());
     const textEl=h('div',{class:'reading stack'});
     const paraList=String(r.text||'').split(/\n\s*\n|\n/).filter(p=>p.trim());
-    paraList.forEach((p,pi)=>{ const pe=h('p',{}); p.split(/(\s+)/).forEach((tok,ti)=>{ if(/^\s+$/.test(tok)){ pe.append(tok); return; } const core=tok.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g,''); if(!core){ pe.append(tok); return; } const pre=tok.slice(0,tok.indexOf(core)), post=tok.slice(tok.indexOf(core)+core.length); const sp=h('span',{class:'tok'+(bank.has(slug(core))?' known':''),'data-p':pi,tabindex:'0',role:'button'},core); sp.onclick=()=>explain(sp,paraList[pi]); sp.onkeydown=e=>{ if(e.key==='Enter') explain(sp,paraList[pi]); }; pe.append(pre,sp,post); }); textEl.append(pe); });
+    paraList.forEach((p,pi)=>{ const pe=h('p',{}); p.split(/(\s+)/).forEach((tok,ti)=>{ if(/^\s+$/.test(tok)){ pe.append(tok); return; } const core=tok.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g,''); if(!core){ pe.append(tok); return; } const pre=tok.slice(0,tok.indexOf(core)), post=tok.slice(tok.indexOf(core)+core.length); const sp=h('span',{class:'tok'+(bank.has(slug(core))?' known':''),'data-p':pi,tabindex:'0',role:'button'},core); sp._explain=()=>explain(sp,paraList[pi]); sp.onkeydown=e=>{ if(e.key==='Enter') explain(sp,paraList[pi]); }; pe.append(pre,sp,post); }); textEl.append(pe); });
     area.append(h('div',{class:'row'},h('span',{class:'pill lvl'},R_STAGES[stage].lvl),h('span',{class:'pill'},wordsIn(r.text)+' kelime')),h('h2',{},r.title||''),
       h('div',{class:'row'},speakBtn(String(r.text).replace(/\n+/g,' '),'Metni dinle'),h('button',{onclick:stopSpeak},icon('stop'),'Durdur')),
       h('div',{class:'card'},textEl));

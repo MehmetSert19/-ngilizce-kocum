@@ -199,3 +199,23 @@ details summary{cursor:pointer;font-weight:600}
 .pop{animation:pop .35s ease}
 @keyframes pop{0%{transform:scale(.96);opacity:.4}100%{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.spin,.mic.on,.pop{animation:none}.bar>i{transition:none}}
+/* dokun-çevir */
+.tg-bubble{position:fixed;z-index:60;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(8,30,45,.22);padding:10px 12px;display:flex;flex-direction:column;gap:6px;animation:tgIn .14s ease-out}
+.tg-bubble::after{content:"";position:absolute;left:calc(var(--ax,50%) - 7px);bottom:-7px;width:12px;height:12px;background:var(--surface);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}
+.tg-bubble.below::after{bottom:auto;top:-7px;transform:rotate(225deg)}
+.tg-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tg-top b{font-size:1.02rem}
+.tg-pos{font-size:.76rem;color:var(--muted)}
+.tg-tr{font-weight:700;color:var(--teal);font-size:1rem}
+.tg-note{font-size:.83rem;color:var(--muted)}
+.tg-acts{display:flex;gap:6px;flex-wrap:wrap}
+.tg-mini{min-height:32px;padding:4px 10px;font-size:.8rem;border-radius:9px}
+.tg-mini svg{width:16px;height:16px}
+.tg-under{display:block;margin:4px 0 8px;padding:6px 10px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 9px 9px 0;font-size:.88em;font-weight:500;line-height:1.5;color:var(--fg);text-align:left;white-space:normal;animation:tgIn .14s ease-out}
+button .tg-under,.btn .tg-under{width:100%;margin:6px 0 0;pointer-events:none}
+.tg-under.bad{border-left-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.tg-hint{display:block;font-size:.85em;color:var(--muted);margin-top:2px}
+.tg-under .spin{width:12px;height:12px;vertical-align:-1px}
+@keyframes tgIn{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+@media (pointer:coarse){ #app{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none} #app input,#app textarea{-webkit-user-select:text;user-select:text} }
+@media (prefers-reduced-motion:reduce){ .tg-bubble,.tg-under{animation:none} }
