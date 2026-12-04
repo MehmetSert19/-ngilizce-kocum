@@ -21,7 +21,8 @@ async function loadWords(){
     j.core.forEach(([w,def],i)=>addWord({id:slug(w),w,def,band:i<1000?'k1':i<2000?'k2':'k3'}));
     j.ext.forEach((w,i)=>addWord({id:slug(w),w,band:i<2200?'k5':'k10'}));
   }catch(e){ console.warn('word list',e); }
-  (S.custom||[]).forEach(x=>{ addWord({id:x.id,w:x.w,band:'my'}); if(x.tr) LEX[x.id]={tr:x.tr,pos:x.pos,s:x.s}; });
+  try{ const V=await pack('vocab'); if(V) for(const [id,v] of Object.entries(V)) LEX[id]=Object.assign({},LEX[id]||{},v); }catch(e){}
+  (S.custom||[]).forEach(x=>{ addWord({id:x.id,w:x.w,band:'my'}); if(x.tr&&!LEX[x.id]) LEX[x.id]={tr:x.tr,pos:x.pos,s:x.s}; });
 }
 const wordById = id => WMAP.get(id);
 const lexKey = id => 'lex_'+(hash(id)%64);
@@ -42,8 +43,8 @@ async function ensureLex(ids){
   const p=(async()=>{
     const list=miss.map(id=>wordById(id).w);
     const r=await askJSON(`Türk bir İngilizce öğrencisi (${S.level||'B1'}) için şu kelimelerin her biri için sözlük kartı hazırla: ${list.join(', ')}.
-JSON: {"cards":[{"w":"kelime (aynen)","pos":"noun/verb/adj/adv/prep/...","ipa":"/IPA/","tr":"en yaygın 1-3 Türkçe anlam","s":"En yaygın anlamıyla, doğal, öğretici bir İngilizce cümle (8-16 kelime); kelime cümlede geçtiği hâliyle *yıldız* içinde","str":"cümlenin Türkçesi","fam":{"noun":"aynı ailedeki isim(ler), yoksa boş","verb":"fiil","adj":"sıfat","adv":"zarf"},"col":["sık kullanılan 2-3 collocation"],"tip":"Türklerin bu kelimede sık yaptığı hata veya kullanım notu, kısa Türkçe (yoksa boş)"}]}`,{tier:'quick'});
-    for (const c of (r.cards||[])){ const id=slug(c.w||''); const tgt=miss.find(m=>m===id)||miss.find(m=>wordById(m).w.toLowerCase()===String(c.w).toLowerCase()); if(tgt&&c.s){ let s=c.s; if(!/\*.+\*/.test(s)){ const w=wordById(tgt).w; s=s.replace(new RegExp('\\b('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\w*)','i'),'*$1*'); } LEX[tgt]={tr:c.tr,pos:c.pos,ipa:c.ipa,s,str:c.str,fam:c.fam,col:c.col,tip:c.tip}; } }
+JSON: {"cards":[{"w":"kelime (aynen)","pos":"noun/verb/adj/adv/prep/...","ipa":"/IPA/","tr":"en yaygın 1-3 Türkçe anlam","ac":"1-2 cümlelik Türkçe açıklama: ne anlama gelir, hangi bağlamda/üslupta kullanılır","s":"En yaygın anlamıyla, doğal, öğretici bir İngilizce cümle (8-16 kelime); kelime cümlede geçtiği hâliyle *yıldız* içinde","str":"cümlenin Türkçesi","fam":{"noun":"aynı ailedeki isim(ler), yoksa boş","verb":"fiil","adj":"sıfat","adv":"zarf"},"col":["sık kullanılan 2-3 collocation"],"tip":"Türklerin bu kelimede sık yaptığı hata veya kullanım notu, kısa Türkçe (yoksa boş)"}]}`,{tier:'quick'});
+    for (const c of (r.cards||[])){ const id=slug(c.w||''); const tgt=miss.find(m=>m===id)||miss.find(m=>wordById(m).w.toLowerCase()===String(c.w).toLowerCase()); if(tgt&&c.s){ let s=c.s; if(!/\*.+\*/.test(s)){ const w=wordById(tgt).w; s=s.replace(new RegExp('\\b('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\w*)','i'),'*$1*'); } LEX[tgt]={tr:c.tr,ac:c.ac,pos:c.pos,ipa:c.ipa,s,str:c.str,fam:c.fam,col:c.col,tip:c.tip}; } }
     await saveLex(miss);
   })().finally(()=>lexPending.delete(key));
   lexPending.set(key,p); return p;
@@ -80,17 +81,21 @@ function vVocab(main){
 }
 function bandPill(id){ const b=BANDS.find(x=>x.id===id); return h('span',{class:'pill teal'},b?b.short:'Senin'); }
 function sentenceEl(id,reveal){ const L=LEX[id]; const s=L&&L.s; if(!s) return null; const parts=s.split(/\*(.+?)\*/); return h('p',{class:'sent'},parts.map((p,i)=>i%2?(reveal?h('mark',{},p):h('span',{class:'blank'},p[0]+'·'.repeat(Math.max(2,p.length-1)))):p)); }
-function famEl(L){ if(!L||!L.fam) return null; const f=L.fam; const keys=[['noun','isim'],['verb','fiil'],['adj','sıfat'],['adv','zarf']].filter(([k])=>f[k]&&String(f[k]).trim()&&String(f[k]).trim()!=='-'); if(!keys.length) return null; return h('div',{class:'fam'},keys.map(([k,t])=>h('div',{},h('div',{class:'k'},t+' · '+k),h('div',{class:'v'},String(f[k]))))); }
+function famEl(L){ if(!L||!L.fam) return null; const f=L.fam; if(typeof f==='string') return h('div',{class:'stack',style:'gap:4px'},h('span',{class:'eyebrow'},'Kelime ailesi'),h('p',{class:'small'},f)); const keys=[['noun','isim'],['verb','fiil'],['adj','sıfat'],['adv','zarf']].filter(([k])=>f[k]&&String(f[k]).trim()&&String(f[k]).trim()!=='-'); if(!keys.length) return null; return h('div',{class:'fam'},keys.map(([k,t])=>h('div',{},h('div',{class:'k'},t+' · '+k),h('div',{class:'v'},String(f[k]))))); }
+function exEl(en,tr){ const parts=en.split(/\*(.+?)\*/); return h('div',{class:'stack',style:'gap:2px'},h('div',{class:'row',style:'flex-wrap:nowrap;align-items:flex-start'},h('p',{class:'sent',style:'margin:0;min-width:0'},parts.map((p,i)=>i%2?h('mark',{},p):p)),speakBtn(en.replace(/\*/g,''),'')),tr?h('p',{class:'small muted',lang:'tr',style:'margin:0'},tr):null); }
 function wordInfo(id){
   const w=wordById(id), L=LEX[id]||{};
+  const exs=[]; if(L.s) exs.push([L.s,L.str]); (L.ex||[]).forEach(x=>exs.push(x));
   return h('div',{class:'stack'},
     h('div',{class:'row'},h('span',{class:'word',style:'font-family:var(--f-display);font-size:1.9rem;color:var(--sea);line-height:1.1'},w.w),L.pos?h('span',{class:'pill'},L.pos):null,L.ipa?h('span',{class:'mono small muted'},L.ipa):null,speakBtn(w.w,'')),
     L.tr?h('div',{style:'font-family:var(--f-display);font-size:1.25rem;color:var(--sea)'},L.tr):null,
-    w.def?h('p',{class:'small muted'},'EN: '+w.def):null,
-    L.s?sentenceEl(id,true):null, L.str?h('p',{class:'small muted'},L.str):null,
-    L.s?h('div',{class:'row'},speakBtn(L.s.replace(/\*/g,''),'Cümleyi dinle'),speakBtn(L.s.replace(/\*/g,''),'Yavaş',0.75)):null,
-    famEl(L), L.col&&L.col.length?h('div',{class:'row'},h('span',{class:'tiny muted'},'Birlikte kullanılır:'),L.col.map(c=>h('span',{class:'pill gold'},c))):null,
-    L.tip?h('p',{class:'note warn small'},L.tip):null);
+    L.ac?h('p',{class:'note small',lang:'tr'},L.ac):(w.def?h('p',{class:'small muted'},'EN: '+w.def):null),
+    exs.length?h('span',{class:'eyebrow'},exs.length>1?'Örnekler':'Örnek'):null,
+    ...exs.map(([en,tr])=>exEl(en,tr)),
+    L.col&&L.col.length?h('div',{class:'stack',style:'gap:4px'},h('span',{class:'eyebrow'},'Kalıplar'),h('div',{class:'row'},L.col.map(c=>h('span',{class:'pill gold'},c)))):null,
+    famEl(L),
+    L.tip?h('p',{class:'note warn small',lang:'tr'},h('b',{},'Dikkat: '),L.tip):null,
+    L.ac&&w.def?h('p',{class:'tiny muted'},'EN: '+w.def):null);
 }
 function vLearn(area){
   let queue=[], idx=0, done=0;

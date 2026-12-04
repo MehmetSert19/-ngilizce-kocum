@@ -75,7 +75,7 @@ function tgLemmas(w){ w=w.toLowerCase().replace(/’/g,"'").replace(/'s$/,''); c
   if(/er$/.test(w)){ add(w.slice(0,-2)); add(w.slice(0,-1)); } if(/est$/.test(w)){ add(w.slice(0,-3)); add(w.slice(0,-2)); } if(/ly$/.test(w)){ add(w.slice(0,-2)); add(w.slice(0,-3)+'y'); }
   return c; }
 let TG_EXTRA=null;
-async function tgExtraDict(){ if(TG_EXTRA) return TG_EXTRA; TG_EXTRA={}; const R=await pack('reading'); (R||[]).forEach(t=>(t.vocab||[]).forEach(v=>{ const k=slug(v.w); if(!TG_EXTRA[k]) TG_EXTRA[k]={tr:v.tr,pos:v.pos}; })); return TG_EXTRA; }
+async function tgExtraDict(){ if(TG_EXTRA) return TG_EXTRA; TG_EXTRA={}; const R=[...((await pack('reading'))||[]),...((await pack('listening'))||[])]; R.forEach(t=>(t.vocab||[]).forEach(v=>{ const k=slug(v.w); if(!TG_EXTRA[k]) TG_EXTRA[k]={tr:v.tr,pos:v.pos}; })); return TG_EXTRA; }
 async function tgDict(word){ const ex=await tgExtraDict(); for(const l of tgLemmas(word)){ const id=slug(l); const L=LEX[id]||ex[id]; if(L&&L.tr) return {...L,id,lemma:l}; } return null; }
 let TG_TR=null;
 const tgKey=t=>norm(t).replace(/\s+/g,' ');

@@ -45,6 +45,25 @@ def build_packs():
     for f in sorted((ROOT / "content" / "listening").glob("*.json")):
         l.extend(json.loads(f.read_text(encoding="utf-8")))
     packs["listening"] = l
+    import re as _re
+    slug = lambda w: _re.sub(r"^-|-$", "", _re.sub(r"[^a-z']+", "-", w.lower()))
+    v = {}
+    for f in sorted((ROOT / "content" / "vocab").glob("*.txt")):
+        for ln in f.read_text(encoding="utf-8").splitlines():
+            if not ln.strip() or ln.startswith("#"): continue
+            p = ln.split("|") + [""] * 11
+            w, pos, tr, s, st, ac, kal, dk, fam, s2, s2t = [x.strip() for x in p[:11]]
+            e = {"tr": tr, "pos": pos}
+            if s: e["s"] = s
+            if st: e["str"] = st
+            if ac: e["ac"] = ac
+            if kal: e["col"] = [k.strip() for k in kal.split(";") if k.strip()]
+            if dk: e["tip"] = dk
+            if fam: e["fam"] = fam
+            if s2: e["ex"] = [[s2, s2t]]
+            v[slug(w)] = e
+    packs["vocab"] = v
+    packs["writing"] = json.loads((ROOT / "content" / "writing" / "tasks.json").read_text(encoding="utf-8"))
     return packs
 PACKS = build_packs()
 for name, data in PACKS.items():

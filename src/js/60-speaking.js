@@ -8,6 +8,10 @@ function speechStats(turns){
 }
 async function speakingReport(box, turns, context, mode){
   const st=speechStats(turns);
+  if(!aiAvailable()){ S.speaking.push({date:todayKey(),mode,...st}); save(); markDone('output'); addXP(10);
+    box.replaceChildren(h('span',{class:'eyebrow'},'Konuşma ölçümlerin'),h('div',{class:'grid3'},tile(st.wpm??'—','kelime / dakika (hedef 110–150)'),tile(st.avg,'kelime / cevap (hedef 40+)'),tile('%'+st.ttr,'kelime çeşitliliği'),tile(st.fillers,'dolgu kelimesi')),
+      h('p',{class:'small muted'},'Hataların ve seviye değerlendirmesi için konuşmanın yazısını Claude’a gönder.'),h('div',{class:'row'},claudeReviewBtn(context,turns.map(t=>(t.q?'[Soru: '+t.q+'] ':'')+t.text).join('\n'),'Claude’da değerlendir')));
+    return; }
   box.replaceChildren(spinner('Konuşman değerlendiriliyor…'));
   try{
     const x=await askJSON(`Sen deneyimli bir konuşma öğretmeni ve TOEFL/IELTS konuşma değerlendiricisisin. ${profile()}
@@ -30,9 +34,11 @@ JSON: {"cefr":"..","score5":0-5 TOEFL tarzı,"strengths":["Türkçe 2 güçlü y
 function vSpeaking(main){
   main.append(pageHead('Canlı sohbet · mülakat · tekrar','Konuşma','Mikrofona bas, konuş, bırak: cevabın otomatik gönderilir ve öğretmen sesli cevap verir. Oturum sonunda akıcılık, cümle uzunluğu, kelime çeşitliliği ve hatalarla ilgili bir rapor alırsın.'));
   const modes=[['chat','Canlı sohbet'],['interview','Mülakat (TOEFL)'],['repeat','Dinle ve tekrar et'],['card','2 dk konuşma']];
-  let mode=sessionStorage.getItem('ik_smode')||'chat';
+  const off=!aiAvailable();
+  let mode=sessionStorage.getItem('ik_smode')||(off?'repeat':'chat');
+  if(off) main.append(h('div',{class:'card flat'},h('span',{class:'eyebrow'},'Canlı sohbet Claude’da'),h('p',{class:'small'},'Öğretmenle sesli sohbet ve mülakat yapay zekâ ister. Ücretsiz kullanmak için Claude linkini aç. Burada “Dinle ve tekrar et” ve “2 dk konuşma” anahtarsız çalışır.'),h('div',{class:'row'},h('a',{class:'btn primary',href:CLAUDE_URL,target:'_blank',rel:'noopener'},'Claude’da konuş'))));
   const seg=h('div',{class:'seg'}); const area=h('div',{class:'stack'}); main.append(seg,area);
-  const draw=()=>{ seg.replaceChildren(...modes.map(([id,l])=>h('button',{type:'button','aria-pressed':String(id===mode),onclick:()=>{mode=id; try{sessionStorage.setItem('ik_smode',id);}catch(e){} stopSpeak(); draw();}},l))); area.replaceChildren(); ({chat:chatMode,interview:interviewMode,repeat:repeatMode,card:cardMode})[mode](area); };
+  const draw=()=>{ seg.replaceChildren(...modes.map(([id,l])=>h('button',{type:'button','aria-pressed':String(id===mode),onclick:()=>{mode=id; try{sessionStorage.setItem('ik_smode',id);}catch(e){} stopSpeak(); draw();}},l))); area.replaceChildren(); if(off&&(mode==='chat'||mode==='interview')){ area.append(h('div',{class:'card'},aiOffNote('Bu mod yapay zekâ ile çalışıyor.'))); return; } ({chat:chatMode,interview:interviewMode,repeat:repeatMode,card:cardMode})[mode](area); };
   draw();
 }
 function chatMode(area){
@@ -106,7 +112,7 @@ function cardMode(area){
       h('div',{class:'row'},h('button',{onclick:()=>run(60,'Hazırlık',()=>{ toast('Şimdi konuş!'); run(120,'Konuş'); })},'1 dk hazırlık'),h('button',{onclick:()=>run(120,'Konuş')},'Hemen konuş (2 dk)'),clock),
       h('div',{class:'stack',style:'align-items:center'},micButton(ta,{big:true,onDone:sec=>{ spokeSec+=sec; }})),ta,
       h('div',{class:'row'},h('button',{class:'primary',onclick:()=>{ clearInterval(tid); if(wordsIn(ta.value)<20){ toast('En az 20 kelime konuş.'); return; } speakingReport(out,[{text:ta.value,sec:spokeSec}],'Konuşma kartı: '+cue.join(' / '),'card'); }},'Rapor al'),
-        h('button',{class:'ghost',onclick:async()=>{ try{ const r=await askJSON(`${profile()}\nIELTS Part 2 tarzı bir konuşma kartı üret.\nJSON: {"cue":"Describe ...","points":["...","...","...","and explain ..."]}`,{tier:'quick'}); cue=[r.cue,...(r.points||[])]; draw(); }catch(e){ toast(aiErr(e)); } }},'Başka kart')),out); };
+        h('button',{class:'ghost',onclick:async()=>{ if(!aiAvailable()){ cue=pick(cues.filter(c=>c!==cue)); draw(); return; } try{ const r=await askJSON(`${profile()}\nIELTS Part 2 tarzı bir konuşma kartı üret.\nJSON: {"cue":"Describe ...","points":["...","...","...","and explain ..."]}`,{tier:'quick'}); cue=[r.cue,...(r.points||[])]; draw(); }catch(e){ toast(aiErr(e)); } }},'Başka kart')),out); };
   draw();
 }
 function tile(v,k){ return h('div',{class:'tile'},h('div',{class:'v'},String(v)),h('div',{class:'k'},k)); }

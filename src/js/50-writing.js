@@ -11,6 +11,8 @@ const W_STEPS=[
 ];
 function wDone(id){ return (S.wstage[id]||{}).n||0; }
 function wOpen(i){ return i===0 || wDone(W_STEPS[i-1].id)>=2 || (S.wstage[W_STEPS[i].id]||{}).open; }
+function wPick(list,step){ const seen=new Set((S.writings||[]).filter(w=>w.step===step).map(w=>w.task)); const fresh=(list||[]).filter(x=>!seen.has(x.title)); const pool=fresh.length?fresh:(list||[]); return pool[Math.floor(Math.random()*pool.length)]; }
+function claudeReviewBtn(taskText,text,label){ return h('button',{onclick:async()=>{ if(typeof text==='function') text=text(); const msg=`Yazımı TOEFL/CEFR ölçütlerine göre değerlendirir misin? Hatalarımı Türkçe açıkla ve daha iyi bir sürüm öner.\n\nGÖREV:\n${taskText}\n\nMETNİM:\n${text}`; try{ await navigator.clipboard.writeText(msg); toast('Metin kopyalandı. Claude’da yapıştır.'); }catch(e){ toast('Kopyalanamadı; metni elle seç.'); } window.open(CLAUDE_URL,'_blank','noopener'); }},label||'Claude’da değerlendir'); }
 function vWriting(main){
   main.append(pageHead('Basitten zora, sonra TOEFL formatı','Yazma','Her basamağı en az iki kez başarıyla yapınca sıradaki açılır. Geri bildirim TOEFL’in 0–5 puanlamasına ve CEFR’e göre verilir; hataların hata defterine düşer.'));
   const area=h('div',{class:'stack'}); main.append(area);
@@ -27,8 +29,9 @@ function vWriting(main){
     const s=W_STEPS[i]; area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),spinner('Görev hazırlanıyor…'));
     if(s.id==='build') return buildGame(s);
     if(s.id==='sentences') return sentencesTask(s);
-    let prompt;
-    try{
+    let prompt; const offline=!aiAvailable();
+    if(offline){ const W=await pack('writing'); prompt=W&&wPick(W[s.id],s.id); if(!prompt){ area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),aiOffNote('Bu görev için hazır içerik yok.')); return; } }
+    else try{
       prompt=await askJSON(`${profile()}\nYazma görevi üret. Basamak: "${s.name}" — ${s.desc}. Öğrencinin seviyesine uygun, ilginç bir konu seç${S.writings.length?', son konulardan farklı: '+S.writings.slice(-4).map(w=>String(w.task).slice(0,50)).join(' | '):''}.
 JSON: ${s.id==='email'?'{"title":"kısa başlık","situation":"İngilizce durum anlatımı (2-3 cümle)","points":["e-postada yapılması gereken 3 şey"],"to":"alıcı"}':
  s.id==='discussion'?'{"title":"..","professor":"Hocanın İngilizce tartışma sorusu (3-5 cümle, bir soru ile biter)","students":[{"name":"..","post":"2-4 cümlelik görüş"},{"name":"..","post":"karşıt veya farklı görüş"}]}':
@@ -60,6 +63,7 @@ JSON: ${s.id==='email'?'{"title":"kısa başlık","situation":"İngilizce durum 
     const out=h('div',{class:'stack'});
     const sub=h('button',{class:'primary big',onclick:async()=>{
       if(ta.words()<(s.id==='outline'?25:40)){ toast('Biraz daha yaz.'); return; }
+      if(offline) return selfCheck();
       sub.disabled=true; out.replaceChildren(spinner('Metnin okunuyor…')); stopTimer();
       try{
         const x=await askJSON(`Sen deneyimli bir TOEFL/Cambridge yazma değerlendiricisi ve öğretmensin. ${profile()}
@@ -79,11 +83,26 @@ JSON: {"score5":0-5 arası TOEFL tarzı puan (yarım puan olabilir),"cefr":"A2/B
         try{localStorage.removeItem('ik_wdraft_'+s.id);}catch(e){}
       }catch(e){ out.replaceChildren(errBox(e)); }
       sub.disabled=false; }},'Değerlendir');
-    area.append(h('div',{class:'row'},sub),out);
+    if(offline) sub.textContent='Kontrol listesiyle değerlendir';
+    area.append(h('div',{class:'row'},sub,offline?claudeReviewBtn(taskText,()=>ta.value):null),out);
+    async function selfCheck(){
+      stopTimer(); const W=await pack('writing'); const items=(W&&W.checklist&&W.checklist[s.id])||[];
+      const boxes=items.map((t,j)=>{ const c=h('input',{type:'checkbox',id:'wc-'+j}); return h('label',{class:'row',style:'flex-wrap:nowrap;align-items:flex-start;gap:10px',for:'wc-'+j},c,h('span',{class:'small'},t)); });
+      const model=prompt.model; const modelEl=Array.isArray(model)?h('div',{class:'stack'},model.map(m=>h('p',{},m))):h('div',{class:'reading stack'},paras(model||''));
+      const res=h('div',{});
+      out.replaceChildren(h('div',{class:'card'},h('h3',{},'1. Kendi metnini kontrol et'),h('p',{class:'small muted'},'Metnini oku ve doğru olanları işaretle.'),h('div',{class:'stack'},boxes),
+        h('div',{class:'row'},h('button',{class:'primary',onclick:()=>{ const n=boxes.filter(b=>b.querySelector('input').checked).length; const ok=items.length?n/items.length>=0.7:true;
+          const rec={date:todayKey(),step:s.id,task:prompt.title||'',words:ta.words(),self:n+'/'+items.length}; S.writings.push(rec); const st=S.wstage[s.id]||{}; if(ok) st.n=(st.n||0)+1; S.wstage[s.id]=st; save(); markDone('output'); addXP(ok?15:8);
+          res.replaceChildren(h('p',{class:'note '+(ok?'good':'warn')},ok?`${n}/${items.length}: güzel. Şimdi örnek cevapla karşılaştır.`:`${n}/${items.length}: eksik maddeleri düzeltip tekrar yazmayı dene.`)); try{localStorage.removeItem('ik_wdraft_'+s.id);}catch(e){} }},'Kaydet')),res),
+        h('details',{class:'card flat'},h('summary',{},'2. Örnek cevapla karşılaştır'),h('p',{class:'small muted'},'Bu, tek doğru cevap değil; yapıyı ve bağlantı ifadelerini gör.'),modelEl),
+        h('div',{class:'card flat'},h('h3',{},'3. Ayrıntılı geri bildirim'),h('p',{class:'small muted'},'Metnin ve görev kopyalanır, Claude’da açılır. Orada yapıştırıp gönder: puan, hatalar ve daha iyi sürüm gelir.'),h('div',{class:'row'},claudeReviewBtn(taskText,ta.value))),
+        h('div',{class:'row'},h('button',{class:'primary',onclick:()=>task(i)},'Yeni görev'),h('button',{onclick:home},'Basamaklara dön')));
+    }
   }
   async function buildGame(s){
     let items;
-    try{ const r=await askJSON(`${profile()}\nTOEFL "Build a Sentence" alıştırması: 8 madde. Her maddede biri bir soru/cümle söyler; öğrenci verilen karışık kelimelerle doğal cevabı kurar. Soru cümleleri, dolaylı sorular, zaman uyumu ve kelime sırası (ör. adverb yeri) test edilsin.\nJSON: {"items":[{"context":"karşı tarafın cümlesi","answer":"doğru cevap cümlesi (noktalama yok)","words":["cevaptaki kelimeler karışık; 1 tane fazladan çeldirici kelime ekle"],"extra":"çeldirici kelime","why":"Türkçe kısa: kural"}]}`,{tier:'quick'}); items=r.items; }
+    if(!aiAvailable()){ const W=await pack('writing'); items=shuffle([...((W&&W.build)||[])]).slice(0,8).map(it=>({...it,words:shuffle([...it.words])})); }
+    else try{ const r=await askJSON(`${profile()}\nTOEFL "Build a Sentence" alıştırması: 8 madde. Her maddede biri bir soru/cümle söyler; öğrenci verilen karışık kelimelerle doğal cevabı kurar. Soru cümleleri, dolaylı sorular, zaman uyumu ve kelime sırası (ör. adverb yeri) test edilsin.\nJSON: {"items":[{"context":"karşı tarafın cümlesi","answer":"doğru cevap cümlesi (noktalama yok)","words":["cevaptaki kelimeler karışık; 1 tane fazladan çeldirici kelime ekle"],"extra":"çeldirici kelime","why":"Türkçe kısa: kural"}]}`,{tier:'quick'}); items=r.items; }
     catch(e){ area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),errBox(e,()=>buildGame(s))); return; }
     let k=0,ok=0; const box=h('div',{class:'stack'}); area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),box);
     const step=()=>{ if(k>=items.length){ const st=S.wstage[s.id]||{}; if(ok>=items.length*0.6) st.n=(st.n||0)+1; S.wstage[s.id]=st; addXP(ok*3); save(); box.replaceChildren(h('div',{class:'card pop'},h('h2',{},`${ok}/${items.length}`),h('div',{class:'row'},h('button',{class:'primary',onclick:()=>buildGame(s)},'Yeni tur'),h('button',{onclick:home},'Basamaklar')))); return; }
@@ -93,6 +112,7 @@ JSON: {"score5":0-5 arası TOEFL tarzı puan (yarım puan olabilir),"cefr":"A2/B
   }
   async function sentencesTask(s){
     let items;
+    if(!aiAvailable()){ const W=await pack('writing'); items=shuffle([...((W&&W.sentences)||[])]).slice(0,5); return sentencesOffline(s,items); }
     try{ const r=await askJSON(`${profile()}\nÖğrencinin seviyesine uygun 5 hedefli cümle yazma görevi üret. Her biri bir yapı veya kelime kullanmayı istesin (ör. "although ile işin hakkında bir cümle", "present perfect ile bu yıl yaptığın bir şey", kumbarasından veya AWL’den bir kelime).\nJSON: {"items":[{"task":"Türkçe kısa görev","target":"hedef yapı/kelime"}]}`,{tier:'quick'}); items=r.items||[]; }
     catch(e){ area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),errBox(e,()=>sentencesTask(s))); return; }
     const fields=items.map((it,i)=>{ const t=h('input',{type:'text',id:'st-'+i,autocomplete:'off'}); return {it,t}; });
@@ -105,6 +125,15 @@ JSON: {"score5":0-5 arası TOEFL tarzı puan (yarım puan olabilir),"cefr":"A2/B
         out.append(h('div',{class:'row'},h('button',{class:'primary',onclick:()=>sentencesTask(s)},'Yeni 5 görev'),h('button',{onclick:home},'Basamaklar')));
       }catch(e){ out.replaceChildren(errBox(e)); } b.disabled=false; }},'Kontrol et');
     area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),h('div',{class:'card'},h('h2',{},'Hedefli cümleler'),fields.map(({it,t},i)=>h('label',{class:'field',for:'st-'+i},`${i+1}. ${it.task}`,t)),b),out);
+  }
+  function sentencesOffline(s,items){
+    const fields=items.map((it,i)=>({it,t:h('input',{type:'text',id:'st-'+i,autocomplete:'off'}),m:h('div',{})}));
+    const out=h('div',{class:'stack'});
+    const b=h('button',{class:'primary big',onclick:()=>{ if(fields.some(f=>wordsIn(f.t.value)<4)){ toast('Her göreve bir cümle yaz.'); return; }
+      fields.forEach(f=>f.m.replaceChildren(h('p',{class:'small'},h('b',{},'Örnek: '),f.it.model),h('label',{class:'row small',style:'gap:8px'},h('input',{type:'checkbox',class:'st-ok'}),'Benimki doğru ve hedefi kullandım')));
+      out.replaceChildren(h('div',{class:'row'},h('button',{class:'primary',onclick:()=>{ const good=[...area.querySelectorAll('.st-ok')].filter(c=>c.checked).length; const st=S.wstage[s.id]||{}; if(good>=3) st.n=(st.n||0)+1; S.wstage[s.id]=st; addXP(good*3); markDone('output'); save(); toast(good+'/5 kaydedildi'); sentencesOffline(s,shuffle([...items])); }},'Kaydet, yeni tur'),
+        claudeReviewBtn('Hedefli cümleler:\n'+fields.map((f,i)=>`${i+1}. ${f.it.task}`).join('\n'),fields.map((f,i)=>`${i+1}. ${f.t.value}`).join('\n')))); b.hidden=true; }},'Örneklerle karşılaştır');
+    area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Basamaklar'),h('div',{class:'card'},h('h2',{},'Hedefli cümleler'),fields.map(({it,t,m},i)=>h('div',{class:'stack',style:'gap:4px'},h('label',{class:'field',for:'st-'+i},`${i+1}. ${it.task}`,t),m)),b),out);
   }
   home();
 }
