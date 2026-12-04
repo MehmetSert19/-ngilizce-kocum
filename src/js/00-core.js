@@ -44,7 +44,12 @@ const startOfDay = t => { const d=new Date(t); d.setHours(0,0,0,0); return d.get
 const shuffle = a => { a=[...a]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const norm = s => String(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim();
 function lev(a,b){ const m=a.length,n=b.length; if(!m) return n; if(!n) return m; let prev=[...Array(n+1).keys()]; for(let i=1;i<=m;i++){ const cur=[i]; for(let j=1;j<=n;j++) cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)); prev=cur; } return prev[n]; }
-function paras(text){ return String(text||'').split(/\n\s*\n|\n/).filter(s=>s.trim()).map(p=>h('p',{},p.trim())); }
+function rich(t){ return String(t).split(/\*\*(.+?)\*\*/).map((x,i)=>i%2?h('b',{},x):x); }
+function paras(text){ return String(text||'').split(/\n\s*\n|\n/).filter(s=>s.trim()).map(p=>h('p',{},rich(p.trim()))); }
+const CLAUDE_URL='https://claude.ai/artifact/U3CquLBCZ8sWmjugZBHNVS';
+function aiOffNote(what){ return h('div',{class:'note small'},(what||'Bu bölüm yapay zekâ ile çalışıyor.')+' Ücretsiz kullanmak için ',h('a',{href:CLAUDE_URL,target:'_blank',rel:'noopener'},'Claude linkinde aç'),' ya da Ayarlar’dan kendi API anahtarını gir.'); }
+const PACKS={};
+async function pack(name){ if(PACKS[name]!==undefined) return PACKS[name]; try{ const r=await fetch('data/'+name+'.json'); PACKS[name]=r.ok?await r.json():null; }catch(e){ PACKS[name]=null; } return PACKS[name]; }
 function slug(w){ return String(w).toLowerCase().replace(/[^a-z']+/g,'-').replace(/^-|-$/g,''); }
 function hash(s){ let x=0; for(const c of s) x=(x*31+c.charCodeAt(0))|0; return Math.abs(x); }
 const LEVELS=['A1','A2','B1','B2','C1','C2'];

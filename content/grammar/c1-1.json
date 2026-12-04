@@ -1,0 +1,690 @@
+{
+"inversion": {
+"explanation": "**Devrik yapı (inversion)** vurgu ve resmî üslup için olumsuz/kısıtlayıcı bir zarfı cümlenin başına alır; ardından **soru sırası** gelir (yardımcı fiil + özne).\n\nNormal: I have **never** seen such a view. Devrik: **Never have I seen** such a view.\n\nSık kalıplar: **Never / Rarely / Seldom** + aux + S; **Not only** ... **but also**: Not only **did she** win, but she also broke the record. **Hardly / Scarcely ... when**; **No sooner ... than**: No sooner **had I** arrived than it started to rain. **Only then / Only when / Only after**: Only when I left **did I** realise. **Under no circumstances / On no account** + aux + S. **Little did** he know...\n\nGenel zamanda yardımcı fiil yoksa do/does/did eklenir.",
+"forms": [
+"Never / Rarely / Seldom + aux + S + V",
+"Not only + aux + S + V, but ... also",
+"No sooner had S + V3 than ...",
+"Hardly had S + V3 when ...",
+"Only when / after ... + aux + S + V"
+],
+"examples": [
+{
+"en": "Never have I seen such a beautiful sunset.",
+"tr": "Hiç böyle güzel bir gün batımı görmemiştim."
+},
+{
+"en": "Not only is the course free, but it is also online.",
+"tr": "Kurs yalnızca ücretsiz değil, aynı zamanda çevrim içi."
+},
+{
+"en": "No sooner had we sat down than the lights went out.",
+"tr": "Oturur oturmaz ışıklar söndü."
+},
+{
+"en": "Only after the exam did I realise my mistake.",
+"tr": "Hatamı ancak sınavdan sonra fark ettim."
+},
+{
+"en": "Rarely do such findings receive so little attention.",
+"tr": "Bu tür bulgular nadiren bu kadar az ilgi görür."
+}
+],
+"mistakes": [
+{
+"wrong": "Never I have seen this.",
+"right": "Never have I seen this.",
+"note": "Yardımcı fiil özneden önce"
+},
+{
+"wrong": "Not only she sings, but she dances.",
+"right": "Not only does she sing, but she also dances.",
+"note": "Yardımcı fiil eklenir"
+},
+{
+"wrong": "No sooner had I left when it rained.",
+"right": "No sooner had I left than it rained.",
+"note": "No sooner ... than"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "Rarely ___ such a talented student.",
+"options": [
+"I have met",
+"have I met",
+"I met",
+"met I"
+],
+"answer": 1,
+"why": "Rarely + aux + S"
+},
+{
+"type": "mcq",
+"prompt": "Not only ___ late, but he also forgot the tickets.",
+"options": [
+"he was",
+"was he",
+"he is",
+"did he was"
+],
+"answer": 1,
+"why": "Not only + be + S"
+},
+{
+"type": "gap",
+"prompt": "No sooner had she arrived ___ the phone rang.",
+"answers": [
+"than"
+],
+"why": "No sooner ... than"
+},
+{
+"type": "gap",
+"prompt": "Hardly had we started ___ it began to snow.",
+"answers": [
+"when"
+],
+"why": "Hardly ... when"
+},
+{
+"type": "mcq",
+"prompt": "Only when I got home ___ I had lost my wallet.",
+"options": [
+"I realised",
+"did I realise",
+"realised I",
+"I did realise"
+],
+"answer": 1,
+"why": "Only when ... + aux + S"
+},
+{
+"type": "order",
+"words": [
+"never",
+"have",
+"I",
+"felt",
+"so",
+"happy"
+],
+"answer": "never have I felt so happy",
+"tr": "Hiç bu kadar mutlu hissetmemiştim.",
+"why": "Never + have + I + V3"
+},
+{
+"type": "order",
+"words": [
+"under",
+"no",
+"circumstances",
+"should",
+"you",
+"open",
+"this",
+"door"
+],
+"answer": "under no circumstances should you open this door",
+"tr": "Hiçbir koşulda bu kapıyı açmamalısın.",
+"why": "Under no circumstances + aux + S"
+},
+{
+"type": "fix",
+"prompt": "Seldom we go to the cinema these days.",
+"answer": "Seldom do we go to the cinema these days.",
+"why": "do eklenir"
+},
+{
+"type": "fix",
+"prompt": "Little he knew about the surprise.",
+"answer": "Little did he know about the surprise.",
+"why": "Little did + S + V1"
+},
+{
+"type": "mcq",
+"prompt": "Not until the end of the film ___ who the killer was.",
+"options": [
+"we discovered",
+"did we discover",
+"we did discover",
+"discovered we"
+],
+"answer": 1,
+"why": "Not until + aux + S"
+},
+{
+"type": "gap",
+"prompt": "Only after the meeting ___ I understand the problem. (do, geçmiş)",
+"answers": [
+"did"
+],
+"why": "Only after + did + S + V1"
+},
+{
+"type": "fix",
+"prompt": "Not only the hotel was cheap, but it was also clean.",
+"answer": "Not only was the hotel cheap, but it was also clean.",
+"why": "Devrik: was + S"
+}
+]
+},
+"cleft": {
+"explanation": "**Cleft (yarık) cümleler** cümlenin bir bölümünü öne çıkarıp vurgular. Konuşmada ve yazıda netlik sağlar.\n\n**It-cleft**: **It + be + vurgulanan + that/who + gerisi**: Ali broke the window → **It was Ali who** broke the window (başkası değil). **It was in 2010 that** we met.\n\n**Wh-cleft (pseudo-cleft)**: **What + özne + fiil + be + vurgulanan**: I need a holiday → **What I need is** a holiday. **What surprised me was** his attitude. Eylemi vurgulamak için: **What she did was** (to) call the police.\n\nDiğerleri: **The thing that ... is**, **The reason why ... is that**, **All I want is ...**",
+"forms": [
+"It + is/was + focus + that/who + clause",
+"What + S + V + is/was + focus",
+"All (that) + S + V + is/was ...",
+"The reason (why) ... is that ..."
+],
+"examples": [
+{
+"en": "It was my mother who taught me to read.",
+"tr": "Bana okumayı öğreten annemdi."
+},
+{
+"en": "What I really need is a good night's sleep.",
+"tr": "Asıl ihtiyacım olan şey iyi bir gece uykusu."
+},
+{
+"en": "It's not the money that matters, it's the experience.",
+"tr": "Önemli olan para değil, deneyim."
+},
+{
+"en": "What worries me is the cost.",
+"tr": "Beni endişelendiren maliyet."
+},
+{
+"en": "What the study shows is that sleep affects learning.",
+"tr": "Çalışmanın gösterdiği şey, uykunun öğrenmeyi etkilediğidir."
+}
+],
+"mistakes": [
+{
+"wrong": "What I need it is rest.",
+"right": "What I need is rest.",
+"note": "Fazladan it yok."
+},
+{
+"wrong": "It was in Paris where we met.",
+"right": "It was in Paris that we met.",
+"note": "It-cleft'te that"
+},
+{
+"wrong": "The thing what I like is ...",
+"right": "The thing (that) I like is ...",
+"note": "the thing + that"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "___ was Mehmet who found the solution.",
+"options": [
+"What",
+"It",
+"That",
+"There"
+],
+"answer": 1,
+"why": "It-cleft"
+},
+{
+"type": "mcq",
+"prompt": "What I like about Istanbul ___ the Bosphorus.",
+"options": [
+"are",
+"is",
+"it is",
+"that is"
+],
+"answer": 1,
+"why": "What-cleft + is"
+},
+{
+"type": "gap",
+"prompt": "It was in 1999 ___ the earthquake happened.",
+"answers": [
+"that"
+],
+"why": "It was ... that"
+},
+{
+"type": "gap",
+"prompt": "___ I want is a quiet weekend. (Ne istiyorum = ...)",
+"answers": [
+"What",
+"All"
+],
+"why": "What/All + S + V + is"
+},
+{
+"type": "mcq",
+"prompt": "What she did ___ call the manager.",
+"options": [
+"was",
+"were",
+"is that",
+"it was"
+],
+"answer": 0,
+"why": "What she did was ..."
+},
+{
+"type": "order",
+"words": [
+"it",
+"was",
+"the",
+"noise",
+"that",
+"woke",
+"me",
+"up"
+],
+"answer": "it was the noise that woke me up",
+"tr": "Beni uyandıran gürültüydü.",
+"why": "It was + odak + that"
+},
+{
+"type": "order",
+"words": [
+"what",
+"surprised",
+"me",
+"was",
+"her",
+"reaction"
+],
+"answer": "what surprised me was her reaction",
+"tr": "Beni şaşırtan onun tepkisiydi.",
+"why": "What + V + was + odak"
+},
+{
+"type": "fix",
+"prompt": "What I need it is more practice.",
+"answer": "What I need is more practice.",
+"why": "it fazla"
+},
+{
+"type": "fix",
+"prompt": "It was my sister which called you.",
+"answer": "It was my sister who called you.",
+"why": "Kişi → who/that"
+},
+{
+"type": "mcq",
+"prompt": "The reason why I'm late ___ the traffic was terrible.",
+"options": [
+"is because of",
+"is that",
+"because",
+"that is"
+],
+"answer": 1,
+"why": "The reason why ... is that"
+},
+{
+"type": "gap",
+"prompt": "It ___ not until midnight that he came home. (be, geçmiş)",
+"answers": [
+"was"
+],
+"why": "It was not until ... that"
+},
+{
+"type": "fix",
+"prompt": "The thing what annoys me is the noise.",
+"answer": "The thing that annoys me is the noise.",
+"why": "the thing that"
+}
+]
+},
+"participle": {
+"explanation": "**Participle clauses** iki cümleyi bağlayıcı kullanmadan, daha kısa ve akademik biçimde birleştirir. Türkçedeki -ıp, -ince, -arak, -dıktan sonra eklerine benzer.\n\n**-ing (present participle)**: aynı anda ya da sebep: **Feeling** tired, I went to bed (yorgun hissettiğim için). **Walking** home, I met Ali.\n**Having + V3 (perfect participle)**: önce olan eylem: **Having finished** the report, she left (raporu bitirdikten sonra).\n**V3 (past participle)**: edilgen anlam: **Built** in 1900, the house is very old (1900'de inşa edilen ev).\n\nKural: Participle'ın öznesi ana cümlenin öznesiyle **aynı** olmalı. Yoksa \"dangling participle\" hatası olur: Walking home, it started to rain (yanlış; yağmur yürümüyor).",
+"forms": [
+"V-ing ..., S + V (aynı anda / sebep)",
+"Having + V3 ..., S + V (önce olan)",
+"V3 ..., S + V (edilgen)",
+"Not + V-ing ... (olumsuz)"
+],
+"examples": [
+{
+"en": "Feeling hungry, she made a sandwich.",
+"tr": "Acıkınca bir sandviç yaptı."
+},
+{
+"en": "Having lived in London, he speaks English well.",
+"tr": "Londra'da yaşamış olduğu için iyi İngilizce konuşuyor."
+},
+{
+"en": "Written in simple language, the book is easy to read.",
+"tr": "Sade bir dille yazıldığı için kitap kolay okunuyor."
+},
+{
+"en": "Not knowing what to say, I kept quiet.",
+"tr": "Ne diyeceğimi bilemediğim için sustum."
+},
+{
+"en": "Compared with other methods, this approach is cheaper.",
+"tr": "Diğer yöntemlerle karşılaştırıldığında bu yaklaşım daha ucuz."
+}
+],
+"mistakes": [
+{
+"wrong": "Walking down the street, the rain started.",
+"right": "Walking down the street, I got caught in the rain.",
+"note": "Özneler aynı olmalı."
+},
+{
+"wrong": "Finished the work, she went home.",
+"right": "Having finished the work, she went home.",
+"note": "Önce olan → Having + V3"
+},
+{
+"wrong": "Don't knowing the answer, I guessed.",
+"right": "Not knowing the answer, I guessed.",
+"note": "Olumsuz → Not + -ing"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "___ the bus, I ran to the stop.",
+"options": [
+"Seen",
+"Seeing",
+"Having seen it",
+"To see"
+],
+"answer": 1,
+"why": "Aynı anda → -ing"
+},
+{
+"type": "mcq",
+"prompt": "___ his homework, he went out to play.",
+"options": [
+"Finishing",
+"Having finished",
+"Finished",
+"To finish"
+],
+"answer": 1,
+"why": "Önce olan → Having + V3"
+},
+{
+"type": "gap",
+"prompt": "___ in 1453, the mosque is a major attraction. (build)",
+"answers": [
+"Built"
+],
+"why": "Edilgen → V3"
+},
+{
+"type": "gap",
+"prompt": "___ knowing the way, we used a map. (olumsuz)",
+"answers": [
+"Not"
+],
+"why": "Not + -ing"
+},
+{
+"type": "mcq",
+"prompt": "___ by the noise, the baby started crying.",
+"options": [
+"Waking",
+"Woken",
+"Having woken",
+"Wake"
+],
+"answer": 1,
+"why": "Edilgen → woken"
+},
+{
+"type": "order",
+"words": [
+"feeling",
+"tired",
+"I",
+"went",
+"to",
+"bed",
+"early"
+],
+"answer": "feeling tired I went to bed early",
+"tr": "Yorgun hissettiğim için erken yattım.",
+"why": "-ing + ana cümle"
+},
+{
+"type": "order",
+"words": [
+"having",
+"lost",
+"his",
+"keys",
+"he",
+"called",
+"a",
+"locksmith"
+],
+"answer": "having lost his keys he called a locksmith",
+"tr": "Anahtarlarını kaybettiği için bir çilingir çağırdı.",
+"why": "Having + V3"
+},
+{
+"type": "mcq",
+"prompt": "Which sentence is correct?",
+"options": [
+"Opening the door, a cold wind came in.",
+"Opening the door, I felt a cold wind.",
+"Opened the door, I felt a cold wind.",
+"Having open the door, I felt a cold wind."
+],
+"answer": 1,
+"why": "Kapıyı açan ben → özne I olmalı"
+},
+{
+"type": "fix",
+"prompt": "Don't having enough money, she stayed home.",
+"answer": "Not having enough money, she stayed home.",
+"why": "Not + -ing"
+},
+{
+"type": "mcq",
+"prompt": "___ in clear English, the instructions were easy to follow.",
+"options": [
+"Writing",
+"Written",
+"Having written",
+"Wrote"
+],
+"answer": 1,
+"why": "Edilgen → V3"
+},
+{
+"type": "gap",
+"prompt": "___ graduated, she started work immediately. (Having)",
+"answers": [
+"Having"
+],
+"why": "Having + V3"
+},
+{
+"type": "fix",
+"prompt": "Ate dinner, we watched a film.",
+"answer": "Having eaten dinner, we watched a film.",
+"why": "Having + V3"
+}
+]
+},
+"nominal": {
+"explanation": "**İsimleştirme (nominalisation)** fiil ve sıfatları isme çevirerek akademik yazıya resmî, yoğun ve nesnel bir ton verir.\n\nKonuşma dili: Prices **increased** quickly, and this **worried** people. Akademik: The rapid **increase** in prices caused widespread **concern**.\n\nSık dönüşümler: analyse → **analysis**, decide → **decision**, develop → **development**, fail → **failure**, grow → **growth**, important → **importance**, able → **ability**, reduce → **reduction**, assume → **assumption**.\n\nİsimleştirmeden sonra genelde **of** gelir: the **development of** new drugs. Ölçülü kullan: her cümleyi isimleştirmek metni ağırlaştırır.",
+"forms": [
+"verb → noun (+ of): analyse → analysis of",
+"adjective → noun: important → importance",
+"Subject (noun phrase) + verb (cause, lead to, result in)"
+],
+"examples": [
+{
+"en": "The government decided to raise taxes. → The government's decision to raise taxes...",
+"tr": "Hükümetin vergileri artırma kararı..."
+},
+{
+"en": "The growth of online shopping has changed retail.",
+"tr": "Çevrim içi alışverişin büyümesi perakendeyi değiştirdi."
+},
+{
+"en": "A reduction in sugar intake may improve health.",
+"tr": "Şeker alımının azaltılması sağlığı iyileştirebilir."
+},
+{
+"en": "The failure of the project led to job losses.",
+"tr": "Projenin başarısızlığı iş kayıplarına yol açtı."
+},
+{
+"en": "There is growing awareness of climate risks.",
+"tr": "İklim risklerine dair farkındalık artıyor."
+}
+],
+"mistakes": [
+{
+"wrong": "The develop of technology.",
+"right": "The development of technology.",
+"note": "İsim biçimi"
+},
+{
+"wrong": "Because prices increased, ...",
+"right": "(Akademik) Due to the increase in prices, ...",
+"note": "due to + isim"
+},
+{
+"wrong": "The analyse showed ...",
+"right": "The analysis showed ...",
+"note": "İsim: analysis"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "The ___ of the new law took two years.",
+"options": [
+"introduce",
+"introduction",
+"introducing of",
+"introduced"
+],
+"answer": 1,
+"why": "İsim → introduction"
+},
+{
+"type": "gap",
+"prompt": "There has been a sharp ___ in unemployment. (rise)",
+"answers": [
+"rise",
+"increase"
+],
+"why": "rise isim olarak da rise"
+},
+{
+"type": "gap",
+"prompt": "The ___ of water is essential for life. (available)",
+"answers": [
+"availability"
+],
+"why": "available → availability"
+},
+{
+"type": "mcq",
+"prompt": "Due to the ___ of the company, many people lost their jobs.",
+"options": [
+"fail",
+"failing",
+"failure",
+"failed"
+],
+"answer": 2,
+"why": "fail → failure"
+},
+{
+"type": "mcq",
+"prompt": "Our ___ is that the data are accurate.",
+"options": [
+"assume",
+"assumption",
+"assuming",
+"assumed"
+],
+"answer": 1,
+"why": "assume → assumption"
+},
+{
+"type": "order",
+"words": [
+"the",
+"growth",
+"of",
+"cities",
+"creates",
+"new",
+"problems"
+],
+"answer": "the growth of cities creates new problems",
+"tr": "Şehirlerin büyümesi yeni sorunlar yaratır.",
+"why": "isim + of"
+},
+{
+"type": "order",
+"words": [
+"a",
+"reduction",
+"in",
+"costs",
+"is",
+"necessary"
+],
+"answer": "a reduction in costs is necessary",
+"tr": "Maliyetlerde azalma gerekli.",
+"why": "reduction in"
+},
+{
+"type": "fix",
+"prompt": "The important of education cannot be denied.",
+"answer": "The importance of education cannot be denied.",
+"why": "important → importance"
+},
+{
+"type": "fix",
+"prompt": "Their decide to close the factory was unpopular.",
+"answer": "Their decision to close the factory was unpopular.",
+"why": "decide → decision"
+},
+{
+"type": "mcq",
+"prompt": "The ___ of the results took several weeks.",
+"options": [
+"analyse",
+"analysis",
+"analytical",
+"analysed"
+],
+"answer": 1,
+"why": "İsim → analysis"
+},
+{
+"type": "gap",
+"prompt": "Their ___ to adapt helped them survive. (able)",
+"answers": [
+"ability"
+],
+"why": "able → ability"
+},
+{
+"type": "fix",
+"prompt": "The develop of new vaccines is costly.",
+"answer": "The development of new vaccines is costly.",
+"why": "develop → development"
+}
+]
+}
+}

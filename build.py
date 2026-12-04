@@ -30,8 +30,21 @@ dist = ROOT / "dist"; dist.mkdir(exist_ok=True)
 (dist / "data").mkdir(exist_ok=True)
 shutil.copy(ROOT / "data" / "words.json", dist / "data" / "words.json")
 
+def build_packs():
+    """content/ -> data/*.json packs (offline lessons, readings, dictionary)"""
+    packs = {}
+    g = {}
+    for f in sorted((ROOT / "content" / "grammar").glob("*.json")):
+        g.update(json.loads(f.read_text(encoding="utf-8")))
+    packs["grammar"] = g
+    return packs
+PACKS = build_packs()
+for name, data in PACKS.items():
+    (dist / "data" / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
 docs = ROOT / "docs"; (docs / "data").mkdir(parents=True, exist_ok=True)
 shutil.copy(ROOT / "data" / "words.json", docs / "data" / "words.json")
+for name in PACKS: shutil.copy(dist / "data" / f"{name}.json", docs / "data" / f"{name}.json")
 for f in (ROOT / "pwa").iterdir():
     if f.is_file(): shutil.copy(f, docs / f.name)
 pwa_head = """<!doctype html><html lang="tr"><head><meta charset="utf-8">
@@ -49,7 +62,8 @@ pwa_head = """<!doctype html><html lang="tr"><head><meta charset="utf-8">
 html = pwa_head + page(True) + "</body></html>\n"
 (docs / "index.html").write_text(html, encoding="utf-8")
 ver = hashlib.sha1((html + (ROOT / "data" / "words.json").read_text(encoding="utf-8")).encode()).hexdigest()[:10]
-sw = (docs / "sw.js").read_text(encoding="utf-8").replace("__VERSION__", ver)
+ver = hashlib.sha1((ver + json.dumps(PACKS, sort_keys=True)).encode()).hexdigest()[:10]
+sw = (docs / "sw.js").read_text(encoding="utf-8").replace("__VERSION__", ver).replace("'data/words.json',", "'data/words.json', " + ", ".join(f"'data/{n}.json'" for n in PACKS) + ",")
 (docs / "sw.js").write_text(sw, encoding="utf-8")
 (docs / ".nojekyll").write_text("")
 print("built", ver, len(html) // 1024, "KB")

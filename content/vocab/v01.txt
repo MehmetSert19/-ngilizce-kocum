@@ -1,0 +1,300 @@
+the|det|belirli tanımlık (o, bu)|Can you close *the* door, please?|Kapıyı kapatabilir misin lütfen?
+be|v|olmak|I want to *be* a teacher.|Öğretmen olmak istiyorum.
+of|prep|-in, -ın; -den|She is a friend *of* mine.|O benim bir arkadaşım.
+and|conj|ve|I bought bread *and* milk.|Ekmek ve süt aldım.
+to|prep|-e, -a; -mek için|We walked *to* the station.|İstasyona yürüdük.
+a|det|bir|I have *a* small car.|Küçük bir arabam var.
+in|prep|içinde, -de|The keys are *in* my bag.|Anahtarlar çantamda.
+have|v|sahip olmak; -si olmak|We *have* two cats.|İki kedimiz var.
+it|pron|o (cansız/hayvan)|I lost my phone, but I found *it* later.|Telefonumu kaybettim ama sonra buldum.
+you|pron|sen, siz|Are *you* ready?|Hazır mısın?
+for|prep|için|This gift is *for* you.|Bu hediye senin için.
+not|adv|değil, -me|I am *not* tired.|Yorgun değilim.
+that|det|şu, o; -diği|*That* house is very old.|Şu ev çok eski.
+on|prep|üzerinde; -de|The book is *on* the table.|Kitap masanın üstünde.
+with|prep|ile, birlikte|I went there *with* my sister.|Oraya kız kardeşimle gittim.
+do|v|yapmak|What do you *do* on Sundays?|Pazar günleri ne yaparsın?
+as|conj|olarak; -dığı gibi|She works *as* a nurse.|Hemşire olarak çalışıyor.
+he|pron|o (erkek)|*He* lives near the sea.|Denize yakın yaşıyor.
+we|pron|biz|*We* are going home now.|Şimdi eve gidiyoruz.
+this|det|bu|*This* coffee is too hot.|Bu kahve çok sıcak.
+at|prep|-de, -da (yer, saat)|Let's meet *at* six o'clock.|Saat altıda buluşalım.
+they|pron|onlar|*They* moved to Izmir last year.|Geçen yıl İzmir'e taşındılar.
+but|conj|ama, fakat|It's small *but* comfortable.|Küçük ama rahat.
+from|prep|-den, -dan|I'm *from* Istanbul.|İstanbul'luyum.
+by|prep|tarafından; ile; yanında|This book was written *by* a doctor.|Bu kitap bir doktor tarafından yazıldı.
+will|modal|-ecek (gelecek zaman)|I *will* call you tomorrow.|Seni yarın arayacağım.
+or|conj|veya, ya da|Tea *or* coffee?|Çay mı kahve mi?
+his|det|onun (erkek)|*His* car is red.|Onun arabası kırmızı.
+say|v|söylemek, demek|What did she *say*?|Ne dedi?
+go|v|gitmek|Let's *go* to the beach.|Plaja gidelim.
+she|pron|o (kadın)|*She* speaks three languages.|Üç dil konuşuyor.
+so|adv|çok; bu yüzden|I was *so* happy to see you.|Seni gördüğüme çok sevindim.
+all|det|bütün, hepsi|*All* the students passed the exam.|Bütün öğrenciler sınavı geçti.
+about|prep|hakkında; yaklaşık|This film is *about* a young doctor.|Bu film genç bir doktor hakkında.
+if|conj|eğer|*If* it rains, we'll stay home.|Yağmur yağarsa evde kalırız.
+one|num|bir; tane|I need *one* more minute.|Bir dakikaya daha ihtiyacım var.
+my|det|benim|*My* brother is a pilot.|Ağabeyim pilot.
+know|v|bilmek; tanımak|I don't *know* his name.|Adını bilmiyorum.
+there|adv|orada; (there is) var|Is *there* a bank near here?|Buralarda banka var mı?
+which|pron|hangi; ki o|*Which* color do you prefer?|Hangi rengi tercih edersin?
+can|modal|-ebilmek|I *can* swim very well.|Çok iyi yüzebilirim.
+get|v|almak, edinmek; olmak; varmak|I'll *get* some bread on the way.|Yolda biraz ekmek alırım.
+her|det|onun (kadın); onu|I gave *her* my number.|Ona numaramı verdim.
+would|modal|-erdi; -er misin (rica)|*Would* you like some tea?|Biraz çay ister misin?
+think|v|düşünmek, sanmak|I *think* you are right.|Bence haklısın.
+like|v|sevmek, hoşlanmak|I *like* walking by the sea.|Deniz kenarında yürümeyi severim.
+more|adv|daha, daha fazla|Could you speak *more* slowly?|Daha yavaş konuşabilir misin?
+their|det|onların|*Their* house has a big garden.|Onların evinin büyük bir bahçesi var.
+your|det|senin, sizin|Is this *your* bag?|Bu senin çantan mı?
+when|adv|ne zaman; -dığında|*When* does the film start?|Film ne zaman başlıyor?
+what|pron|ne|*What* are you reading?|Ne okuyorsun?
+make|v|yapmak, üretmek|I'll *make* some coffee.|Biraz kahve yapacağım.
+time|n|zaman; kez|I don't have much *time* today.|Bugün fazla vaktim yok.
+who|pron|kim|*Who* is that man?|O adam kim?
+see|v|görmek|I can't *see* the board.|Tahtayı göremiyorum.
+up|adv|yukarı|Prices went *up* again.|Fiyatlar yine yükseldi.
+people|n|insanlar|Many *people* work from home now.|Artık birçok insan evden çalışıyor.
+some|det|biraz, bazı|I need *some* help.|Biraz yardıma ihtiyacım var.
+out|adv|dışarı|Let's go *out* tonight.|Bu akşam dışarı çıkalım.
+me|pron|beni, bana|Can you help *me*?|Bana yardım edebilir misin?
+good|adj|iyi|This is a *good* idea.|Bu iyi bir fikir.
+other|adj|diğer, başka|Where are the *other* students?|Diğer öğrenciler nerede?
+year|n|yıl|I started this job last *year*.|Bu işe geçen yıl başladım.
+well|adv|iyi, güzel bir şekilde|She speaks English very *well*.|Çok iyi İngilizce konuşuyor.
+our|det|bizim|*Our* flat is on the third floor.|Dairemiz üçüncü katta.
+very|adv|çok|It's *very* cold today.|Bugün hava çok soğuk.
+just|adv|sadece; az önce|I *just* arrived.|Az önce geldim.
+them|pron|onları, onlara|I called *them* yesterday.|Onları dün aradım.
+no|det|hiç; hayır|There is *no* milk in the fridge.|Buzdolabında hiç süt yok.
+take|v|almak, götürmek; sürmek|It will *take* two hours.|İki saat sürecek.
+because|conj|çünkü|I stayed home *because* I was ill.|Hasta olduğum için evde kaldım.
+come|v|gelmek|Can you *come* to my party?|Partime gelebilir misin?
+could|modal|-ebilirdi; -ebilir misin|*Could* you open the window?|Pencereyi açabilir misin?
+use|v|kullanmak|Can I *use* your pen?|Kalemini kullanabilir miyim?
+work|v|çalışmak; işe yaramak|My father *works* in a bank.|Babam bir bankada çalışıyor.
+then|adv|sonra; o zaman|We had dinner and *then* watched a film.|Akşam yemeği yedik, sonra film izledik.
+now|adv|şimdi|I'm busy *now*.|Şu an meşgulüm.
+also|adv|ayrıca, de|She *also* plays the piano.|Piyano da çalıyor.
+than|conj|-den (karşılaştırma)|He is taller *than* me.|Benden uzun.
+him|pron|onu, ona (erkek)|I saw *him* at the station.|Onu istasyonda gördüm.
+into|prep|içine|She walked *into* the room.|Odaya girdi.
+only|adv|sadece|I *only* have ten lira.|Sadece on liram var.
+want|v|istemek|I *want* a glass of water.|Bir bardak su istiyorum.
+look|v|bakmak; görünmek|*Look* at this photo!|Şu fotoğrafa bak!
+these|det|bunlar|*These* shoes are new.|Bu ayakkabılar yeni.
+its|det|onun (cansız)|The company changed *its* name.|Şirket adını değiştirdi.
+new|adj|yeni|I bought a *new* phone.|Yeni bir telefon aldım.
+give|v|vermek|Please *give* me the salt.|Lütfen tuzu bana ver.
+first|adj|ilk, birinci|This is my *first* visit to London.|Bu, Londra'ya ilk ziyaretim.
+way|n|yol; yöntem|Is this the *way* to the museum?|Müzenin yolu bu mu?
+thing|n|şey|I have one more *thing* to say.|Söyleyecek bir şeyim daha var.
+any|det|hiç; herhangi|Do you have *any* questions?|Hiç sorunuz var mı?
+over|prep|üzerinde; -den fazla|Over a hundred people came.|Yüzden fazla kişi geldi.
+right|adj|doğru; sağ|You are *right*.|Haklısın.
+after|prep|-den sonra|Let's talk *after* lunch.|Öğle yemeğinden sonra konuşalım.
+find|v|bulmak|I can't *find* my glasses.|Gözlüğümü bulamıyorum.
+day|n|gün|Have a nice *day*!|İyi günler!
+where|adv|nerede, nereye|*Where* do you live?|Nerede yaşıyorsun?
+most|adv|en; çoğu|This is the *most* beautiful city.|Burası en güzel şehir.
+should|modal|-meli|You *should* see a doctor.|Doktora görünmelisin.
+need|v|ihtiyacı olmak|I *need* a holiday.|Tatile ihtiyacım var.
+much|adv|çok (sayılamayan)|Thank you very *much*.|Çok teşekkür ederim.
+how|adv|nasıl|*How* do you spell your name?|Adını nasıl yazıyorsun?
+back|adv|geri|I'll be *back* in five minutes.|Beş dakikaya dönerim.
+mean|v|anlamına gelmek; kastetmek|What does this word *mean*?|Bu kelime ne anlama geliyor?
+may|modal|-ebilir (olasılık, izin)|It *may* rain this afternoon.|Öğleden sonra yağmur yağabilir.
+such|det|öyle, böyle|It was *such* a long day.|Öyle uzun bir gündü ki.
+us|pron|bizi, bize|Can you join *us* for dinner?|Akşam yemeğinde bize katılır mısın?
+here|adv|burada, buraya|Come *here*, please.|Buraya gel lütfen.
+really|adv|gerçekten|I *really* enjoyed the trip.|Geziden gerçekten keyif aldım.
+even|adv|bile|*Even* my grandmother uses a smartphone.|Büyükannem bile akıllı telefon kullanıyor.
+company|n|şirket|She works for a big *company*.|Büyük bir şirkette çalışıyor.
+those|det|şunlar, onlar|Who are *those* people?|Şu insanlar kim?
+many|det|çok (sayılabilen)|*Many* tourists visit Istanbul.|Birçok turist İstanbul'u ziyaret eder.
+child|n|çocuk|Every *child* needs love.|Her çocuğun sevgiye ihtiyacı var.
+tell|v|anlatmak, söylemek|Please *tell* me the truth.|Lütfen bana doğruyu söyle.
+last|adj|son; geçen|I saw him *last* week.|Onu geçen hafta gördüm.
+call|v|aramak (telefon); adlandırmak|I'll *call* you tonight.|Bu akşam seni ararım.
+down|adv|aşağı|Please sit *down*.|Lütfen oturun.
+yes|int|evet|*Yes*, I agree.|Evet, katılıyorum.
+before|prep|-den önce|Wash your hands *before* dinner.|Yemekten önce ellerini yıka.
+man|n|adam, erkek|A *man* asked me for directions.|Bir adam bana yol sordu.
+through|prep|içinden, boyunca|We drove *through* the forest.|Ormanın içinden geçtik.
+show|v|göstermek|Can you *show* me the photos?|Fotoğrafları bana gösterebilir misin?
+life|n|hayat|She lived a happy *life*.|Mutlu bir hayat yaşadı.
+between|prep|arasında|The shop is *between* the bank and the café.|Dükkân bankayla kafenin arasında.
+lot|n|(a lot) çok, bir sürü|I have *a lot* of work today.|Bugün çok işim var.
+feel|v|hissetmek|I *feel* much better now.|Şimdi çok daha iyi hissediyorum.
+place|n|yer|This is a nice *place* for a picnic.|Burası piknik için güzel bir yer.
+change|v|değiştirmek, değişmek|The city has *changed* a lot.|Şehir çok değişti.
+long|adj|uzun|It was a *long* journey.|Uzun bir yolculuktu.
+too|adv|de; fazla, çok|This bag is *too* heavy.|Bu çanta fazla ağır.
+pause|n|duraklama, ara|There was a short *pause* before she answered.|Cevap vermeden önce kısa bir duraklama oldu.
+still|adv|hâlâ|Are you *still* at work?|Hâlâ işte misin?
+write|v|yazmak|Please *write* your name here.|Lütfen adınızı buraya yazın.
+problem|n|sorun|We have a small *problem*.|Küçük bir sorunumuz var.
+talk|v|konuşmak|Can we *talk* later?|Sonra konuşabilir miyiz?
+try|v|denemek, çalışmak|*Try* this cake, it's delicious.|Bu keki dene, çok lezzetli.
+something|pron|bir şey|I want to eat *something*.|Bir şey yemek istiyorum.
+unclear|adj|belirsiz, net olmayan|The instructions were *unclear*.|Talimatlar net değildi.
+same|adj|aynı|We were born in the *same* year.|Aynı yıl doğduk.
+great|adj|harika; büyük|That's a *great* idea!|Bu harika bir fikir!
+number|n|sayı; numara|What's your phone *number*?|Telefon numaran ne?
+leave|v|ayrılmak; bırakmak|The train *leaves* at nine.|Tren dokuzda kalkıyor.
+little|adj|küçük; az|We have a *little* time left.|Biraz zamanımız kaldı.
+both|det|her ikisi|*Both* my parents are teachers.|Annem de babam da öğretmen.
+meet|v|buluşmak; tanışmak|Nice to *meet* you.|Tanıştığıma memnun oldum.
+help|v|yardım etmek|Can I *help* you?|Size yardım edebilir miyim?
+own|adj|kendi|I want my *own* room.|Kendi odamı istiyorum.
+ask|v|sormak; istemek|Can I *ask* a question?|Bir soru sorabilir miyim?
+part|n|parça, bölüm|The first *part* of the film was boring.|Filmin ilk bölümü sıkıcıydı.
+country|n|ülke|Turkey is a beautiful *country*.|Türkiye güzel bir ülke.
+put|v|koymak|*Put* your coat on the chair.|Ceketini sandalyeye koy.
+point|n|nokta; mesele|That's a good *point*.|Bu iyi bir nokta.
+start|v|başlamak|The meeting *starts* at ten.|Toplantı onda başlıyor.
+school|n|okul|My son walks to *school*.|Oğlum okula yürüyerek gidiyor.
+each|det|her bir|*Each* student has a laptop.|Her öğrencinin bir dizüstü bilgisayarı var.
+become|v|olmak, haline gelmek|She wants to *become* a lawyer.|Avukat olmak istiyor.
+interest|n|ilgi; faiz|He has a great *interest* in history.|Tarihe büyük ilgisi var.
+old|adj|yaşlı; eski|This bridge is very *old*.|Bu köprü çok eski.
+off|adv|kapalı; uzağa|Turn *off* the lights, please.|Lütfen ışıkları kapat.
+another|det|başka bir; bir tane daha|Can I have *another* cup?|Bir fincan daha alabilir miyim?
+different|adj|farklı|We have *different* opinions.|Farklı görüşlerimiz var.
+high|adj|yüksek|The mountain is very *high*.|Dağ çok yüksek.
+next|adj|sonraki, gelecek|See you *next* week.|Haftaya görüşürüz.
+include|v|içermek, dahil etmek|The price *includes* breakfast.|Fiyata kahvaltı dahil.
+late|adj|geç|Sorry, I'm *late*.|Pardon, geç kaldım.
+why|adv|neden|*Why* are you sad?|Neden üzgünsün?
+live|v|yaşamak|I *live* in a small town.|Küçük bir kasabada yaşıyorum.
+end|n|son|Wait until the *end* of the film.|Filmin sonuna kadar bekle.
+world|n|dünya|English is spoken all over the *world*.|İngilizce dünyanın her yerinde konuşulur.
+week|n|hafta|I go to the gym three times a *week*.|Haftada üç kez spor salonuna giderim.
+must|modal|-meli (zorunluluk)|You *must* wear a seatbelt.|Emniyet kemeri takmalısın.
+while|conj|-erken|I read *while* I wait for the bus.|Otobüsü beklerken kitap okurum.
+never|adv|asla, hiç|I have *never* been to Japan.|Hiç Japonya'ya gitmedim.
+study|v|ders çalışmak; okumak|She *studies* medicine.|Tıp okuyor.
+kind|n|tür, çeşit|What *kind* of music do you like?|Ne tür müzik seversin?
+report|n|rapor|I need to finish this *report* today.|Bu raporu bugün bitirmem gerek.
+play|v|oynamak; çalmak|The children *play* in the park.|Çocuklar parkta oynuyor.
+house|n|ev|They live in a big *house*.|Büyük bir evde yaşıyorlar.
+group|n|grup|We work in small *groups*.|Küçük gruplar halinde çalışıyoruz.
+might|modal|-ebilir (zayıf olasılık)|I *might* come later.|Belki sonra gelirim.
+home|n|ev, yuva|I'm going *home*.|Eve gidiyorum.
+course|n|kurs, ders; (of course) tabii ki|I'm taking an English *course*.|Bir İngilizce kursuna gidiyorum.
+let|v|izin vermek|*Let* me help you.|Sana yardım edeyim.
+case|n|durum; dava|In that *case*, I'll take a taxi.|O durumda taksiye binerim.
+system|n|sistem|The school uses a new *system*.|Okul yeni bir sistem kullanıyor.
+again|adv|tekrar|Can you say that *again*?|Bunu tekrar söyler misin?
+hear|v|duymak|I can't *hear* you.|Seni duyamıyorum.
+woman|n|kadın|A young *woman* opened the door.|Genç bir kadın kapıyı açtı.
+family|n|aile|I spend Sundays with my *family*.|Pazarları ailemle geçiririm.
+book|n|kitap|I'm reading a good *book*.|Güzel bir kitap okuyorum.
+seem|v|görünmek|You *seem* tired.|Yorgun görünüyorsun.
+around|prep|etrafında; civarında|We walked *around* the lake.|Gölün etrafında yürüdük.
+during|prep|sırasında|Don't talk *during* the exam.|Sınav sırasında konuşma.
+keep|v|tutmak, saklamak; devam etmek|*Keep* the change.|Para üstü kalsın.
+big|adj|büyük|They have a *big* dog.|Büyük bir köpekleri var.
+follow|v|takip etmek|*Follow* me, please.|Lütfen beni takip edin.
+every|det|her|I drink coffee *every* morning.|Her sabah kahve içerim.
+question|n|soru|That's a difficult *question*.|Bu zor bir soru.
+under|prep|altında|The cat is *under* the bed.|Kedi yatağın altında.
+important|adj|önemli|Sleep is very *important*.|Uyku çok önemli.
+always|adv|her zaman|She *always* arrives early.|Her zaman erken gelir.
+friend|n|arkadaş|He is my best *friend*.|O benim en iyi arkadaşım.
+however|adv|ancak, bununla birlikte|The plan is good. *However*, it is expensive.|Plan iyi. Ancak pahalı.
+set|v|koymak; ayarlamak; (güneş) batmak|I *set* my alarm for six.|Alarmımı altıya kurdum.
+hand|n|el|Raise your *hand* if you know.|Biliyorsan elini kaldır.
+provide|v|sağlamak|The hotel *provides* free Wi-Fi.|Otel ücretsiz Wi-Fi sağlıyor.
+small|adj|küçük|I live in a *small* flat.|Küçük bir dairede yaşıyorum.
+turn|v|dönmek; çevirmek|*Turn* left at the corner.|Köşeden sola dön.
+state|n|durum; devlet, eyalet|The road is in a bad *state*.|Yol kötü durumda.
+begin|v|başlamak|Let's *begin* the lesson.|Derse başlayalım.
+run|v|koşmak; işletmek|I *run* every morning.|Her sabah koşarım.
+since|prep|-den beri|I've lived here *since* 2015.|2015'ten beri burada yaşıyorum.
+early|adj|erken|I get up *early*.|Erken kalkarım.
+money|n|para|I don't have enough *money*.|Yeterli param yok.
+few|det|az, birkaç|I have a *few* friends in London.|Londra'da birkaç arkadaşım var.
+bring|v|getirmek|*Bring* your passport with you.|Pasaportunu yanında getir.
+market|n|pazar, piyasa|I buy vegetables at the *market*.|Sebzeleri pazardan alırım.
+information|n|bilgi|I need more *information* about the course.|Kurs hakkında daha fazla bilgiye ihtiyacım var.
+area|n|bölge, alan|This *area* is very quiet.|Bu bölge çok sessiz.
+move|v|taşınmak; hareket etmek|We *moved* to Ankara last month.|Geçen ay Ankara'ya taşındık.
+business|n|iş, ticaret|He runs a small *business*.|Küçük bir işletme yönetiyor.
+service|n|hizmet|The *service* in this restaurant is excellent.|Bu restoranın hizmeti mükemmel.
+government|n|hükümet|The *government* announced new taxes.|Hükümet yeni vergiler açıkladı.
+fact|n|gerçek, olgu|In *fact*, I agree with you.|Aslında sana katılıyorum.
+issue|n|mesele, konu|Climate change is a global *issue*.|İklim değişikliği küresel bir mesele.
+thank|v|teşekkür etmek|*Thank* you for your help.|Yardımın için teşekkürler.
+large|adj|büyük, geniş|They ordered a *large* pizza.|Büyük boy pizza sipariş ettiler.
+result|n|sonuç|The exam *results* came out today.|Sınav sonuçları bugün açıklandı.
+read|v|okumak|I *read* the news every morning.|Her sabah haberleri okurum.
+month|n|ay|I'll visit you next *month*.|Gelecek ay seni ziyaret edeceğim.
+order|n|sipariş; düzen; emir|Can I take your *order*?|Siparişinizi alabilir miyim?
+increase|v|artmak, artırmak|Prices *increased* by ten percent.|Fiyatlar yüzde on arttı.
+name|n|ad, isim|What's your *name*?|Adın ne?
+love|v|sevmek, bayılmak|I *love* this song.|Bu şarkıya bayılıyorum.
+word|n|kelime|I don't know this *word*.|Bu kelimeyi bilmiyorum.
+without|prep|-sız, -madan|I can't live *without* coffee.|Kahvesiz yaşayamam.
+open|v|açmak|Can you *open* the window?|Pencereyi açabilir misin?
+pay|v|ödemek|Can I *pay* by card?|Kartla ödeyebilir miyim?
+offer|v|teklif etmek, sunmak|They *offered* me a job.|Bana bir iş teklif ettiler.
+build|v|inşa etmek|They are *building* a new hospital.|Yeni bir hastane inşa ediyorlar.
+i|pron|ben|*I* am a student.|Ben bir öğrenciyim.
+hold|v|tutmak|*Hold* my hand.|Elimi tut.
+happen|v|olmak, meydana gelmek|What *happened* yesterday?|Dün ne oldu?
+against|prep|karşı|Are you for or *against* the plan?|Plana karşı mısın, yanında mı?
+away|adv|uzakta, uzağa|The beach is two kilometres *away*.|Plaj iki kilometre uzakta.
+job|n|iş|I start my new *job* on Monday.|Yeni işime pazartesi başlıyorum.
+buy|v|satın almak|I want to *buy* a new laptop.|Yeni bir dizüstü bilgisayar almak istiyorum.
+though|conj|-e rağmen; yine de|*Though* it was cold, we swam.|Soğuk olmasına rağmen yüzdük.
+today|adv|bugün|What are you doing *today*?|Bugün ne yapıyorsun?
+example|n|örnek|Can you give me an *example*?|Bana bir örnek verebilir misin?
+believe|v|inanmak|I can't *believe* it!|Buna inanamıyorum!
+plan|n|plan|What's the *plan* for the weekend?|Hafta sonu planı ne?
+second|adj|ikinci|This is my *second* cup of tea.|Bu ikinci çay bardağım.
+program|n|program|I watched a *program* about whales.|Balinalar hakkında bir program izledim.
+student|n|öğrenci|There are thirty *students* in the class.|Sınıfta otuz öğrenci var.
+form|n|form; biçim|Please fill in this *form*.|Lütfen bu formu doldurun.
+young|adj|genç|She is too *young* to drive.|Araba kullanmak için çok genç.
+lead|v|yönetmek, önderlik etmek; götürmek|This road *leads* to the village.|Bu yol köye çıkıyor.
+face|n|yüz|She has a kind *face*.|Sevimli bir yüzü var.
+close|v|kapatmak|Please *close* the door.|Lütfen kapıyı kapat.
+room|n|oda|My *room* is on the second floor.|Odam ikinci katta.
+hope|v|ummak|I *hope* you feel better soon.|Umarım yakında iyileşirsin.
+cost|v|(fiyatı) tutmak|How much does it *cost*?|Fiyatı ne kadar?
+head|n|baş, kafa|My *head* hurts.|Başım ağrıyor.
+car|n|araba|We went there by *car*.|Oraya arabayla gittik.
+understand|v|anlamak|I don't *understand* this question.|Bu soruyu anlamıyorum.
+hour|n|saat (süre)|The film is two *hours* long.|Film iki saat sürüyor.
+far|adv|uzak|Is the airport *far* from here?|Havalimanı buraya uzak mı?
+actually|adv|aslında|*Actually*, I'm from Bursa.|Aslında Bursalıyım.
+spend|v|harcamak; geçirmek|I *spent* the weekend at home.|Hafta sonunu evde geçirdim.
+level|n|seviye|What is your English *level*?|İngilizce seviyen ne?
+city|n|şehir|Istanbul is a huge *city*.|İstanbul devasa bir şehir.
+present|adj|mevcut; hazır bulunan|All the students were *present*.|Bütün öğrenciler oradaydı.
+less|adv|daha az|I want to spend *less* money.|Daha az para harcamak istiyorum.
+idea|n|fikir|I have no *idea*.|Hiçbir fikrim yok.
+reason|n|sebep|What's the *reason* for the delay?|Gecikmenin sebebi ne?
+learn|v|öğrenmek|I want to *learn* English.|İngilizce öğrenmek istiyorum.
+until|prep|-e kadar|The shop is open *until* nine.|Dükkân dokuza kadar açık.
+member|n|üye|She is a *member* of the club.|Kulübün üyesi.
+process|n|süreç|Learning a language is a slow *process*.|Dil öğrenmek yavaş bir süreç.
+person|n|kişi|She is a very kind *person*.|Çok nazik bir insan.
+experience|n|deneyim|Do you have any work *experience*?|İş deneyimin var mı?
+night|n|gece|I didn't sleep well last *night*.|Dün gece iyi uyumadım.
+support|v|desteklemek|My family always *supports* me.|Ailem beni her zaman destekler.
+sure|adj|emin|Are you *sure*?|Emin misin?
+sort|n|tür, çeşit|What *sort* of films do you like?|Ne tür filmlerden hoşlanırsın?
+quite|adv|oldukça|The test was *quite* easy.|Test oldukça kolaydı.
+bad|adj|kötü|The weather is *bad* today.|Bugün hava kötü.
+once|adv|bir kez; bir zamanlar|I go swimming *once* a week.|Haftada bir yüzmeye giderim.
+enough|det|yeterli|Do we have *enough* chairs?|Yeterli sandalyemiz var mı?
+although|conj|-e rağmen|*Although* he was tired, he finished the work.|Yorgun olmasına rağmen işi bitirdi.
+within|prep|içinde (süre/sınır)|I'll reply *within* two days.|İki gün içinde cevap vereceğim.
+age|n|yaş; çağ|At the *age* of ten, he moved to Izmir.|On yaşında İzmir'e taşındı.
+term|n|dönem; terim|The new *term* starts in September.|Yeni dönem eylülde başlıyor.
+whether|conj|-ip -mediği|I don't know *whether* she will come.|Gelip gelmeyeceğini bilmiyorum.
+able|adj|(be able to) -ebilmek|Will you be *able* to come?|Gelebilecek misin?
+share|v|paylaşmak|We *share* a flat.|Bir daireyi paylaşıyoruz.
+line|n|çizgi; satır; sıra|Write your name on the first *line*.|Adını ilk satıra yaz.

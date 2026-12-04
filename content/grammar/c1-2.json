@@ -1,0 +1,711 @@
+{
+"hedging": {
+"explanation": "**Hedging (temkinli dil)** akademik yazıda iddiaları ölçülü sunmak için kullanılır. Bilim insanları kesin olmadıkları şeyi kesinmiş gibi söylemez; bu, yazına güvenilirlik katar.\n\nAraçlar: **modallar** (may, might, could): This **may** explain the results. **Fiiller** (seem, appear, tend to, suggest, indicate): The data **suggest** that... Students **tend to** perform better... **Zarflar** (possibly, probably, likely, generally, to some extent): This is **likely** to increase costs. **Sıfat kalıpları**: It is **possible / likely / probable** that... **Sınırlandırma**: **in most cases, to a certain degree, relatively**.\n\nKesin dil: Social media **causes** depression. Temkinli: Social media **may contribute to** depression **in some users**.",
+"forms": [
+"may / might / could + V1",
+"seem / appear / tend + to V1",
+"The evidence suggests / indicates that ...",
+"It is likely / possible that ...",
+"be likely to + V1"
+],
+"examples": [
+{
+"en": "These results suggest that diet plays an important role.",
+"tr": "Bu sonuçlar beslenmenin önemli bir rol oynadığını düşündürüyor."
+},
+{
+"en": "Older adults tend to sleep less.",
+"tr": "Yaşlı yetişkinler daha az uyuma eğilimindedir."
+},
+{
+"en": "It is likely that prices will continue to rise.",
+"tr": "Fiyatların artmaya devam etmesi muhtemel."
+},
+{
+"en": "The new policy appears to have reduced traffic.",
+"tr": "Yeni politika trafiği azaltmış görünüyor."
+},
+{
+"en": "This may be due to a lack of funding.",
+"tr": "Bu, fon eksikliğinden kaynaklanıyor olabilir."
+}
+],
+"mistakes": [
+{
+"wrong": "This proves that all students prefer online learning.",
+"right": "This suggests that many students prefer online learning.",
+"note": "Aşırı genelleme ve kesinlik"
+},
+{
+"wrong": "It is likely to that ...",
+"right": "It is likely that ... / X is likely to ...",
+"note": "İki kalıp karışmasın"
+},
+{
+"wrong": "Students tend learning faster.",
+"right": "Students tend to learn faster.",
+"note": "tend to + V1"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "The findings ___ that exercise improves memory.",
+"options": [
+"prove",
+"suggest",
+"are proving",
+"make sure"
+],
+"answer": 1,
+"why": "Temkinli fiil → suggest"
+},
+{
+"type": "mcq",
+"prompt": "Young people ___ to use social media more than older people.",
+"options": [
+"tend",
+"are tend",
+"tending",
+"tends"
+],
+"answer": 0,
+"why": "tend to + V1"
+},
+{
+"type": "gap",
+"prompt": "It is ___ that the economy will grow next year. (muhtemel)",
+"answers": [
+"likely",
+"probable",
+"possible"
+],
+"why": "It is likely that"
+},
+{
+"type": "gap",
+"prompt": "The treatment ___ to be effective in most patients. (appear)",
+"answers": [
+"appears",
+"seems"
+],
+"why": "appear to + V1"
+},
+{
+"type": "mcq",
+"prompt": "Which sentence is the most academic?",
+"options": [
+"Phones destroy children's minds.",
+"Phones are totally bad for kids.",
+"Excessive phone use may affect children's concentration.",
+"Everyone knows phones are bad."
+],
+"answer": 2,
+"why": "may + sınırlandırma"
+},
+{
+"type": "order",
+"words": [
+"this",
+"may",
+"be",
+"due",
+"to",
+"stress"
+],
+"answer": "this may be due to stress",
+"tr": "Bu stresten kaynaklanıyor olabilir.",
+"why": "may + be due to"
+},
+{
+"type": "order",
+"words": [
+"prices",
+"are",
+"likely",
+"to",
+"rise"
+],
+"answer": "prices are likely to rise",
+"tr": "Fiyatların artması muhtemel.",
+"why": "be likely to + V1"
+},
+{
+"type": "mcq",
+"prompt": "Choose the best academic version: \"The study proves that coffee causes cancer.\"",
+"options": [
+"The study shows coffee definitely causes cancer.",
+"The study suggests that coffee may increase the risk of cancer.",
+"Coffee is cancer, the study says.",
+"Everybody knows coffee causes cancer."
+],
+"answer": 1,
+"why": "suggest + may: temkinli"
+},
+{
+"type": "fix",
+"prompt": "Women tend living longer than men.",
+"answer": "Women tend to live longer than men.",
+"why": "tend to + V1"
+},
+{
+"type": "mcq",
+"prompt": "The data ___ a link between sleep and grades.",
+"options": [
+"indicate",
+"are sure",
+"show definitely",
+"prove clearly"
+],
+"answer": 0,
+"why": "indicate temkinli"
+},
+{
+"type": "gap",
+"prompt": "This could ___ explained by cultural differences. (be)",
+"answers": [
+"be"
+],
+"why": "could be + V3"
+},
+{
+"type": "mcq",
+"prompt": "___ cases, the medicine has no side effects.",
+"options": [
+"In all",
+"In most",
+"Always in",
+"Every"
+],
+"answer": 1,
+"why": "Sınırlandırma → In most cases"
+}
+]
+},
+"subjunctive": {
+"explanation": "**Subjunctive** resmî İngilizcede istek, öneri, gereklilik bildiren yapılarda kullanılır. Fiil **yalın** halde kalır; he/she/it için bile -s almaz, be için **be** kullanılır.\n\nKalıp: **suggest / recommend / insist / demand / propose / request + that + özne + V1**: The doctor recommended **that** he **rest**. They insisted **that** she **be** present.\n\nSıfatlarla: **It is essential / vital / important / necessary that + özne + V1**: It is essential that every student **attend** the meeting.\n\nOlumsuz: **that he not go** (do kullanılmaz). İngiliz İngilizcesinde **should + V1** de kullanılır: It is important that he **should** attend.\n\nKalıplaşmış ifadeler: **If I were you**, **as it were**, **God save the King**.",
+"forms": [
+"suggest / insist / recommend + that + S + V1",
+"It is essential / vital + that + S + V1",
+"S + not + V1 (olumsuz)",
+"(BrE) that + S + should + V1"
+],
+"examples": [
+{
+"en": "The committee recommended that the plan be approved.",
+"tr": "Komite planın onaylanmasını tavsiye etti."
+},
+{
+"en": "It is vital that every child receive the vaccine.",
+"tr": "Her çocuğun aşı olması hayati önem taşıyor."
+},
+{
+"en": "She insisted that he apologise.",
+"tr": "Onun özür dilemesinde ısrar etti."
+},
+{
+"en": "I suggest that you not sign the contract yet.",
+"tr": "Sözleşmeyi henüz imzalamamanı öneririm."
+},
+{
+"en": "It is important that the data be stored securely.",
+"tr": "Verilerin güvenli şekilde saklanması önemlidir."
+}
+],
+"mistakes": [
+{
+"wrong": "I suggest that he goes.",
+"right": "I suggest that he go.",
+"note": "Resmî yapıda yalın fiil"
+},
+{
+"wrong": "It is essential that she is on time.",
+"right": "It is essential that she be on time.",
+"note": "be yalın"
+},
+{
+"wrong": "They demanded that he doesn't leave.",
+"right": "They demanded that he not leave.",
+"note": "Olumsuz: not + V1"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "The teacher suggested that she ___ more.",
+"options": [
+"reads",
+"read",
+"reading",
+"to read"
+],
+"answer": 1,
+"why": "suggest that + V1"
+},
+{
+"type": "mcq",
+"prompt": "It is essential that the patient ___ in bed.",
+"options": [
+"stays",
+"stay",
+"stayed",
+"staying"
+],
+"answer": 1,
+"why": "essential that + V1"
+},
+{
+"type": "gap",
+"prompt": "They insisted that he ___ present at the meeting. (be)",
+"answers": [
+"be",
+"should be"
+],
+"why": "be yalın"
+},
+{
+"type": "gap",
+"prompt": "I recommend that you ___ sign it yet. (olumsuz)",
+"answers": [
+"not",
+"don't",
+"should not",
+"shouldn't"
+],
+"why": "that + S + not + V1"
+},
+{
+"type": "mcq",
+"prompt": "The law requires that every driver ___ insurance.",
+"options": [
+"has",
+"have",
+"had",
+"having"
+],
+"answer": 1,
+"why": "require that + V1"
+},
+{
+"type": "order",
+"words": [
+"I",
+"suggest",
+"that",
+"he",
+"see",
+"a",
+"doctor"
+],
+"answer": "I suggest that he see a doctor",
+"tr": "Doktora görünmesini öneririm.",
+"why": "that + S + V1"
+},
+{
+"type": "order",
+"words": [
+"it",
+"is",
+"vital",
+"that",
+"she",
+"be",
+"informed"
+],
+"answer": "it is vital that she be informed",
+"tr": "Onun bilgilendirilmesi hayati önemde.",
+"why": "be + V3"
+},
+{
+"type": "fix",
+"prompt": "The manager demanded that he finishes by Friday.",
+"answer": "The manager demanded that he finish by Friday.",
+"why": "Yalın fiil"
+},
+{
+"type": "fix",
+"prompt": "It is important that everyone is on time.",
+"answer": "It is important that everyone be on time.",
+"why": "be yalın"
+},
+{
+"type": "mcq",
+"prompt": "She proposed that the meeting ___ postponed.",
+"options": [
+"is",
+"be",
+"was",
+"been"
+],
+"answer": 1,
+"why": "that + be + V3"
+},
+{
+"type": "gap",
+"prompt": "It is necessary that he ___ the form today. (complete)",
+"answers": [
+"complete",
+"should complete"
+],
+"why": "Yalın fiil"
+},
+{
+"type": "fix",
+"prompt": "We request that passengers don't smoke.",
+"answer": "We request that passengers not smoke.",
+"why": "not + V1"
+}
+]
+},
+"fronting": {
+"explanation": "**Öne alma (fronting)** normalde sonra gelen bir öğeyi cümlenin başına taşıyarak vurgu yapar ya da metni öncekiyle bağlar.\n\n**Nesne / tamlayıcıyı öne alma**: I can't stand his attitude → **His attitude** I can't stand. Konuşmada güçlü vurgu.\n**Yer zarfı + devrik**: A small house stood on the hill → **On the hill stood** a small house. (Edebi/betimleyici; fiil özneden önce.) **Here comes** the bus. **There goes** our chance.\n**Sıfat / so ... that**: **So difficult was** the exam **that** many failed. **Such was** the demand **that** tickets sold out.\n**As / though ile zıtlık**: **Tired as** she was, she kept working (yorgun olmasına rağmen).\n\nAkademik yazıda en sık: **Of particular importance is** ..., **Central to this argument is** ...",
+"forms": [
+"Object / complement + S + V",
+"Place adverbial + V + S",
+"So + adj + be + S + that ...",
+"Adj + as / though + S + be, ...",
+"Of particular importance / Central to ... + is + S"
+],
+"examples": [
+{
+"en": "On the table lay a mysterious letter.",
+"tr": "Masanın üzerinde gizemli bir mektup duruyordu."
+},
+{
+"en": "So strong was the wind that trees fell.",
+"tr": "Rüzgâr o kadar güçlüydü ki ağaçlar devrildi."
+},
+{
+"en": "Tired as I was, I couldn't sleep.",
+"tr": "Ne kadar yorgun olsam da uyuyamadım."
+},
+{
+"en": "Of particular importance is the role of teachers.",
+"tr": "Özellikle önemli olan öğretmenlerin rolüdür."
+},
+{
+"en": "That kind of behaviour I simply won't accept.",
+"tr": "Bu tür bir davranışı asla kabul etmem."
+}
+],
+"mistakes": [
+{
+"wrong": "So difficult the exam was that ...",
+"right": "So difficult was the exam that ...",
+"note": "so + sıfat + be + özne"
+},
+{
+"wrong": "On the hill a castle stood.",
+"right": "On the hill stood a castle.",
+"note": "Yer öne gelince fiil özneden önce (edebi)"
+},
+{
+"wrong": "Although tired as she was ...",
+"right": "Tired as she was ...",
+"note": "although ile birlikte kullanılmaz"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "So loud ___ that we couldn't talk.",
+"options": [
+"the music was",
+"was the music",
+"the music is being",
+"music was"
+],
+"answer": 1,
+"why": "So + adj + be + S"
+},
+{
+"type": "mcq",
+"prompt": "In the corner of the room ___ an old piano.",
+"options": [
+"stood",
+"it stood",
+"was standing it",
+"stands it"
+],
+"answer": 0,
+"why": "Yer + V + S"
+},
+{
+"type": "gap",
+"prompt": "Young ___ he was, he understood the problem. (as)",
+"answers": [
+"as",
+"though"
+],
+"why": "Adj + as + S + be"
+},
+{
+"type": "gap",
+"prompt": "___ was the demand that the shop ran out of stock. (Such)",
+"answers": [
+"Such"
+],
+"why": "Such was ... that"
+},
+{
+"type": "mcq",
+"prompt": "Of particular concern ___ the rise in youth unemployment.",
+"options": [
+"are",
+"is",
+"it is",
+"be"
+],
+"answer": 1,
+"why": "Özne tekil → is"
+},
+{
+"type": "order",
+"words": [
+"here",
+"comes",
+"the",
+"bus"
+],
+"answer": "here comes the bus",
+"tr": "İşte otobüs geliyor.",
+"why": "Here + V + S"
+},
+{
+"type": "order",
+"words": [
+"so",
+"tired",
+"was",
+"I",
+"that",
+"I",
+"fell",
+"asleep"
+],
+"answer": "so tired was I that I fell asleep",
+"tr": "O kadar yorgundum ki uyuyakaldım.",
+"why": "So + adj + be + S + that"
+},
+{
+"type": "fix",
+"prompt": "So expensive the hotel was that we left.",
+"answer": "So expensive was the hotel that we left.",
+"why": "be özneden önce"
+},
+{
+"type": "fix",
+"prompt": "Although tired as he was, he continued.",
+"answer": "Tired as he was, he continued.",
+"why": "although gereksiz"
+},
+{
+"type": "mcq",
+"prompt": "Central to the debate ___ the question of cost.",
+"options": [
+"are",
+"is",
+"it is",
+"being"
+],
+"answer": 1,
+"why": "Tekil özne → is"
+},
+{
+"type": "gap",
+"prompt": "Strange ___ it may seem, I enjoy exams. (as)",
+"answers": [
+"as",
+"though"
+],
+"why": "Strange as it may seem"
+},
+{
+"type": "mcq",
+"prompt": "Through the window ___ the morning sun.",
+"options": [
+"came",
+"it came",
+"coming",
+"comes it"
+],
+"answer": 0,
+"why": "Yer + V + S"
+}
+]
+},
+"ellipsis": {
+"explanation": "**Eksiltme (ellipsis)** ve **yerine koyma (substitution)** tekrarı önler, metni doğal ve akıcı yapar.\n\n**Yardımcı fiil ile eksiltme**: I can't swim, but my sister **can** (swim). She has finished, and so **have** I. **So / Neither + aux + S**: I love jazz. — **So do I**. I didn't go. — **Neither did I**.\n**to ile eksiltme**: I wanted to come, but I wasn't able **to**.\n**Yerine koyma**: **one / ones** isim yerine: I need a pen. Can I borrow **one**? I prefer the red **ones**. **do so** fiil öbeği yerine (resmî): He promised to help and **did so**. **so / not** cümle yerine: Is it raining? — I think **so** / I hope **not**.\n\nAkademik yazıda: **the former / the latter**, **this / such**.",
+"forms": [
+"..., but S + aux (eksiltme)",
+"So + aux + S / Neither + aux + S",
+"... to (fiil düşer)",
+"one / ones (isim yerine)",
+"I think so / I hope not",
+"do so (fiil öbeği yerine)"
+],
+"examples": [
+{
+"en": "I don't like horror films. — Neither do I.",
+"tr": "Korku filmlerini sevmem. — Ben de."
+},
+{
+"en": "She speaks French, and so does her husband.",
+"tr": "Fransızca konuşuyor, eşi de öyle."
+},
+{
+"en": "Will it rain tomorrow? — I hope not.",
+"tr": "Yarın yağmur yağar mı? — Umarım yağmaz."
+},
+{
+"en": "These shoes are too small. Do you have bigger ones?",
+"tr": "Bu ayakkabılar çok küçük. Daha büyükleri var mı?"
+},
+{
+"en": "The company promised to reduce emissions but failed to do so.",
+"tr": "Şirket emisyonları azaltma sözü verdi ama bunu yapamadı."
+}
+],
+"mistakes": [
+{
+"wrong": "I like tea. — Me too like.",
+"right": "I like tea. — So do I. / Me too.",
+"note": "So + aux + S"
+},
+{
+"wrong": "I don't smoke. — Neither I don't.",
+"right": "Neither do I.",
+"note": "neither olumsuz; tekrar not yok"
+},
+{
+"wrong": "I think yes.",
+"right": "I think so.",
+"note": "Kalıp: I think so"
+}
+],
+"exercises": [
+{
+"type": "mcq",
+"prompt": "I've been to Paris. — So ___ I.",
+"options": [
+"am",
+"do",
+"have",
+"did"
+],
+"answer": 2,
+"why": "have → So have I"
+},
+{
+"type": "mcq",
+"prompt": "She can't drive. — Neither ___ I.",
+"options": [
+"can",
+"can't",
+"do",
+"am"
+],
+"answer": 0,
+"why": "Neither + can + I"
+},
+{
+"type": "gap",
+"prompt": "Is the shop open today? — I don't think ___.",
+"answers": [
+"so"
+],
+"why": "I don't think so"
+},
+{
+"type": "gap",
+"prompt": "I don't like this shirt. Can I see the blue ___?",
+"answers": [
+"one"
+],
+"why": "Tekil isim yerine → one"
+},
+{
+"type": "mcq",
+"prompt": "Are you coming to the party? — I'd like ___, but I'm busy.",
+"options": [
+"to",
+"it",
+"so",
+"doing"
+],
+"answer": 0,
+"why": "to ile eksiltme"
+},
+{
+"type": "order",
+"words": [
+"he",
+"likes",
+"football",
+"and",
+"so",
+"do",
+"I"
+],
+"answer": "he likes football and so do I",
+"tr": "O futbolu sever, ben de.",
+"why": "so + do + I"
+},
+{
+"type": "order",
+"words": [
+"I",
+"hope",
+"not"
+],
+"answer": "I hope not",
+"tr": "Umarım öyle değildir.",
+"why": "Olumsuz yerine koyma"
+},
+{
+"type": "fix",
+"prompt": "I didn't see him. — Neither I did.",
+"answer": "Neither did I.",
+"why": "Neither + aux + S"
+},
+{
+"type": "fix",
+"prompt": "Do you think he'll win? — I think yes.",
+"answer": "I think so.",
+"why": "I think so"
+},
+{
+"type": "mcq",
+"prompt": "My old phone was better than this new ___.",
+"options": [
+"it",
+"one",
+"ones",
+"that one phone"
+],
+"answer": 1,
+"why": "one"
+},
+{
+"type": "gap",
+"prompt": "She hasn't finished, but I ___. (have)",
+"answers": [
+"have"
+],
+"why": "Yardımcı fiil ile eksiltme"
+},
+{
+"type": "mcq",
+"prompt": "Students were asked to revise the essay, and most did ___.",
+"options": [
+"it so",
+"so",
+"that",
+"this"
+],
+"answer": 1,
+"why": "did so"
+}
+]
+}
+}

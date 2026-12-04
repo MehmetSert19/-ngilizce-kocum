@@ -69,6 +69,7 @@ function vGrammar(main){
   async function getLesson(u){
     let L=await docGet('glesson_'+u.id);
     if(L) return L;
+    const G=await pack('grammar'); if(G&&G[u.id]) return {...JSON.parse(JSON.stringify(G[u.id])),uid:u.id};
     L=await askJSON(`Sen Türk yetişkinlere İngilizce gramer öğreten, oyunlaştırılmış dersler hazırlayan bir öğretmensin. ${profile()}
 Konu: "${u.title}" (seviye ${u.lvl}). Öğrenci bu konuyu sıfırdan doğru kullanarak öğrenmeli.
 JSON: {"explanation":"Türkçe, 2-4 kısa paragraf: ne zaman/neden kullanılır, Türkçeyle karşılaştır, akılda kalıcı bir ipucu",
@@ -95,13 +96,14 @@ JSON: {"explanation":"Türkçe, 2-4 kısa paragraf: ne zaman/neden kullanılır,
       askTeacher(u));
   }
   function askTeacher(u){
+    if(!aiAvailable()) return h('details',{class:'card flat'},h('summary',{},'Öğretmene sor'),h('div',{style:'margin-top:10px'},aiOffNote('Kendi cümleni kontrol ettirmek yapay zekâ gerektiriyor.')));
     const q=h('textarea',{id:'g-ask',style:'min-height:80px',placeholder:'Anlamadığını sor ya da bu yapıyla kendi cümleni yaz, kontrol edeyim.'}); const out=h('div',{class:'stack'});
     const b=h('button',{onclick:async()=>{ if(!q.value.trim())return; b.disabled=true; out.replaceChildren(spinner()); try{ const t=await askText(`${profile()}\nŞu an "${u.title}" konusunu çalışıyor. Sorusu/cümlesi: """${q.value}"""\nTürkçe, kısa, öğretmen gibi yanıt ver. Cümle yazdıysa doğru mu söyle, yanlışsa düzelt, nedenini açıkla ve bir doğru örnek daha ver.`); out.replaceChildren(...paras(t)); }catch(e){ out.replaceChildren(errBox(e)); } b.disabled=false; }},'Öğretmene sor');
     return h('details',{class:'card flat'},h('summary',{},'Öğretmene sor'),h('div',{class:'stack',style:'margin-top:10px'},q,h('div',{class:'row'},b,micButton(q)),out));
   }
   async function play(u,L,fresh){
     let ex=L.exercises||[];
-    if(fresh){ area.replaceChildren(spinner('Yeni sorular geliyor…')); try{ const r=await askJSON(`"${u.title}" (${u.lvl}) konusu için 12 YENİ oyun sorusu üret, öncekilerden farklı. Türler: mcq, gap, order, fix (her birinden en az 2). Şema: {"exercises":[{"type":"mcq","prompt":"..___..","options":[".."],"answer":0,"why":"Türkçe"},{"type":"gap","prompt":"..___..","answers":[".."],"why":".."},{"type":"order","words":[".."],"answer":"..","tr":"..","why":".."},{"type":"fix","prompt":"..","answer":"..","why":".."}]}`,{tier:'quick'}); if(r.exercises&&r.exercises.length) ex=r.exercises; }catch(e){ ex=shuffle(ex); } }
+    if(fresh&&!aiAvailable()) ex=shuffle(ex); else if(fresh){ area.replaceChildren(spinner('Yeni sorular geliyor…')); try{ const r=await askJSON(`"${u.title}" (${u.lvl}) konusu için 12 YENİ oyun sorusu üret, öncekilerden farklı. Türler: mcq, gap, order, fix (her birinden en az 2). Şema: {"exercises":[{"type":"mcq","prompt":"..___..","options":[".."],"answer":0,"why":"Türkçe"},{"type":"gap","prompt":"..___..","answers":[".."],"why":".."},{"type":"order","words":[".."],"answer":"..","tr":"..","why":".."},{"type":"fix","prompt":"..","answer":"..","why":".."}]}`,{tier:'quick'}); if(r.exercises&&r.exercises.length) ex=r.exercises; }catch(e){ ex=shuffle(ex); } }
     let k=0, hearts=3, correct=0, combo=0;
     const hud=h('div',{class:'row between'}); const bar=h('div',{class:'bar'},h('i',{style:'width:0%'})); const stage=h('div',{class:'stack'});
     area.replaceChildren(h('button',{class:'ghost',onclick:map},'← Haritaya dön'),hud,bar,stage);
