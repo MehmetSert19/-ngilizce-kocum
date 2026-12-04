@@ -292,7 +292,7 @@ async function use(name){ try{ return window.claude && window.claude.use ? await
 function mergeState(saved){ const b=DEFAULT(); const o={...b,...(saved||{})}; o.settings={...b.settings,...(saved&&saved.settings||{})}; o.reading={...b.reading,...(saved&&saved.reading||{})}; return o; }
 
 async function rawGet(key){
-  if (store.mode==='db'){ const s=await withTimeout(store.db.doc(store.base+'/'+key).get(),10000); return s.exists?s.data():null; }
+  if (store.mode==='db'){ const s=await withTimeout(store.db.doc(store.base+'/'+key).get(),10000); return s.exists?JSON.parse(JSON.stringify(s.data())):null; /* db data can be read-only: work on a copy */ }
   return lsGet(key);
 }
 async function rawSet(key,data){ lsSet(key,data); if(store.mode==='db'){ if(data==null) await store.db.doc(store.base+'/'+key).delete(); else await store.db.doc(store.base+'/'+key).set(data); } }
@@ -336,7 +336,7 @@ async function docSet(key,data){ try{ await rawSet(key,data); }catch(e){} }
 window.addEventListener('pagehide', flush);
 document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='hidden') flush(); });
 
-function day(k=todayKey()){ if(!S.days[k]) S.days[k]={sec:0,done:{},newCount:0,reviews:0,xp:0}; const d=S.days[k]; d.done=d.done||{}; return d; }
+function day(k=todayKey()){ if(!S.days||typeof S.days!=='object'||Object.isFrozen(S.days)) S.days={...(S.days||{})}; let d=S.days[k]; if(!d||Object.isFrozen(d)){ d={sec:0,newCount:0,reviews:0,xp:0,...(d||{})}; S.days[k]=d; } if(!d.done||Object.isFrozen(d.done)) d.done={...(d.done||{})}; return d; }
 function markDone(task){ const d=day(); if(!d.done[task]){ d.done[task]=true; addXP(20); save(); toast('Bugünkü planda işaretlendi ✓  +20 XP'); } }
 function addXP(n){ S.xp=(S.xp||0)+n; const d=day(); d.xp=(d.xp||0)+n; save(); updateStatus(); }
 function streak(){ let n=0; const d=new Date(); const ok=k=>{ const x=S.days[k]; return x && (x.sec>=900 || Object.keys(x.done||{}).length>=2); };
