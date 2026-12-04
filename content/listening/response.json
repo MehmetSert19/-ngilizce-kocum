@@ -1,0 +1,32 @@
+[
+{"id":"resp-1","type":"response","level":"A2–B1","title":"Günlük hayat 1","items":[
+{"say":"Do you know where the nearest pharmacy is?","options":["Yes, it's just around the corner.","I don't like medicine.","It opens at nine o'clock.","No, I'm not ill."],"answer":0,"why":"Yer sorusuna yer cevabı."},
+{"say":"Would you mind closing the window?","options":["Yes, I'm cold too.","Not at all. It is a bit windy.","The window is new.","I'd like some tea."],"answer":1,"why":"Would you mind...? → Not at all (sorun değil)."},
+{"say":"How long have you been waiting?","options":["About twenty minutes.","At the bus stop.","Since tomorrow.","I'm waiting for Ali."],"answer":0,"why":"How long → süre."},
+{"say":"I'm sorry I'm late. The traffic was terrible.","options":["Yes, I am.","Don't worry, we haven't started yet.","The traffic lights are red.","I'll take a taxi."],"answer":1,"why":"Özre anlayışla karşılık."},
+{"say":"Could I borrow your pen for a second?","options":["It's a blue pen.","Sure, here you are.","I bought it yesterday.","No, I'm not writing."],"answer":1,"why":"Ricaya: Sure, here you are."},
+{"say":"What did you think of the film?","options":["I thought it was a bit too long.","I watched it at home.","It starts at eight.","I think so."],"answer":0,"why":"Görüş sorusu."},
+{"say":"Shall we get something to eat?","options":["I ate a sandwich.","Good idea, I'm starving.","Yes, we shall.","The restaurant is closed on Monday."],"answer":1,"why":"Öneriye kabul."},
+{"say":"Is this seat taken?","options":["No, please go ahead.","I'll take it.","It's very comfortable.","Yes, I'm sitting."],"answer":0,"why":"Boş mu? → Hayır, buyurun."}
+]},
+{"id":"resp-2","type":"response","level":"B1–B2","title":"Kampüs ve iş","items":[
+{"say":"Have you finished the report for tomorrow's meeting?","options":["Almost. I just need to check the figures.","The meeting room is on the second floor.","Tomorrow is Thursday.","I reported it to the manager."],"answer":0,"why":"Durum sorusuna durum cevabı."},
+{"say":"I can't make it to the study group tonight.","options":["That's OK. I'll send you my notes.","The study group is very large.","I can make it too.","Tonight is very dark."],"answer":0,"why":"Gelemem → notları gönderirim."},
+{"say":"Why don't we ask the professor for an extension?","options":["Because she is in her office.","That's worth a try. The deadline is very tight.","The extension cable is broken.","I don't know why."],"answer":1,"why":"Why don't we...? bir öneri."},
+{"say":"The printer on this floor is out of order again.","options":["Let's use the one in the library, then.","I ordered it online.","The order was wrong.","It prints in colour."],"answer":0,"why":"Arıza → alternatif öneri."},
+{"say":"Do you happen to know when the registration deadline is?","options":["I happen to be a student.","I think it's the end of next week.","Registration is important.","Yes, I do happen."],"answer":1,"why":"Bilgi sorusuna tarih."},
+{"say":"I'm not sure this is the right way to the conference centre.","options":["Me neither. Let's check the map.","The conference was interesting.","I'm sure you are right.","The centre is very big."],"answer":0,"why":"Belirsizliğe çözüm."},
+{"say":"How did your presentation go?","options":["It went better than I expected.","I went by bus.","It's about climate change.","I'm going to present it on Friday."],"answer":0,"why":"Nasıl geçti? → değerlendirme."},
+{"say":"Weren't you supposed to be on holiday this week?","options":["Yes, but my flight was cancelled.","I'm supposed to.","Holidays are expensive.","No, it's next week's weather."],"answer":0,"why":"Beklenti sorusu → açıklama."}
+]},
+{"id":"resp-3","type":"response","level":"B2–C1","title":"Dolaylı ve kibar dil","items":[
+{"say":"I was wondering if you could look over my essay before I submit it.","options":["Of course. When do you need it back?","I wonder too.","Your essay is over there.","I submitted mine yesterday."],"answer":0,"why":"Kibar ricaya kabul + soru."},
+{"say":"You couldn't have picked a worse day for a picnic.","options":["I know. Who expected a storm in June?","Thank you, it was a great day.","I picked some flowers.","Yes, it's the best day."],"answer":0,"why":"İroni: çok kötü bir gün."},
+{"say":"I'd rather we didn't discuss this in front of the clients.","options":["Fair enough. Let's talk about it later.","The clients are very rich.","I'd rather have coffee.","We discussed it yesterday."],"answer":0,"why":"Tercih bildiren ricaya uyum."},
+{"say":"It's not like him to miss a deadline.","options":["True. Maybe something has happened.","He likes deadlines.","It's not my deadline.","He is not like me."],"answer":0,"why":"Alışılmadık davranış → endişe."},
+{"say":"Didn't the lecture start at ten?","options":["It did, but it was moved to eleven.","Yes, I didn't.","The lecture was about history.","I start at ten too."],"answer":0,"why":"Olumsuz soru → düzeltme."},
+{"say":"You might want to double-check those numbers.","options":["Thanks, I'll go through them again.","I want two numbers.","The numbers are double.","Maybe I might."],"answer":0,"why":"Kibar uyarıya teşekkür."},
+{"say":"I'm afraid the position has already been filled.","options":["That's a shame. Thanks for letting me know.","Don't be afraid.","Please fill it again.","I'm not afraid of the position."],"answer":0,"why":"Olumsuz haber → kibar kabul."},
+{"say":"So much for the quiet weekend we had planned!","options":["I know, the kids have been running around all day.","Yes, it was very quiet.","We planned a lot.","So much money."],"answer":0,"why":"So much for... = plan bozuldu."}
+]}
+]

@@ -241,7 +241,7 @@ button .tg-under,.btn .tg-under{width:100%;margin:6px 0 0;pointer-events:none}
 <nav class="bottom" id="bottom" aria-label="Ana menü"></nav>
 <div id="toast" class="toast" role="status" hidden></div>
 <script>
-const PWA_URL="https://mehmetsert19.github.io/-ngilizce-kocum/";const PWA_BUILD=true;
+const PWA_URL="";const PWA_BUILD=true;
 "use strict";
 /* let append/replaceChildren skip null/false children, like h() does */
 for (const m of ["append","replaceChildren","prepend"]){ const orig=Element.prototype[m]; Element.prototype[m]=function(...k){ return orig.apply(this,k.flat(Infinity).filter(x=>x!=null&&x!==false)); }; }
@@ -1345,11 +1345,24 @@ const PLAYER={stop:false};
 function vListening(main){
   main.append(pageHead('Dinle · anla · yaz · tekrar et','Dinleme','Önce metni görmeden dinle ve cevapla. Sonra cümle cümle tekrar dinle, eksik kelimeleri doldur, dikte et ve gölge konuşma (shadowing) yap.'));
   const area=h('div',{class:'stack'}); main.append(area);
-  const home=()=>{ area.replaceChildren();
+  const home=async()=>{ area.replaceChildren(spinner('Dinlemeler yükleniyor…'));
+    const lib=(await pack('listening'))||[]; area.replaceChildren();
+    if(lib.length){
+      area.append(h('h3',{},'Hazır dinlemeler'),h('p',{class:'small muted'},'İnternet ve anahtar gerekmez. Ses telefonunun İngilizce sesiyle okunur.'));
+      L_TYPES.forEach(t=>{ const xs=lib.filter(x=>x.type===t.id); if(!xs.length) return;
+        area.append(h('div',{class:'card flat'},h('div',{class:'row between'},h('b',{},t.name),t.tag?h('span',{class:'pill teal'},t.tag):null),h('p',{class:'small muted'},t.desc),
+          h('div',{class:'list'},xs.map(x=>h('button',{type:'button',class:'li',style:'text-align:left;width:100%',onclick:()=>{ if(t.id==='response') responseGame(x.items||[]); else player(x,t); }},h('div',{},h('strong',{},x.title),' ',h('span',{class:'small muted'},x.level||'')),icon('play'))))));
+      });
+    }
+    if(!aiAvailable()){ area.append(aiOffNote('Yeni dinleme üretmek yapay zekâ ister.')); appendOutside(); return; }
+    area.append(h('h3',{},'Yeni dinleme üret'));
     const lvl=h('select',{id:'l-lvl'},LEVELS.slice(1,5).map(x=>h('option',{selected:x===(S.level||'B1')?true:null},x)));
     const topic=h('input',{type:'text',id:'l-topic',placeholder:'Konu (boş bırakırsan ben seçerim)'});
     area.append(h('div',{class:'grid2'},h('label',{class:'field'},'Seviye',lvl),h('label',{class:'field'},'Konu',topic)));
     area.append(h('div',{class:'hub'},L_TYPES.map(t=>h('button',{type:'button',class:'hubtile',style:'text-align:left;align-items:flex-start;font-weight:400',onclick:()=>gen(t,lvl.value,topic.value.trim())},h('span',{class:'ic'},icon('ear')),h('b',{},t.name),t.tag?h('span',{class:'pill teal'},t.tag):null,h('span',{class:'small muted'},t.desc)))));
+    appendOutside();
+  };
+  const appendOutside=()=>{
     area.append(h('div',{class:'card flat'},h('span',{class:'eyebrow'},'Uygulama dışında'),h('p',{class:'small'},'Her gün bir 6 Minute English bölümü veya bir TED konuşması dinle; önce altyazısız, sonra İngilizce altyazıyla. Bilmediğin kelimeleri “Kelime › Listeler › Kendi listen”e ekle.'),
       h('div',{class:'row'},h('a',{class:'btn',href:'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english',target:'_blank',rel:'noopener'},'BBC 6 Minute English'),h('a',{class:'btn',href:'https://www.ted.com/talks',target:'_blank',rel:'noopener'},'TED Talks'))));
   };
@@ -1395,7 +1408,7 @@ JSON: {"title":"..","lines":[{"sp":"konuşmacı adı veya Narrator","text":"tek 
     qs.forEach((q,i)=>area.append(h('div',{class:'card flat'},h('span',{class:'eyebrow'},`Soru ${i+1}`),h('p',{},q.q),mcq(q,ok=>{ ans++; if(ok)cor++; if(ans===qs.length){ addXP(cor*3); markDone('input'); sc.replaceChildren(h('p',{class:'note '+(cor/qs.length>=0.7?'good':'warn')},`Doğru: ${cor}/${qs.length}. Şimdi transkripti aç ve kaçırdığın yerleri cümle cümle dinle.`)); } }))));
     area.append(sc);
     // transcript with per-sentence play
-    area.append(h('details',{class:'card flat'},h('summary',{},'Transkript (soruları cevapladıktan sonra)'),h('div',{class:'stack',style:'margin-top:10px'},lines.map((l,i)=>h('div',{class:'row',style:'align-items:flex-start;flex-wrap:nowrap'},h('button',{class:'ghost','aria-label':'Bu cümleyi dinle',onclick:()=>playOne(i)},icon('vol')),h('p',{style:'min-width:0'},l.sp&&l.sp!=='Narrator'?h('strong',{},l.sp+': '):null,l.text))))));
+    area.append(h('details',{class:'card flat'},h('summary',{},'Transkript (soruları cevapladıktan sonra)'),h('div',{class:'stack',style:'margin-top:10px'},lines.map((l,i)=>h('div',{class:'row',style:'align-items:flex-start;flex-wrap:nowrap'},h('button',{class:'ghost','aria-label':'Bu cümleyi dinle',onclick:()=>playOne(i)},icon('vol')),h('div',{style:'min-width:0'},h('p',{},l.sp&&l.sp!=='Narrator'?h('strong',{},l.sp+': '):null,l.text),l.tr?h('p',{class:'small muted',lang:'tr'},l.tr):null))))));
     // gap fill
     area.append(gapFill(lines,playOne));
     // dictation

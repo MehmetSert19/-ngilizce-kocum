@@ -41,6 +41,10 @@ def build_packs():
     for f in sorted((ROOT / "content" / "reading").glob("*.json")):
         r.extend(json.loads(f.read_text(encoding="utf-8")))
     packs["reading"] = r
+    l = []
+    for f in sorted((ROOT / "content" / "listening").glob("*.json")):
+        l.extend(json.loads(f.read_text(encoding="utf-8")))
+    packs["listening"] = l
     return packs
 PACKS = build_packs()
 for name, data in PACKS.items():
