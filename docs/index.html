@@ -634,7 +634,8 @@ const TR_CH = /[çğışöüÇĞİŞÖÜâî]/;
 const EN_HINT = /\b(the|a|an|is|are|am|was|were|be|been|to|of|and|or|in|on|at|for|from|with|by|you|i|it|its|that|this|these|those|there|have|has|had|do|does|did|will|would|can|could|should|my|your|our|their|what|how|why|when|where|who|not|they|we|he|she|if|but|so|as|about|than|more)\b/i;
 
 function tgLooksEnglish(t){
-  t=String(t||'').trim(); if(!/[A-Za-z]{2}/.test(t) || TR_CH.test(t)) return false;
+  t=String(t||'').trim(); if(!/[A-Za-z]{2}/.test(t)) return false;
+  if (TR_CH.test(t)){ const all=t.split(/\s+/).filter(Boolean); const trw=all.filter(w=>TR_CH.test(w)).length; const hints=(t.match(new RegExp(EN_HINT.source,'gi'))||[]).length; return all.length>=6 && trw/all.length<0.15 && hints>=3; }
   const ws=t.match(/[A-Za-z']+/g)||[];
   if (ws.length>=3) return EN_HINT.test(t);
   return ws.length>0 && ws.every(w=>WMAP.has(slug(w)) || EN_HINT.test(w));
@@ -689,6 +690,30 @@ function tgSentence(hit){
   return {text, block, endNode, endOff, context: full.length<=900?full.trim():''};
 }
 
+/* ---------- offline dictionary + sentence translations (packs) ---------- */
+const TG_IRR={went:'go',gone:'go',saw:'see',seen:'see',took:'take',taken:'take',made:'make',came:'come',got:'get',gotten:'get',gave:'give',given:'give',found:'find',thought:'think',told:'tell',said:'say',knew:'know',known:'know',left:'leave',felt:'feel',kept:'keep',began:'begin',begun:'begin',brought:'bring',bought:'buy',built:'build',held:'hold',stood:'stand',ran:'run',wrote:'write',written:'write',spoke:'speak',spoken:'speak',met:'meet',sat:'sit',lay:'lie',lost:'lose',paid:'pay',sent:'send',spent:'spend',taught:'teach',caught:'catch',fell:'fall',fallen:'fall',grew:'grow',grown:'grow',drew:'draw',drawn:'draw',chose:'choose',chosen:'choose',ate:'eat',eaten:'eat',drank:'drink',drunk:'drink',slept:'sleep',woke:'wake',led:'lead',lent:'lend',meant:'mean',heard:'hear',understood:'understand',was:'be',were:'be',is:'be',are:'be',am:'be',been:'be',has:'have',had:'have',did:'do',done:'do',does:'do',better:'good',best:'good',worse:'bad',worst:'bad',children:'child',men:'man',women:'woman',people:'person',feet:'foot',teeth:'tooth',mice:'mouse',lives:'life',wives:'wife'};
+function tgLemmas(w){ w=w.toLowerCase().replace(/’/g,"'").replace(/'s$/,''); const c=[w]; if(TG_IRR[w]) c.push(TG_IRR[w]);
+  const add=x=>{ if(x&&x.length>1&&!c.includes(x)) c.push(x); };
+  if(/ies$/.test(w)) add(w.slice(0,-3)+'y'); if(/ied$/.test(w)) add(w.slice(0,-3)+'y'); if(/(s|x|z|ch|sh|o)es$/.test(w)) add(w.slice(0,-2)); if(/s$/.test(w)) add(w.slice(0,-1));
+  if(/ed$/.test(w)){ add(w.slice(0,-2)); add(w.slice(0,-1)); if(/(.)\1ed$/.test(w)) add(w.slice(0,-3)); }
+  if(/ing$/.test(w)){ add(w.slice(0,-3)); add(w.slice(0,-3)+'e'); if(/(.)\1ing$/.test(w)) add(w.slice(0,-4)); }
+  if(/er$/.test(w)){ add(w.slice(0,-2)); add(w.slice(0,-1)); } if(/est$/.test(w)){ add(w.slice(0,-3)); add(w.slice(0,-2)); } if(/ly$/.test(w)){ add(w.slice(0,-2)); add(w.slice(0,-3)+'y'); }
+  return c; }
+let TG_EXTRA=null;
+async function tgExtraDict(){ if(TG_EXTRA) return TG_EXTRA; TG_EXTRA={}; const R=await pack('reading'); (R||[]).forEach(t=>(t.vocab||[]).forEach(v=>{ const k=slug(v.w); if(!TG_EXTRA[k]) TG_EXTRA[k]={tr:v.tr,pos:v.pos}; })); return TG_EXTRA; }
+async function tgDict(word){ const ex=await tgExtraDict(); for(const l of tgLemmas(word)){ const id=slug(l); const L=LEX[id]||ex[id]; if(L&&L.tr) return {...L,id,lemma:l}; } return null; }
+let TG_TR=null;
+const tgKey=t=>norm(t).replace(/\s+/g,' ');
+async function tgTrMap(){ if(TG_TR) return TG_TR; TG_TR=new Map(); const put=(en,tr)=>{ if(en&&tr) TG_TR.set(tgKey(en),tr); };
+  const R=await pack('reading'); (R||[]).forEach(t=>t.paras.forEach(p=>p.forEach(([en,tr])=>put(en,tr))));
+  const G=await pack('grammar'); Object.values(G||{}).forEach(u=>(u.examples||[]).forEach(x=>put(x.en,x.tr)));
+  const L=await pack('listening'); (L||[]).forEach(t=>(t.lines||[]).forEach(x=>put(x.text,x.tr)));
+  Object.values(LEX).forEach(v=>{ if(v.s&&v.str) put(v.s.replace(/\*/g,''),v.str); });
+  return TG_TR; }
+async function tgOfflineSentence(text){ const M=await tgTrMap(); const k=tgKey(text); if(!k) return null; if(M.has(k)) return {tr:M.get(k)};
+  if(k.length>12) for(const [en,tr] of M){ if(en.length>12 && (en.includes(k)||k.includes(en))) return {tr}; }
+  return null; }
+
 /* ---------- A: word bubble ---------- */
 function tgClose(){ if(TG.bubble){ TG.bubble.remove(); TG.bubble=null; } document.querySelectorAll('.tg-hit').forEach(x=>x.classList.remove('tg-hit')); }
 function tgPlace(b, rect){
@@ -702,7 +727,7 @@ function tgPlace(b, rect){
 }
 async function tgShowWord(hit){
   tgClose();
-  const sent=tgSentence(hit); const id=slug(hit.word.replace(/’/g,"'")); const L=LEX[id];
+  const sent=tgSentence(hit); const D=await tgDict(hit.word); const id=D?D.id:slug(hit.word.replace(/’/g,"'")); const L=D||LEX[id];
   const body=h('div',{class:'tg-body'});
   const add=WMAP.has(id)&&CARDS[id]?null:h('button',{type:'button',class:'tg-mini',onclick:()=>{ const n=addWordsToDeck([{w:hit.word.toLowerCase(),tr:body.dataset.tr||'',pos:'',s:sent.text}]); toast(n?'Kelime destene eklendi':'Bu kelime zaten destende'); tgClose(); }},icon('plus'),'Desteye');
   const b=h('div',{class:'tg-bubble',role:'dialog','aria-label':'Kelimenin anlamı'},
@@ -712,7 +737,7 @@ async function tgShowWord(hit){
       h('button',{type:'button',class:'tg-mini','aria-label':'Dinle',onclick:()=>speak(hit.word)},icon('vol')),
       h('button',{type:'button',class:'tg-mini',onclick:()=>{ tgClose(); tgToggleSentence(sent); }},'Cümleyi çevir'),
       add,
-      hit.node.parentElement.closest('.tok')&&hit.node.parentElement.closest('.tok')._explain?h('button',{type:'button',class:'tg-mini',onclick:()=>{ const t=hit.node.parentElement.closest('.tok'); tgClose(); t._explain(); }},'Ayrıntı'):null));
+      aiAvailable()&&hit.node.parentElement.closest('.tok')&&hit.node.parentElement.closest('.tok')._explain?h('button',{type:'button',class:'tg-mini',onclick:()=>{ const t=hit.node.parentElement.closest('.tok'); tgClose(); t._explain(); }},'Ayrıntı'):null));
   document.body.append(b); TG.bubble=b;
   const quick=L&&L.tr;
   body.replaceChildren(quick?h('div',{class:'tg-tr'},quick):null, h('div',{class:'tiny muted row'},h('span',{class:'spin'}),'Bu cümledeki anlamı…'));
@@ -720,7 +745,7 @@ async function tgShowWord(hit){
   const key='w|'+hit.word.toLowerCase()+'|'+hash(sent.text);
   let x=tgCacheGet(key);
   if (!x){
-    if (!aiAvailable()){ body.replaceChildren(quick?h('div',{class:'tg-tr'},quick):h('div',{class:'small muted'},'Bağlamdaki anlam için yapay zekâ gerekli (Ayarlar’dan API anahtarı ya da claude.ai linki).')); tgPlace(b,hit.rect); return; }
+    if (!aiAvailable()){ if(D&&D.lemma&&D.lemma!==hit.word.toLowerCase()) b.querySelector('.tg-pos').textContent=[D.pos,'← '+D.lemma].filter(Boolean).join(' '); body.replaceChildren(quick?h('div',{class:'tg-tr'},quick):h('div',{class:'small muted'},'Bu kelime gömülü sözlükte yok.')); tgPlace(b,hit.rect); return; }
     try{
       x=await askJSON(`Türk bir İngilizce öğrencisi (${S.level||'B1'}) şu İngilizce cümlede "${hit.word}" kelimesine dokundu.\nCümle: "${sent.text}"\nJSON: {"lemma":"sözlük hâli","pos":"Türkçe kısa tür (isim/fiil/sıfat/zarf/edat/bağlaç/zamir/phrasal verb/deyim)","tr":"BU cümledeki Türkçe anlamı, 1-4 kelime","note":"gerekirse tek kısa Türkçe cümle: kalıbın parçasıysa (phrasal verb, deyim) hangi kalıp ve anlamı ya da sık görülen farklı anlamı; yoksa boş"}`,{tier:'quick'});
       if (!x||!x.tr) throw {code:'invalid_json'};
@@ -747,9 +772,9 @@ async function tgToggleSentence(sent){
     const n=sent.endNode; if(sent.endOff<n.data.length) n.splitText(sent.endOff); n.after(u);
   } else { const t=sent.endNode.parentElement.closest('.tok')||sent.endNode; t.after(u); }
   if (navigator.vibrate) try{ navigator.vibrate(12); }catch(e){}
-  let x=tgCacheGet(key);
+  let x=tgCacheGet(key) || await tgOfflineSentence(sent.text);
   if (!x){
-    if (!aiAvailable()){ u.replaceChildren('Çeviri için yapay zekâ gerekli (Ayarlar’dan API anahtarı ya da claude.ai linki).'); return; }
+    if (!aiAvailable()){ u.replaceChildren('Bu cümlenin hazır çevirisi yok. Uygulamadaki hazır metinlerde her cümle çevrili; başka metinler için yapay zekâ gerekiyor.'); return; }
     try{
       x=await askJSON(`Şu İngilizce cümleyi doğal, akıcı Türkçeye çevir; anlamı ve tonu koru, kelime kelime çevirme.${sent.context&&sent.context!==sent.text?`\nBağlam (çevirme, sadece anlamak için): "${sent.context}"`:''}\nCümle: "${sent.text}"\nJSON: {"tr":"çeviri","hint":"cümlede Türk öğrenciye zor gelebilecek tek kalıp/yapı varsa 'kalıp = anlam' biçiminde kısa; yoksa boş"}`,{tier:'quick'});
       if (!x||!x.tr) throw {code:'invalid_json'};
@@ -1212,14 +1237,19 @@ function vReading(main){
         s.need?h('div',{class:'bar'},h('i',{style:`width:${Math.min(100,done/s.need*100)}%`})):null,
         open?h('div',{class:'row'},h('button',{class:i===cur?'primary':'',onclick:()=>setup(i)},'Metin seç')):null); })));
     const hist=Object.entries(S.reading.done||{}).sort((a,b)=>b[1].t-a[1].t).slice(0,8);
-    if(hist.length) area.append(h('h3',{},'Okuduğun son metinler'),h('div',{class:'list'},hist.map(([id,x])=>h('div',{class:'li'},h('div',{},h('div',{},x.title),h('div',{class:'tiny muted mono'},`${x.date} · ${R_STAGES[x.stage].name} · %${x.score}`)),h('button',{class:'ghost',onclick:async()=>{ const d=await docGet('rtext_'+id); if(d) render(d.r,x.stage,id); else toast('Metin bu cihazda bulunamadı'); }},'Tekrar oku')))));
+    if(hist.length) area.append(h('h3',{},'Okuduğun son metinler'),h('div',{class:'list'},hist.map(([id,x])=>h('div',{class:'li'},h('div',{},h('div',{},x.title),h('div',{class:'tiny muted mono'},`${x.date} · ${R_STAGES[x.stage].name} · %${x.score}`)),h('button',{class:'ghost',onclick:async()=>{ const L=((await pack('reading'))||[]).find(z=>z.id===id); if(L) return render(libText(L),x.stage,id); const d=await docGet('rtext_'+id); if(d) render(d.r,x.stage,id); else toast('Metin bu cihazda bulunamadı'); }},'Tekrar oku')))));
   };
-  function setup(i){
-    const s=R_STAGES[i]; area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Aşamalar'));
-    const tsel=h('select',{id:'r-topic'},h('option',{value:''},'Benim için seç'),R_TOPICS.map(t=>h('option',{},t)));
-    const own=h('input',{type:'text',id:'r-own',placeholder:'veya kendi konunu yaz'});
-    const go=h('button',{class:'primary big',onclick:()=>gen(i,own.value.trim()||tsel.value||pick(R_TOPICS))},icon('book'),'Metni hazırla');
-    area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},`${i+1}. aşama · ${s.lvl}`),h('h2',{},s.name),h('label',{class:'field'},'Konu',tsel),own,go));
+  async function setup(i){
+    const s=R_STAGES[i]; area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Aşamalar'),spinner('Kütüphane açılıyor…'));
+    const lib=((await pack('reading'))||[]).filter(x=>x.stage===i);
+    area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Aşamalar'),h('div',{class:'stack'},h('span',{class:'eyebrow'},`${i+1}. aşama · ${s.lvl}`),h('h2',{},s.name)));
+    if(lib.length) area.append(h('h3',{},'Kütüphane'),h('p',{class:'small muted'},'Her cümlenin Türkçesi hazır: cümleye uzun bas.'),h('div',{class:'list'},lib.map(x=>{ const d=S.reading.done[x.id]; return h('div',{class:'li'},h('div',{},h('div',{},h('strong',{},x.title)),h('div',{class:'tiny muted'},x.topic+(d?` · okundu %${d.score}`:''))),h('button',{class:d?'ghost':'primary',onclick:()=>render(libText(x),i,x.id)},d?'Tekrar oku':'Oku')); })));
+    if(aiAvailable()){
+      const tsel=h('select',{id:'r-topic'},h('option',{value:''},'Benim için seç'),R_TOPICS.map(t=>h('option',{},t)));
+      const own=h('input',{type:'text',id:'r-own',placeholder:'veya kendi konunu yaz'});
+      const go=h('button',{class:'primary big',onclick:()=>gen(i,own.value.trim()||tsel.value||pick(R_TOPICS))},icon('book'),'Metni hazırla');
+      area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},'Yapay zekâ ile yeni metin'),h('label',{class:'field'},'Konu',tsel),own,go));
+    } else if(!lib.length) area.append(aiOffNote('Bu aşamada yeni metin üretmek yapay zekâ gerektiriyor.'));
   }
   async function gen(i,topic){
     const s=R_STAGES[i]; area.replaceChildren(spinner('Metin yazılıyor…'));
@@ -1239,7 +1269,7 @@ JSON: {"title":"..","text":"paragraflar \\n\\n ile",
     const textEl=h('div',{class:'reading stack'});
     const paraList=String(r.text||'').split(/\n\s*\n|\n/).filter(p=>p.trim());
     paraList.forEach((p,pi)=>{ const pe=h('p',{}); p.split(/(\s+)/).forEach((tok,ti)=>{ if(/^\s+$/.test(tok)){ pe.append(tok); return; } const core=tok.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g,''); if(!core){ pe.append(tok); return; } const pre=tok.slice(0,tok.indexOf(core)), post=tok.slice(tok.indexOf(core)+core.length); const sp=h('span',{class:'tok'+(bank.has(slug(core))?' known':''),'data-p':pi,tabindex:'0',role:'button'},core); sp._explain=()=>explain(sp,paraList[pi]); sp.onkeydown=e=>{ if(e.key==='Enter') explain(sp,paraList[pi]); }; pe.append(pre,sp,post); }); textEl.append(pe); });
-    area.append(h('div',{class:'row'},h('span',{class:'pill lvl'},R_STAGES[stage].lvl),h('span',{class:'pill'},wordsIn(r.text)+' kelime')),h('h2',{},r.title||''),
+    area.append(h('div',{class:'row'},h('span',{class:'pill lvl'},R_STAGES[stage].lvl),h('span',{class:'pill'},wordsIn(r.text)+' kelime')),h('h2',{},r.title||''),r.note?h('p',{class:'tiny muted'},r.note):null,
       h('div',{class:'row'},speakBtn(String(r.text).replace(/\n+/g,' '),'Metni dinle'),h('button',{onclick:stopSpeak},icon('stop'),'Durdur')),
       h('div',{class:'card'},textEl));
     // questions
@@ -1254,11 +1284,13 @@ JSON: {"title":"..","text":"paragraflar \\n\\n ile",
     // TOEFL complete-the-words on the first paragraph
     area.append(completeWords(paraList.find(p=>wordsIn(p)>40)||paraList[0]||''));
     // summary
-    if(r.summary_prompt){ const ta=h('textarea',{id:'r-sum',style:'min-height:110px'}); const fb=h('div',{class:'stack'}); const b=h('button',{class:'primary',onclick:async()=>{ if(wordsIn(ta.value)<12){toast('Biraz daha yaz.');return;} b.disabled=true; fb.replaceChildren(spinner()); try{ const x=await askJSON(`${profile()}\nMetin:\n${r.text}\n\nGörev: ${r.summary_prompt}\nÖğrencinin özeti: """${ta.value}"""\nJSON: {"comment":"Türkçe 2-3 cümle: ana fikir doğru mu, kendi cümleleri mi, eksik ne","errors":[{"o":"hatalı kısım","c":"düzeltilmiş","type":"kategori","note":"Türkçe"}],"better":"model özet"}`); showFeedback(fb,x,'okuma'); addXP(10); }catch(e){ fb.replaceChildren(errBox(e)); } b.disabled=false; }},'Kontrol et');
+    if(r.summary_prompt&&!aiAvailable()){ const ta=h('textarea',{id:'r-sum',style:'min-height:110px'}); const ms=h('div',{class:'note',hidden:true},h('div',{class:'tiny muted'},'Örnek özet'),r.model_summary||''); area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},'Kendi cümlelerinle özetle'),h('p',{},r.summary_prompt),ta,h('div',{class:'row'},h('button',{class:'primary',onclick:()=>{ if(wordsIn(ta.value)<12){toast('Biraz daha yaz.');return;} ms.hidden=false; addXP(5); }},'Örnek özetle karşılaştır'),micButton(ta)),ms,aiOffNote('Özetinin düzeltilmesi yapay zekâ gerektiriyor.'))); }
+    else if(r.summary_prompt){ const ta=h('textarea',{id:'r-sum',style:'min-height:110px'}); const fb=h('div',{class:'stack'}); const b=h('button',{class:'primary',onclick:async()=>{ if(wordsIn(ta.value)<12){toast('Biraz daha yaz.');return;} b.disabled=true; fb.replaceChildren(spinner()); try{ const x=await askJSON(`${profile()}\nMetin:\n${r.text}\n\nGörev: ${r.summary_prompt}\nÖğrencinin özeti: """${ta.value}"""\nJSON: {"comment":"Türkçe 2-3 cümle: ana fikir doğru mu, kendi cümleleri mi, eksik ne","errors":[{"o":"hatalı kısım","c":"düzeltilmiş","type":"kategori","note":"Türkçe"}],"better":"model özet"}`); showFeedback(fb,x,'okuma'); addXP(10); }catch(e){ fb.replaceChildren(errBox(e)); } b.disabled=false; }},'Kontrol et');
       area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},'Kendi cümlelerinle özetle'),h('p',{},r.summary_prompt),ta,h('div',{class:'row'},b,micButton(ta)),fb)); }
   }
   home();
 }
+function libText(x){ return {title:x.title,note:x.note,text:x.paras.map(p=>p.map(z=>z[0]).join(' ')).join('\n\n'),questions:x.questions,vocab:x.vocab,summary_prompt:x.summary_prompt,model_summary:x.model_summary}; }
 /* tap-to-explain a word (or a growing phrase) in its sentence */
 async function explain(span, paragraph){
   const toks=[...span.parentNode.querySelectorAll('.tok')]; let a=toks.indexOf(span), b=a;

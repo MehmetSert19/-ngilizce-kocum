@@ -1,0 +1,114 @@
+[
+{"id":"s3-library","stage":2,"topic":"Günlük hayat (duyuru)","title":"Library Changes This Semester",
+"paras":[
+[["To all students and staff: Please read the following information about changes to library services this semester.","Tüm öğrencilere ve personele: Lütfen bu dönem kütüphane hizmetlerindeki değişikliklerle ilgili aşağıdaki bilgileri okuyun."]]
+,[["Opening hours: From 15 September, the main library will be open from 8 a.m. to midnight on weekdays.","Çalışma saatleri: 15 Eylül'den itibaren ana kütüphane hafta içi sabah 8'den gece yarısına kadar açık olacak."],["At weekends, it will open at 10 a.m. and close at 8 p.m.","Hafta sonları sabah 10'da açılıp akşam 8'de kapanacak."],["During the exam period in January, the second floor will stay open 24 hours a day.","Ocaktaki sınav döneminde ikinci kat günün 24 saati açık kalacak."]]
+,[["Borrowing rules: Undergraduate students may now borrow up to fifteen books at a time, an increase from ten.","Ödünç alma kuralları: Lisans öğrencileri artık bir seferde on yerine on beş kitaba kadar ödünç alabilir."],["The loan period remains three weeks.","Ödünç süresi üç hafta olarak kalıyor."],["However, the fine for late returns will rise from 1 lira to 2 liras per book per day.","Ancak geç iadelerde ceza kitap başına günlük 1 liradan 2 liraya çıkacak."],["Books can be renewed online twice, unless another student has reserved them.","Kitaplar, başka bir öğrenci ayırtmadıysa çevrim içi olarak iki kez yenilenebilir."]]
+,[["Group study rooms: The six group study rooms on the third floor must now be booked in advance through the library website.","Grup çalışma odaları: Üçüncü kattaki altı grup çalışma odasının artık kütüphane web sitesi üzerinden önceden ayırtılması gerekiyor."],["Each booking is limited to two hours, and groups must have at least three members.","Her rezervasyon iki saatle sınırlı ve grupların en az üç kişiden oluşması gerekiyor."],["Rooms that are not used within fifteen minutes of the start time will be released to other students.","Başlangıç saatinden sonraki on beş dakika içinde kullanılmayan odalar diğer öğrencilere açılacak."]]
+,[["Food and drink: Water in closed bottles is allowed in all areas.","Yiyecek ve içecek: Kapalı şişede su her alanda serbesttir."],["Hot drinks and snacks may only be consumed in the new café on the ground floor.","Sıcak içecekler ve atıştırmalıklar yalnızca zemin kattaki yeni kafede tüketilebilir."]]
+,[["If you have any questions, please contact the information desk or send an email to library@uni.edu.","Sorularınız varsa lütfen danışma masasıyla iletişime geçin ya da library@uni.edu adresine e-posta gönderin."]]
+],
+"questions":[
+{"q":"What is the main purpose of this notice?","type":"amaç","options":["To advertise a new café","To inform users about new library rules and services","To announce exam dates","To ask students to return books"],"answer":1,"why":"Değişiklikleri duyuruyor."},
+{"q":"When will the library be open 24 hours?","type":"detay","options":["Every weekend","During the January exam period, on the second floor","From 15 September","Never"],"answer":1,"why":"Ocak sınav dönemi, ikinci kat."},
+{"q":"How many books can an undergraduate borrow now?","type":"detay","options":["Ten","Twelve","Fifteen","Twenty"],"answer":2,"why":"up to fifteen"},
+{"q":"What happens if a group does not arrive within 15 minutes?","type":"detay","options":["They pay a fine.","They lose the room.","They get an extra hour.","Nothing happens."],"answer":1,"why":"Oda başkalarına açılır."},
+{"q":"The word \"renewed\" in paragraph 3 is closest in meaning to:","type":"bağlamda kelime","options":["returned","extended","bought","lost"],"answer":1,"why":"Süresi uzatılmak."},
+{"q":"Where can a student drink coffee?","type":"çıkarım","options":["In the group study rooms","On the second floor","Only in the ground-floor café","Anywhere in the library"],"answer":2,"why":"Sıcak içecek sadece kafede."}
+],
+"vocab":[
+{"w":"in advance","pos":"kalıp","tr":"önceden","s":"Rooms must be booked *in advance*."},
+{"w":"fine","pos":"isim","tr":"para cezası","s":"The *fine* for late returns will rise."},
+{"w":"renew","pos":"fiil","tr":"yenilemek, süresini uzatmak","s":"Books can be *renewed* online."},
+{"w":"reserve","pos":"fiil","tr":"ayırtmak","s":"...unless another student has *reserved* them."},
+{"w":"release","pos":"fiil","tr":"serbest bırakmak, açmak","s":"Rooms will be *released* to other students."},
+{"w":"consume","pos":"fiil","tr":"tüketmek","s":"Snacks may only be *consumed* in the café."}
+],
+"summary_prompt":"In 2-3 sentences, summarise the most important changes for students.",
+"model_summary":"The library will have longer hours and will open 24 hours on one floor during exams. Students can borrow more books, but late fines will be higher. Group rooms must be booked online, and food and hot drinks are only allowed in the new café."},
+
+{"id":"s3-ferry-news","stage":2,"topic":"Haber","title":"City Launches Electric Ferries",
+"paras":[
+[["Istanbul's first fully electric passenger ferries began service on Monday, marking an important step in the city's plan to reduce pollution on the Bosphorus.","İstanbul'un ilk tamamen elektrikli yolcu vapurları pazartesi günü hizmete başladı; bu, şehrin Boğaz'daki kirliliği azaltma planında önemli bir adım."]]
+,[["The two new vessels, each able to carry 300 passengers, will operate between Kadıköy and Karaköy.","Her biri 300 yolcu taşıyabilen iki yeni gemi Kadıköy ile Karaköy arasında çalışacak."],["According to the city's transport department, they will save around 1,200 tonnes of carbon dioxide emissions per year compared with the diesel ferries they replace.","Şehrin ulaşım dairesine göre, yerini aldıkları dizel vapurlara kıyasla yılda yaklaşık 1.200 ton karbondioksit emisyonu tasarruf edecekler."]]
+,[["The ferries are charged for twenty minutes at each pier while passengers get on and off.","Vapurlar her iskelede yolcular inip binerken yirmi dakika şarj ediliyor."],["Engineers say the batteries are designed to last at least ten years.","Mühendisler bataryaların en az on yıl dayanacak şekilde tasarlandığını söylüyor."],["Passengers will also notice a difference: the electric ferries are much quieter and produce no smell of fuel.","Yolcular da farkı fark edecek: elektrikli vapurlar çok daha sessiz ve yakıt kokusu çıkarmıyor."]]
+,[["\"I usually read on the ferry, and today it was so quiet that I could hear the seagulls,\" said Elif Kaya, a teacher who travels to work by boat every day.","Her gün işe vapurla giden öğretmen Elif Kaya, \"Vapurda genelde kitap okurum, bugün o kadar sessizdi ki martıları duyabildim,\" dedi."]]
+,[["Not everyone is convinced, however.","Ancak herkes ikna olmuş değil."],["Some critics point out that each electric ferry cost almost twice as much as a traditional one.","Bazı eleştirmenler her elektrikli vapurun geleneksel bir vapurun neredeyse iki katına mal olduğuna dikkat çekiyor."],["Others worry about what will happen on stormy days, when more power is needed.","Diğerleri daha fazla güç gerektiğinde fırtınalı günlerde ne olacağından endişe ediyor."],["City officials reply that lower fuel and maintenance costs will cover the extra price within eight years.","Şehir yetkilileri ise daha düşük yakıt ve bakım maliyetlerinin ek fiyatı sekiz yıl içinde karşılayacağını söylüyor."]]
+,[["If the first year is successful, the city plans to add six more electric ferries by 2030.","İlk yıl başarılı olursa şehir 2030'a kadar altı elektrikli vapur daha eklemeyi planlıyor."]]
+],
+"questions":[
+{"q":"What is the article mainly about?","type":"ana fikir","options":["A ferry accident","The start of electric ferry service in Istanbul","Problems with diesel fuel prices","A new bridge over the Bosphorus"],"answer":1,"why":"Elektrikli vapurların başlaması."},
+{"q":"How do the ferries charge their batteries?","type":"detay","options":["At night in a garage","With solar panels","At the piers while passengers get on and off","They don't need charging"],"answer":2,"why":"İskelede 20 dakika şarj."},
+{"q":"Why does the writer include Elif Kaya's comment?","type":"yazarın amacı","options":["To show a passenger's positive experience","To criticise the ferries","To explain the cost","To give technical details"],"answer":0,"why":"Yolcu deneyimi örneği."},
+{"q":"The word \"convinced\" in paragraph 5 is closest in meaning to:","type":"bağlamda kelime","options":["persuaded","surprised","employed","confused"],"answer":0,"why":"İkna olmuş."},
+{"q":"According to the article, which is a concern of critics?","type":"detay","options":["The ferries are too slow.","The ferries are expensive.","The ferries are too small.","The ferries smell of fuel."],"answer":1,"why":"Neredeyse iki kat pahalı."},
+{"q":"What can be inferred about the future of the project?","type":"çıkarım","options":["It will stop next year.","It depends on how well the first year goes.","All ferries will be electric next month.","The diesel ferries will return."],"answer":1,"why":"\"If the first year is successful...\""}
+],
+"vocab":[
+{"w":"launch","pos":"fiil","tr":"başlatmak, faaliyete geçirmek","s":"City *launches* electric ferries."},
+{"w":"vessel","pos":"isim","tr":"gemi, tekne","s":"The two new *vessels* will operate..."},
+{"w":"emission","pos":"isim","tr":"salım, emisyon","s":"...carbon dioxide *emissions* per year."},
+{"w":"critic","pos":"isim","tr":"eleştirmen","s":"Some *critics* point out..."},
+{"w":"maintenance","pos":"isim","tr":"bakım","s":"Lower fuel and *maintenance* costs..."},
+{"w":"cover","pos":"fiil","tr":"karşılamak","s":"...will *cover* the extra price."}
+],
+"summary_prompt":"Summarise the news article in 2-3 sentences, including one positive and one negative point.",
+"model_summary":"Istanbul has started using its first electric ferries between Kadıköy and Karaköy. They reduce carbon emissions and are quieter for passengers. However, critics say they are expensive and may have problems in stormy weather."},
+
+{"id":"s3-email","stage":2,"topic":"İş yazışması","title":"Email: Change of Plans",
+"paras":[
+[["Subject: Team trip – change of date and location","Konu: Ekip gezisi – tarih ve yer değişikliği"]]
+,[["Dear colleagues,","Sevgili çalışma arkadaşlarım,"]]
+,[["I'm writing to let you know about some changes to our team trip next month.","Gelecek ayki ekip gezimizdeki bazı değişiklikleri size bildirmek için yazıyorum."],["As you know, we originally planned to spend two days at a hotel in Abant on 14 and 15 October.","Bildiğiniz gibi başlangıçta 14 ve 15 Ekim'de Abant'ta bir otelde iki gün geçirmeyi planlamıştık."],["Unfortunately, the hotel has informed us that it will be closed for repairs during that week.","Ne yazık ki otel o hafta tadilat nedeniyle kapalı olacağını bize bildirdi."]]
+,[["After looking at several options, we have booked a hotel in Sapanca for 21 and 22 October instead.","Birkaç seçeneğe baktıktan sonra bunun yerine 21 ve 22 Ekim için Sapanca'da bir otel ayırttık."],["The new hotel is closer to Istanbul, so the bus journey will take about two hours rather than four.","Yeni otel İstanbul'a daha yakın, bu yüzden otobüs yolculuğu dört saat yerine yaklaşık iki saat sürecek."],["The programme will stay mostly the same: workshops on the first day, and outdoor activities on the second.","Program büyük ölçüde aynı kalacak: ilk gün atölyeler, ikinci gün açık hava etkinlikleri."]]
+,[["I realise that the new dates may not be convenient for everyone.","Yeni tarihlerin herkes için uygun olmayabileceğinin farkındayım."],["If you cannot attend, please let me know by Friday so that we can cancel your room without paying a fee.","Katılamayacaksanız, odanızı ücret ödemeden iptal edebilmemiz için lütfen cuma gününe kadar bana bildirin."],["Also, if you have any dietary requirements, please fill in the short online form that I will send tomorrow.","Ayrıca özel beslenme ihtiyaçlarınız varsa, yarın göndereceğim kısa çevrim içi formu doldurun."]]
+,[["Thank you for your understanding.","Anlayışınız için teşekkür ederim."],["I'm sure it will still be a great trip.","Eminim yine harika bir gezi olacak."]]
+,[["Best regards,","Saygılarımla,"],["Zeynep Arslan, Office Manager","Zeynep Arslan, Ofis Müdürü"]]
+],
+"questions":[
+{"q":"Why did the trip have to change?","type":"detay","options":["The weather was bad.","The hotel in Abant would be closed for repairs.","Too many people cancelled.","The bus company was not available."],"answer":1,"why":"Otel tadilat için kapalı."},
+{"q":"What is one advantage of the new location?","type":"detay","options":["It is cheaper.","It has more activities.","It is closer, so the journey is shorter.","It is by the sea."],"answer":2,"why":"İki saat yerine dört değil."},
+{"q":"What should employees do if they cannot attend?","type":"detay","options":["Pay a fee","Tell Zeynep by Friday","Fill in a form tomorrow","Book their own hotel"],"answer":1,"why":"Cuma gününe kadar bildirin."},
+{"q":"The word \"convenient\" in paragraph 5 means:","type":"bağlamda kelime","options":["suitable","expensive","exciting","difficult"],"answer":0,"why":"Uygun."},
+{"q":"What will Zeynep send tomorrow?","type":"detay","options":["The new programme","A form about food needs","The bus tickets","The hotel bill"],"answer":1,"why":"dietary requirements formu"},
+{"q":"What is the tone of the email?","type":"yazarın tavrı","options":["Angry","Polite and positive","Worried and sad","Humorous"],"answer":1,"why":"Kibar ve olumlu."}
+],
+"vocab":[
+{"w":"originally","pos":"zarf","tr":"başlangıçta","s":"We *originally* planned to spend two days..."},
+{"w":"inform","pos":"fiil","tr":"bildirmek","s":"The hotel has *informed* us..."},
+{"w":"convenient","pos":"sıfat","tr":"uygun","s":"The new dates may not be *convenient*."},
+{"w":"attend","pos":"fiil","tr":"katılmak","s":"If you cannot *attend*, let me know."},
+{"w":"dietary requirements","pos":"isim","tr":"özel beslenme ihtiyaçları","s":"If you have any *dietary requirements*..."},
+{"w":"instead","pos":"zarf","tr":"onun yerine","s":"We have booked a hotel in Sapanca *instead*."}
+],
+"summary_prompt":"Write a 2-3 sentence summary of the email for a colleague who did not read it.",
+"model_summary":"Our team trip has moved from Abant to Sapanca because the first hotel will be closed for repairs. The new dates are 21-22 October, and the bus journey will be shorter. Tell Zeynep by Friday if you can't come, and fill in the food form she sends."},
+
+{"id":"s3-guide","stage":2,"topic":"Rehber yazısı","title":"How to Sleep Better: Five Simple Tips",
+"paras":[
+[["Many adults do not get the seven to nine hours of sleep that experts recommend.","Birçok yetişkin uzmanların önerdiği yedi ila dokuz saatlik uykuyu alamıyor."],["Poor sleep can affect your mood, your memory and even your immune system.","Kötü uyku ruh halinizi, hafızanızı ve hatta bağışıklık sisteminizi etkileyebilir."],["The good news is that small changes in your daily habits can make a big difference.","İyi haber şu ki günlük alışkanlıklarınızdaki küçük değişiklikler büyük fark yaratabilir."]]
+,[["1. Keep a regular schedule.","1. Düzenli bir program tutun."],["Try to go to bed and wake up at the same time every day, even at weekends.","Hafta sonları dahil her gün aynı saatte yatıp kalkmaya çalışın."],["Your body has an internal clock, and it works best when it is not confused by sudden changes.","Vücudunuzun bir iç saati vardır ve ani değişikliklerle karışmadığında en iyi şekilde çalışır."]]
+,[["2. Watch what you drink.","2. Ne içtiğinize dikkat edin."],["Caffeine can stay in your body for up to eight hours, so avoid coffee and strong tea in the afternoon.","Kafein vücudunuzda sekiz saate kadar kalabilir, bu yüzden öğleden sonra kahve ve demli çaydan kaçının."],["Alcohol may make you sleepy at first, but it often wakes you up later in the night.","Alkol başta uykunuzu getirebilir ama çoğu zaman gecenin ilerleyen saatlerinde sizi uyandırır."]]
+,[["3. Put your phone away.","3. Telefonunuzu uzağa koyun."],["The blue light from screens tells your brain that it is still daytime.","Ekranlardan gelen mavi ışık beyninize hâlâ gündüz olduğunu söyler."],["Stop using screens at least thirty minutes before bed and read a paper book instead.","Yatmadan en az otuz dakika önce ekran kullanmayı bırakın ve onun yerine basılı bir kitap okuyun."]]
+,[["4. Make your bedroom dark, quiet and cool.","4. Yatak odanızı karanlık, sessiz ve serin yapın."],["Most people sleep best when the room is between 16 and 19 degrees.","Çoğu insan oda 16 ile 19 derece arasındayken en iyi uyur."]]
+,[["5. Get some daylight.","5. Biraz gün ışığı alın."],["Spending time outside in the morning helps to set your internal clock.","Sabahları dışarıda vakit geçirmek iç saatinizi ayarlamaya yardımcı olur."],["Even a ten-minute walk can help you feel sleepy at the right time in the evening.","On dakikalık bir yürüyüş bile akşam doğru saatte uykunuzun gelmesine yardımcı olabilir."]]
+],
+"questions":[
+{"q":"What is the purpose of this text?","type":"amaç","options":["To sell a sleeping product","To give practical advice about sleep","To report a scientific study","To tell a personal story"],"answer":1,"why":"Pratik ipuçları veriyor."},
+{"q":"Why should you avoid coffee in the afternoon?","type":"detay","options":["It is bad for your teeth.","Caffeine can stay in your body for many hours.","It makes you hungry.","It is expensive."],"answer":1,"why":"Sekiz saate kadar kalabilir."},
+{"q":"What does the text say about alcohol?","type":"detay","options":["It always helps sleep.","It may wake you up later in the night.","It has no effect on sleep.","It is better than coffee."],"answer":1,"why":"Gece sonra uyandırır."},
+{"q":"The word \"internal\" in paragraph 2 is closest in meaning to:","type":"bağlamda kelime","options":["inside","expensive","outside","modern"],"answer":0,"why":"İç."},
+{"q":"Which of the following is NOT one of the tips?","type":"NOT/EXCEPT","options":["Read a paper book before bed","Sleep in a warm room","Go to bed at the same time","Spend time outside in the morning"],"answer":1,"why":"Serin oda öneriliyor."},
+{"q":"Why does the text recommend morning daylight?","type":"detay","options":["It gives vitamin D only.","It helps set your internal clock.","It makes you hungry.","It improves your eyesight."],"answer":1,"why":"İç saati ayarlar."}
+],
+"vocab":[
+{"w":"recommend","pos":"fiil","tr":"önermek, tavsiye etmek","s":"...the sleep that experts *recommend*."},
+{"w":"affect","pos":"fiil","tr":"etkilemek","s":"Poor sleep can *affect* your mood."},
+{"w":"immune system","pos":"isim","tr":"bağışıklık sistemi","s":"...and even your *immune system*."},
+{"w":"habit","pos":"isim","tr":"alışkanlık","s":"Small changes in your daily *habits*..."},
+{"w":"avoid","pos":"fiil","tr":"kaçınmak","s":"*Avoid* coffee in the afternoon."},
+{"w":"internal","pos":"sıfat","tr":"iç, dahili","s":"Your body has an *internal* clock."}
+],
+"summary_prompt":"Summarise the five tips in 2-3 sentences using your own words.",
+"model_summary":"To sleep better, keep the same bedtime every day and avoid caffeine and alcohol later in the day. Stop using screens before bed and keep your bedroom dark, quiet and cool. Getting daylight in the morning also helps your body clock."}
+]

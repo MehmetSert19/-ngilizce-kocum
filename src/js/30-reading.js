@@ -19,14 +19,19 @@ function vReading(main){
         s.need?h('div',{class:'bar'},h('i',{style:`width:${Math.min(100,done/s.need*100)}%`})):null,
         open?h('div',{class:'row'},h('button',{class:i===cur?'primary':'',onclick:()=>setup(i)},'Metin seç')):null); })));
     const hist=Object.entries(S.reading.done||{}).sort((a,b)=>b[1].t-a[1].t).slice(0,8);
-    if(hist.length) area.append(h('h3',{},'Okuduğun son metinler'),h('div',{class:'list'},hist.map(([id,x])=>h('div',{class:'li'},h('div',{},h('div',{},x.title),h('div',{class:'tiny muted mono'},`${x.date} · ${R_STAGES[x.stage].name} · %${x.score}`)),h('button',{class:'ghost',onclick:async()=>{ const d=await docGet('rtext_'+id); if(d) render(d.r,x.stage,id); else toast('Metin bu cihazda bulunamadı'); }},'Tekrar oku')))));
+    if(hist.length) area.append(h('h3',{},'Okuduğun son metinler'),h('div',{class:'list'},hist.map(([id,x])=>h('div',{class:'li'},h('div',{},h('div',{},x.title),h('div',{class:'tiny muted mono'},`${x.date} · ${R_STAGES[x.stage].name} · %${x.score}`)),h('button',{class:'ghost',onclick:async()=>{ const L=((await pack('reading'))||[]).find(z=>z.id===id); if(L) return render(libText(L),x.stage,id); const d=await docGet('rtext_'+id); if(d) render(d.r,x.stage,id); else toast('Metin bu cihazda bulunamadı'); }},'Tekrar oku')))));
   };
-  function setup(i){
-    const s=R_STAGES[i]; area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Aşamalar'));
-    const tsel=h('select',{id:'r-topic'},h('option',{value:''},'Benim için seç'),R_TOPICS.map(t=>h('option',{},t)));
-    const own=h('input',{type:'text',id:'r-own',placeholder:'veya kendi konunu yaz'});
-    const go=h('button',{class:'primary big',onclick:()=>gen(i,own.value.trim()||tsel.value||pick(R_TOPICS))},icon('book'),'Metni hazırla');
-    area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},`${i+1}. aşama · ${s.lvl}`),h('h2',{},s.name),h('label',{class:'field'},'Konu',tsel),own,go));
+  async function setup(i){
+    const s=R_STAGES[i]; area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Aşamalar'),spinner('Kütüphane açılıyor…'));
+    const lib=((await pack('reading'))||[]).filter(x=>x.stage===i);
+    area.replaceChildren(h('button',{class:'ghost',onclick:home},'← Aşamalar'),h('div',{class:'stack'},h('span',{class:'eyebrow'},`${i+1}. aşama · ${s.lvl}`),h('h2',{},s.name)));
+    if(lib.length) area.append(h('h3',{},'Kütüphane'),h('p',{class:'small muted'},'Her cümlenin Türkçesi hazır: cümleye uzun bas.'),h('div',{class:'list'},lib.map(x=>{ const d=S.reading.done[x.id]; return h('div',{class:'li'},h('div',{},h('div',{},h('strong',{},x.title)),h('div',{class:'tiny muted'},x.topic+(d?` · okundu %${d.score}`:''))),h('button',{class:d?'ghost':'primary',onclick:()=>render(libText(x),i,x.id)},d?'Tekrar oku':'Oku')); })));
+    if(aiAvailable()){
+      const tsel=h('select',{id:'r-topic'},h('option',{value:''},'Benim için seç'),R_TOPICS.map(t=>h('option',{},t)));
+      const own=h('input',{type:'text',id:'r-own',placeholder:'veya kendi konunu yaz'});
+      const go=h('button',{class:'primary big',onclick:()=>gen(i,own.value.trim()||tsel.value||pick(R_TOPICS))},icon('book'),'Metni hazırla');
+      area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},'Yapay zekâ ile yeni metin'),h('label',{class:'field'},'Konu',tsel),own,go));
+    } else if(!lib.length) area.append(aiOffNote('Bu aşamada yeni metin üretmek yapay zekâ gerektiriyor.'));
   }
   async function gen(i,topic){
     const s=R_STAGES[i]; area.replaceChildren(spinner('Metin yazılıyor…'));
@@ -46,7 +51,7 @@ JSON: {"title":"..","text":"paragraflar \\n\\n ile",
     const textEl=h('div',{class:'reading stack'});
     const paraList=String(r.text||'').split(/\n\s*\n|\n/).filter(p=>p.trim());
     paraList.forEach((p,pi)=>{ const pe=h('p',{}); p.split(/(\s+)/).forEach((tok,ti)=>{ if(/^\s+$/.test(tok)){ pe.append(tok); return; } const core=tok.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g,''); if(!core){ pe.append(tok); return; } const pre=tok.slice(0,tok.indexOf(core)), post=tok.slice(tok.indexOf(core)+core.length); const sp=h('span',{class:'tok'+(bank.has(slug(core))?' known':''),'data-p':pi,tabindex:'0',role:'button'},core); sp._explain=()=>explain(sp,paraList[pi]); sp.onkeydown=e=>{ if(e.key==='Enter') explain(sp,paraList[pi]); }; pe.append(pre,sp,post); }); textEl.append(pe); });
-    area.append(h('div',{class:'row'},h('span',{class:'pill lvl'},R_STAGES[stage].lvl),h('span',{class:'pill'},wordsIn(r.text)+' kelime')),h('h2',{},r.title||''),
+    area.append(h('div',{class:'row'},h('span',{class:'pill lvl'},R_STAGES[stage].lvl),h('span',{class:'pill'},wordsIn(r.text)+' kelime')),h('h2',{},r.title||''),r.note?h('p',{class:'tiny muted'},r.note):null,
       h('div',{class:'row'},speakBtn(String(r.text).replace(/\n+/g,' '),'Metni dinle'),h('button',{onclick:stopSpeak},icon('stop'),'Durdur')),
       h('div',{class:'card'},textEl));
     // questions
@@ -61,11 +66,13 @@ JSON: {"title":"..","text":"paragraflar \\n\\n ile",
     // TOEFL complete-the-words on the first paragraph
     area.append(completeWords(paraList.find(p=>wordsIn(p)>40)||paraList[0]||''));
     // summary
-    if(r.summary_prompt){ const ta=h('textarea',{id:'r-sum',style:'min-height:110px'}); const fb=h('div',{class:'stack'}); const b=h('button',{class:'primary',onclick:async()=>{ if(wordsIn(ta.value)<12){toast('Biraz daha yaz.');return;} b.disabled=true; fb.replaceChildren(spinner()); try{ const x=await askJSON(`${profile()}\nMetin:\n${r.text}\n\nGörev: ${r.summary_prompt}\nÖğrencinin özeti: """${ta.value}"""\nJSON: {"comment":"Türkçe 2-3 cümle: ana fikir doğru mu, kendi cümleleri mi, eksik ne","errors":[{"o":"hatalı kısım","c":"düzeltilmiş","type":"kategori","note":"Türkçe"}],"better":"model özet"}`); showFeedback(fb,x,'okuma'); addXP(10); }catch(e){ fb.replaceChildren(errBox(e)); } b.disabled=false; }},'Kontrol et');
+    if(r.summary_prompt&&!aiAvailable()){ const ta=h('textarea',{id:'r-sum',style:'min-height:110px'}); const ms=h('div',{class:'note',hidden:true},h('div',{class:'tiny muted'},'Örnek özet'),r.model_summary||''); area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},'Kendi cümlelerinle özetle'),h('p',{},r.summary_prompt),ta,h('div',{class:'row'},h('button',{class:'primary',onclick:()=>{ if(wordsIn(ta.value)<12){toast('Biraz daha yaz.');return;} ms.hidden=false; addXP(5); }},'Örnek özetle karşılaştır'),micButton(ta)),ms,aiOffNote('Özetinin düzeltilmesi yapay zekâ gerektiriyor.'))); }
+    else if(r.summary_prompt){ const ta=h('textarea',{id:'r-sum',style:'min-height:110px'}); const fb=h('div',{class:'stack'}); const b=h('button',{class:'primary',onclick:async()=>{ if(wordsIn(ta.value)<12){toast('Biraz daha yaz.');return;} b.disabled=true; fb.replaceChildren(spinner()); try{ const x=await askJSON(`${profile()}\nMetin:\n${r.text}\n\nGörev: ${r.summary_prompt}\nÖğrencinin özeti: """${ta.value}"""\nJSON: {"comment":"Türkçe 2-3 cümle: ana fikir doğru mu, kendi cümleleri mi, eksik ne","errors":[{"o":"hatalı kısım","c":"düzeltilmiş","type":"kategori","note":"Türkçe"}],"better":"model özet"}`); showFeedback(fb,x,'okuma'); addXP(10); }catch(e){ fb.replaceChildren(errBox(e)); } b.disabled=false; }},'Kontrol et');
       area.append(h('div',{class:'card'},h('span',{class:'eyebrow'},'Kendi cümlelerinle özetle'),h('p',{},r.summary_prompt),ta,h('div',{class:'row'},b,micButton(ta)),fb)); }
   }
   home();
 }
+function libText(x){ return {title:x.title,note:x.note,text:x.paras.map(p=>p.map(z=>z[0]).join(' ')).join('\n\n'),questions:x.questions,vocab:x.vocab,summary_prompt:x.summary_prompt,model_summary:x.model_summary}; }
 /* tap-to-explain a word (or a growing phrase) in its sentence */
 async function explain(span, paragraph){
   const toks=[...span.parentNode.querySelectorAll('.tok')]; let a=toks.indexOf(span), b=a;

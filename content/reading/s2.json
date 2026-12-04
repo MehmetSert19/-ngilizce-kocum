@@ -1,0 +1,109 @@
+[
+{"id":"s2-marathon","stage":1,"topic":"Spor ve sağlık","title":"From the Sofa to the Marathon",
+"paras":[
+[["Three years ago, Selin could not run for more than two minutes without stopping.","Üç yıl önce Selin durmadan iki dakikadan fazla koşamıyordu."],["She worked long hours in an office, ate fast food most evenings and spent her weekends on the sofa.","Ofiste uzun saatler çalışıyor, çoğu akşam fast food yiyor ve hafta sonlarını kanepede geçiriyordu."],["Her doctor warned her that her blood pressure was too high for someone of her age.","Doktoru, tansiyonunun onun yaşındaki biri için fazla yüksek olduğu konusunda onu uyarmıştı."]]
+,[["The warning frightened her, but she did not know where to start.","Uyarı onu korkuttu ama nereden başlayacağını bilmiyordu."],["Then a colleague told her about a simple programme for beginners.","Sonra bir iş arkadaşı ona yeni başlayanlar için basit bir programdan bahsetti."],["In the first week, she had to run for just one minute and then walk for ninety seconds, eight times.","İlk hafta sadece bir dakika koşup sonra doksan saniye yürüyecek, bunu sekiz kez yapacaktı."],["Even this felt impossible at first.","Başta bu bile imkânsız geldi."]]
+,[["What helped her most was not motivation but routine.","Ona en çok yardım eden şey motivasyon değil rutindi."],["She put her running shoes next to the bed every night, so they were the first thing she saw in the morning.","Her gece koşu ayakkabılarını yatağın yanına koyuyordu ki sabah ilk gördüğü şey onlar olsun."],["On days when she did not feel like running, she promised herself to go out for only five minutes.","Koşmak istemediği günlerde kendine sadece beş dakikalığına çıkacağına dair söz veriyordu."],["Usually, once she was outside, she continued.","Genellikle dışarı çıktıktan sonra devam ediyordu."]]
+,[["After six months, she ran her first five kilometres without stopping.","Altı ay sonra ilk beş kilometresini durmadan koştu."],["A year later, she completed a half marathon along the coast of Izmir.","Bir yıl sonra İzmir sahilinde bir yarı maraton tamamladı."],["Her blood pressure had returned to normal, and she had lost twelve kilos.","Tansiyonu normale dönmüş ve on iki kilo vermişti."]]
+,[["Last spring, Selin crossed the finish line of the Istanbul Marathon.","Geçen bahar Selin İstanbul Maratonu'nun bitiş çizgisini geçti."],["She was not fast, but she was smiling.","Hızlı değildi ama gülümsüyordu."],["\"People think you need to be sporty,\" she says.","\"İnsanlar sporcu biri olman gerektiğini düşünüyor,\" diyor."],["\"You don't. You just need to start small and keep going.\"","\"Gerekmiyor. Sadece küçük başlayıp devam etmen gerekiyor.\""]]
+],
+"questions":[
+{"q":"Why did Selin decide to start running?","type":"detay","options":["Her colleague challenged her.","Her doctor warned her about her health.","She wanted to win a race.","She lost her job."],"answer":1,"why":"Doktor tansiyon konusunda uyardı."},
+{"q":"According to the text, what helped Selin most?","type":"detay","options":["Strong motivation","Expensive equipment","A regular routine","A personal trainer"],"answer":2,"why":"\"not motivation but routine\""},
+{"q":"Why did she put her shoes next to the bed?","type":"çıkarım","options":["To remind herself to run in the morning","Because her flat was small","To dry them","Because her doctor told her to"],"answer":0,"why":"Sabah ilk gördüğü şey olsun diye."},
+{"q":"The word \"completed\" in paragraph 4 is closest in meaning to:","type":"bağlamda kelime","options":["started","finished","watched","organised"],"answer":1,"why":"Tamamladı."},
+{"q":"Which of the following is NOT mentioned as a result of running?","type":"NOT/EXCEPT","options":["Normal blood pressure","Weight loss","A new job","Running a marathon"],"answer":2,"why":"Yeni iş geçmiyor."},
+{"q":"What is the writer's main point?","type":"ana fikir","options":["Marathons are dangerous.","Small, regular steps can lead to big changes.","Only sporty people can run.","Office work is unhealthy."],"answer":1,"why":"Küçük başla, devam et."}
+],
+"vocab":[
+{"w":"warn","pos":"fiil","tr":"uyarmak","s":"Her doctor *warned* her."},
+{"w":"blood pressure","pos":"isim","tr":"tansiyon","s":"Her *blood pressure* was too high."},
+{"w":"routine","pos":"isim","tr":"rutin, düzen","s":"What helped her most was *routine*."},
+{"w":"feel like","pos":"kalıp","tr":"canı istemek","s":"She did not *feel like* running."},
+{"w":"complete","pos":"fiil","tr":"tamamlamak","s":"She *completed* a half marathon."},
+{"w":"keep going","pos":"kalıp","tr":"devam etmek","s":"Start small and *keep going*."}
+],
+"summary_prompt":"Summarise how Selin changed her life in 2-3 sentences.",
+"model_summary":"After her doctor warned her about high blood pressure, Selin started a simple running programme for beginners. A regular routine helped her more than motivation, and her health improved. Three years later, she finished the Istanbul Marathon."},
+
+{"id":"s2-letter","stage":1,"topic":"Tarih ve aile","title":"The Letter in the Wall",
+"paras":[
+[["When Murat and his wife bought an old stone house in Safranbolu, they knew it needed a lot of work.","Murat ve eşi Safranbolu'da eski bir taş ev aldıklarında evin çok iş gerektirdiğini biliyorlardı."],["The roof was leaking, the windows were broken and the kitchen walls were covered in black smoke.","Çatı akıyordu, pencereler kırıktı ve mutfak duvarları kara isle kaplıydı."]]
+,[["One afternoon, while Murat was removing a loose stone near the fireplace, he noticed a small tin box hidden behind it.","Bir öğleden sonra Murat şöminenin yanındaki gevşek bir taşı çıkarırken arkasına saklanmış küçük teneke bir kutu fark etti."],["Inside, there was a yellow envelope and a black-and-white photograph of a young man in a soldier's uniform.","İçinde sarı bir zarf ve asker üniformalı genç bir adamın siyah beyaz fotoğrafı vardı."]]
+,[["The letter was dated 1952.","Mektup 1952 tarihliydi."],["It was written by a young woman called Fatma to her fiancé, Hasan, who was serving in Korea.","Kore'de askerlik yapan nişanlısı Hasan'a Fatma adlı genç bir kadın tarafından yazılmıştı."],["She told him about the village, the harvest and her plans for their wedding.","Ona köyü, hasadı ve düğünleri için planlarını anlatıyordu."],["At the end, she wrote: \"I will hide this letter in our house, so you will read it when you come home.\"","Sonunda şöyle yazmıştı: \"Bu mektubu evimize saklayacağım, böylece eve döndüğünde okuyacaksın.\""]]
+,[["Murat could not stop thinking about the couple.","Murat o çifti düşünmekten kendini alamadı."],["Had Hasan come back?","Hasan geri dönmüş müydü?"],["Had they married?","Evlenmişler miydi?"],["He asked the neighbours, and an old woman at the bakery remembered the family.","Komşulara sordu ve fırındaki yaşlı bir kadın aileyi hatırladı."],["Hasan had returned safely, she said, and the couple had lived in the house for fifty years.","Hasan'ın sağ salim döndüğünü ve çiftin bu evde elli yıl yaşadığını söyledi."]]
+,[["Their granddaughter now lived in Ankara.","Torunları şimdi Ankara'da yaşıyordu."],["When Murat sent her a photo of the letter, she called him immediately, in tears.","Murat ona mektubun fotoğrafını gönderdiğinde hemen ağlayarak aradı."],["Her grandparents had often talked about a lost letter, but nobody had ever found it.","Büyükanne ve büyükbabası sık sık kayıp bir mektuptan bahsetmişti ama kimse onu bulamamıştı."],["Hasan had come home, but the letter had waited seventy years to be read.","Hasan eve dönmüştü ama mektup okunmak için yetmiş yıl beklemişti."]]
+],
+"questions":[
+{"q":"Where did Murat find the box?","type":"detay","options":["Under the roof","Behind a stone near the fireplace","In the garden","Inside a window"],"answer":1,"why":"Şöminenin yanındaki gevşek taşın arkası."},
+{"q":"Who wrote the letter?","type":"detay","options":["Hasan","Murat's grandmother","A young woman called Fatma","A soldier in Korea"],"answer":2,"why":"Fatma, nişanlısına."},
+{"q":"Why did Fatma hide the letter in the house?","type":"çıkarım","options":["She was afraid of her family.","She wanted Hasan to find it when he returned.","She forgot to send it.","The post office was closed."],"answer":1,"why":"\"you will read it when you come home\""},
+{"q":"The word \"fiancé\" refers to:","type":"bağlamda kelime","options":["a brother","the man she was going to marry","a neighbour","a teacher"],"answer":1,"why":"Nişanlı."},
+{"q":"What does the last sentence suggest?","type":"çıkarım","options":["Hasan never came home.","Hasan never read the letter written for him.","The granddaughter wrote the letter.","The letter was sent to Korea."],"answer":1,"why":"Mektup 70 yıl okunmadı."},
+{"q":"What is the best title for the story's main idea?","type":"ana fikir","options":["Repairing Old Houses","A Love Letter Found After Seventy Years","The Korean War","Life in Safranbolu Today"],"answer":1,"why":"Yetmiş yıl sonra bulunan mektup."}
+],
+"vocab":[
+{"w":"leak","pos":"fiil","tr":"akıtmak, sızdırmak","s":"The roof was *leaking*."},
+{"w":"loose","pos":"sıfat","tr":"gevşek","s":"He was removing a *loose* stone."},
+{"w":"envelope","pos":"isim","tr":"zarf","s":"There was a yellow *envelope*."},
+{"w":"fiancé","pos":"isim","tr":"nişanlı (erkek)","s":"She wrote to her *fiancé*, Hasan."},
+{"w":"harvest","pos":"isim","tr":"hasat","s":"She told him about the *harvest*."},
+{"w":"in tears","pos":"kalıp","tr":"gözyaşları içinde","s":"She called him immediately, *in tears*."}
+],
+"summary_prompt":"Summarise the story in 2-3 sentences: what did Murat find and what did he learn?",
+"model_summary":"While repairing an old house, Murat found a love letter written in 1952 by Fatma to her fiancé Hasan, who was a soldier in Korea. He learned that Hasan came home and the couple lived happily in the house. The letter, however, was never found until Murat discovered it seventy years later."},
+
+{"id":"s2-teacher","stage":1,"topic":"Eğitim","title":"The Teacher Who Listened",
+"paras":[
+[["I was a shy child, and in my first year of secondary school I hardly said a word in class.","Utangaç bir çocuktum ve ortaokulun ilk yılında sınıfta neredeyse hiç konuşmazdım."],["My marks were average, and most teachers did not notice me.","Notlarım ortalamaydı ve çoğu öğretmen beni fark etmezdi."],["I sat in the back row and drew small pictures in the corners of my notebook.","Arka sırada oturur, defterimin köşelerine küçük resimler çizerdim."]]
+,[["Everything changed when Mr Aydın became our literature teacher.","Aydın Bey edebiyat öğretmenimiz olunca her şey değişti."],["On the first day, he did not give us a test.","İlk gün bize sınav yapmadı."],["Instead, he asked each of us to write one page about something we loved.","Bunun yerine her birimizden sevdiğimiz bir şey hakkında bir sayfa yazmamızı istedi."],["I wrote about my grandfather's boat and the mornings we spent fishing together.","Ben dedemin teknesini ve birlikte balık tuttuğumuz sabahları yazdım."]]
+,[["A week later, he returned our papers.","Bir hafta sonra kâğıtlarımızı geri verdi."],["Mine had only one comment in green ink: \"You see details that other people miss. Keep writing.\"","Benimkinde yeşil mürekkeple yazılmış tek bir yorum vardı: \"Başkalarının kaçırdığı ayrıntıları görüyorsun. Yazmaya devam et.\""],["Nobody had ever said anything like that to me before.","Daha önce kimse bana böyle bir şey söylememişti."]]
+,[["Mr Aydın did not force me to speak in front of the class.","Aydın Bey beni sınıfın önünde konuşmaya zorlamadı."],["Instead, he lent me books and asked my opinion about them after the lesson.","Bunun yerine bana kitaplar ödünç verdi ve dersten sonra onlar hakkında fikrimi sordu."],["Slowly, I began to share my ideas, first with him and later with my classmates.","Yavaş yavaş fikirlerimi önce onunla, sonra sınıf arkadaşlarımla paylaşmaya başladım."],["By the end of the year, I was reading my own stories aloud at the school festival.","Yılın sonunda okul şenliğinde kendi öykülerimi yüksek sesle okuyordum."]]
+,[["Today I am a journalist.","Bugün gazeteciyim."],["When young reporters ask me how I started, I always tell them about the green ink.","Genç muhabirler bana nasıl başladığımı sorduğunda onlara hep o yeşil mürekkebi anlatırım."],["A good teacher does not only teach; sometimes, a good teacher simply notices you.","İyi bir öğretmen sadece öğretmez; bazen iyi bir öğretmen sadece seni fark eder."]]
+],
+"questions":[
+{"q":"How did the writer behave in class at first?","type":"detay","options":["He was very talkative.","He was quiet and shy.","He was often late.","He was the best student."],"answer":1,"why":"\"hardly said a word\""},
+{"q":"What did Mr Aydın do on the first day?","type":"detay","options":["He gave a difficult test.","He asked students to write about something they loved.","He read a story aloud.","He changed the seating plan."],"answer":1,"why":"Sevdikleri bir şey hakkında bir sayfa."},
+{"q":"Why was the green-ink comment important to the writer?","type":"çıkarım","options":["It was a bad mark.","It was the first time someone praised his talent.","It was written by his grandfather.","It was very long."],"answer":1,"why":"Daha önce kimse böyle bir şey söylememişti."},
+{"q":"In paragraph 4, \"lent\" means:","type":"bağlamda kelime","options":["sold","gave for a short time","threw away","wrote"],"answer":1,"why":"Ödünç verdi."},
+{"q":"Which statement about Mr Aydın is TRUE?","type":"detay","options":["He forced the writer to speak.","He helped the writer gain confidence step by step.","He was a maths teacher.","He did not like the writer's stories."],"answer":1,"why":"Yavaş yavaş paylaşmaya başladı."},
+{"q":"What is the writer's main message?","type":"ana fikir","options":["Journalism is a difficult job.","Being noticed by a teacher can change a life.","Green ink is better than red ink.","Shy children should sit at the front."],"answer":1,"why":"Son cümle."}
+],
+"vocab":[
+{"w":"shy","pos":"sıfat","tr":"utangaç","s":"I was a *shy* child."},
+{"w":"notice","pos":"fiil","tr":"fark etmek","s":"Most teachers did not *notice* me."},
+{"w":"detail","pos":"isim","tr":"ayrıntı","s":"You see *details* that other people miss."},
+{"w":"force","pos":"fiil","tr":"zorlamak","s":"He did not *force* me to speak."},
+{"w":"lend","pos":"fiil","tr":"ödünç vermek","s":"He *lent* me books."},
+{"w":"aloud","pos":"zarf","tr":"yüksek sesle","s":"I was reading my stories *aloud*."}
+],
+"summary_prompt":"In 2-3 sentences, explain how one teacher changed the writer's life.",
+"model_summary":"The writer was a shy student until his literature teacher, Mr Aydın, praised his writing and encouraged him to continue. The teacher lent him books and helped him slowly build confidence. Today the writer is a journalist and still remembers that teacher's comment."},
+
+{"id":"s2-earthquake","stage":1,"topic":"Toplum","title":"The Night the Neighbours Met",
+"paras":[
+[["In our apartment building in Ankara, there were twenty families, but we hardly knew each other.","Ankara'daki apartmanımızda yirmi aile vardı ama birbirimizi neredeyse hiç tanımıyorduk."],["We said \"good morning\" in the lift and complained about the noise, but that was all.","Asansörde \"günaydın\" der ve gürültüden şikâyet ederdik, o kadar."]]
+,[["Then, one winter night, there was a power cut that lasted for fourteen hours.","Sonra bir kış gecesi on dört saat süren bir elektrik kesintisi oldu."],["The temperature outside was minus ten, and the heating stopped working.","Dışarıda sıcaklık eksi ondu ve kalorifer çalışmayı durdurdu."],["At first, everyone stayed in their own flat with candles and blankets.","Başta herkes mumlar ve battaniyelerle kendi dairesinde kaldı."]]
+,[["Around midnight, Mrs Yıldız from the ground floor knocked on every door.","Gece yarısına doğru zemin kattan Yıldız Hanım her kapıyı çaldı."],["She had a gas stove and a huge pot of lentil soup.","Gaz ocağı ve kocaman bir tencere mercimek çorbası vardı."],["\"Come downstairs,\" she said.","\"Aşağı gelin,\" dedi."],["\"It is warmer when we are together.\"","\"Bir arada olunca daha sıcak olur.\""]]
+,[["Soon, more than thirty people were sitting in her living room.","Kısa sürede otuzdan fazla kişi onun oturma odasında oturuyordu."],["A student from the fourth floor played the guitar, and a retired engineer told funny stories about his years in Germany.","Dördüncü kattan bir öğrenci gitar çaldı, emekli bir mühendis de Almanya'daki yıllarına dair komik hikâyeler anlattı."],["The children fell asleep on the carpet while the adults talked until the morning.","Yetişkinler sabaha kadar sohbet ederken çocuklar halının üstünde uyuyakaldı."]]
+,[["The electricity came back the next afternoon, but something had changed.","Elektrik ertesi öğleden sonra geldi ama bir şey değişmişti."],["Now we have a group chat, we share our tools, and every month someone cooks for everyone.","Artık bir mesajlaşma grubumuz var, aletlerimizi paylaşıyoruz ve her ay biri herkes için yemek yapıyor."],["It took a cold, dark night to show us that our neighbours were not strangers.","Komşularımızın yabancı olmadığını görmemiz için soğuk ve karanlık bir gece gerekti."]]
+],
+"questions":[
+{"q":"What was the relationship between the neighbours at the beginning?","type":"detay","options":["They were close friends.","They hardly knew each other.","They were relatives.","They worked together."],"answer":1,"why":"\"we hardly knew each other\""},
+{"q":"Why was the power cut a serious problem?","type":"çıkarım","options":["The lift was broken.","It was very cold and the heating stopped.","There was no water.","The phones didn't work."],"answer":1,"why":"Eksi on derece ve kalorifer durdu."},
+{"q":"What did Mrs Yıldız offer?","type":"detay","options":["Blankets and candles","Warm soup and a place to stay together","A ride to a hotel","Electricity from a generator"],"answer":1,"why":"Mercimek çorbası ve bir arada olmak."},
+{"q":"\"Retired\" in paragraph 4 describes someone who:","type":"bağlamda kelime","options":["is a student","has stopped working because of age","is very tired","works at night"],"answer":1,"why":"Emekli."},
+{"q":"Which of these is NOT a change after the night?","type":"NOT/EXCEPT","options":["A group chat","Sharing tools","Monthly dinners","A new heating system"],"answer":3,"why":"Yeni ısıtma sistemi geçmiyor."},
+{"q":"What is the main idea of the text?","type":"ana fikir","options":["Power cuts are common in Ankara.","A difficult night brought neighbours together.","Lentil soup is healthy.","Apartment buildings are noisy."],"answer":1,"why":"Zor gece komşuları yakınlaştırdı."}
+],
+"vocab":[
+{"w":"complain","pos":"fiil","tr":"şikâyet etmek","s":"We *complained* about the noise."},
+{"w":"power cut","pos":"isim","tr":"elektrik kesintisi","s":"There was a *power cut*."},
+{"w":"last","pos":"fiil","tr":"sürmek","s":"It *lasted* for fourteen hours."},
+{"w":"knock on","pos":"phrasal verb","tr":"(kapıyı) çalmak","s":"She *knocked on* every door."},
+{"w":"retired","pos":"sıfat","tr":"emekli","s":"A *retired* engineer told funny stories."},
+{"w":"stranger","pos":"isim","tr":"yabancı","s":"Our neighbours were not *strangers*."}
+],
+"summary_prompt":"Summarise the story in 2-3 sentences. What happened and what changed?",
+"model_summary":"During a long winter power cut, a neighbour invited everyone in the building to her flat for soup. People who had hardly known each other talked, played music and stayed together until morning. Since then, the neighbours have become a real community."}
+]
