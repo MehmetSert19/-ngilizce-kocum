@@ -7,7 +7,7 @@ tool|noun|alet, araç|A dictionary is a useful *tool* for learners.|Sözlük ö�
 mouth|noun|ağız|Don't talk with your *mouth* full.|Ağzın doluyken konuşma.|Ağız.|
 objective|noun / adj|amaç; tarafsız|The main *objective* is to reduce costs.|Ana amaç maliyetleri düşürmek.|Hedef; sıfat olarak nesnel.|
 gas|noun|gaz; benzin (ABD)|We need to stop for *gas*.|Benzin almak için durmamız gerek.|Gaz; ABD'de benzin.|natural gas|
-lady|noun|hanımefendi|Ladies and gentlemen, welcome!|Bayanlar baylar, hoş geldiniz!|Kibarca kadın.|
+lady|noun|hanımefendi|*Ladies* and gentlemen, welcome!|Bayanlar baylar, hoş geldiniz!|Kibarca kadın.|
 quick|adj|hızlı|Can I ask you a *quick* question?|Sana kısa bir soru sorabilir miyim?|Hızlı, kısa süren.|quickly|
 currently|adv|şu anda|She is *currently* working in Berlin.|Şu anda Berlin'de çalışıyor.|Şimdilerde.||"actually" (aslında) ile karıştırma.
 glad|adj|memnun|I'm *glad* you came.|Gelmene sevindim.|Memnun, sevinçli.|glad to|
