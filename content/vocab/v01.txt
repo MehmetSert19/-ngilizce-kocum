@@ -90,7 +90,7 @@ first|adj|ilk, birinci|This is my *first* visit to London.|Bu, Londra'ya ilk ziy
 way|n|yol; yöntem|Is this the *way* to the museum?|Müzenin yolu bu mu?
 thing|n|şey|I have one more *thing* to say.|Söyleyecek bir şeyim daha var.
 any|det|hiç; herhangi|Do you have *any* questions?|Hiç sorunuz var mı?
-over|prep|üzerinde; -den fazla|Over a hundred people came.|Yüzden fazla kişi geldi.
+over|prep|üzerinde; -den fazla|*Over* a hundred people came.|Yüzden fazla kişi geldi.
 right|adj|doğru; sağ|You are *right*.|Haklısın.
 after|prep|-den sonra|Let's talk *after* lunch.|Öğle yemeğinden sonra konuşalım.
 find|v|bulmak|I can't *find* my glasses.|Gözlüğümü bulamıyorum.

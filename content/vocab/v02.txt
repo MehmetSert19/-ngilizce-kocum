@@ -1,0 +1,161 @@
+# word|pos|tr|örnek (*kelime*)|örnek TR|Türkçe açıklama|kalıplar (; ile)|Dikkat
+product|noun|ürün|The company sells its *products* all over Europe.|Şirket ürünlerini tüm Avrupa'da satıyor.|Üretilip satılan her şey. İş ve ekonomi dilinde çok sık.|a new product; product range; by-product|
+speak|verb|konuşmak|Do you *speak* any other languages?|Başka dil konuşuyor musun?|Bir dili konuşabilmek ya da resmî biçimde konuşmak. Günlük sohbet için çoğunlukla "talk" kullanılır.|speak English; speak to sb; speak about sth|"speak English" doğru, "talk English" yanlış. Dil adlarıyla hep speak.
+side|noun|taraf, yan|There is a small garden on the left *side* of the house.|Evin sol tarafında küçük bir bahçe var.|Bir şeyin sağı, solu ya da bir tartışmada taraf.|on the other side; side by side; take sides|
+train|noun / verb|tren; eğitmek, antrenman yapmak|She *trains* every morning before work.|İşten önce her sabah antrenman yapıyor.|İsim olarak tren; fiil olarak birini bir iş için yetiştirmek ya da spor için çalışmak.|by train; train as a nurse; train for a marathon|"with train" değil, "by train" (trenle).
+soon|adv|yakında, birazdan|The film will start *soon*.|Film birazdan başlayacak.|Kısa bir süre sonra.|as soon as; sooner or later; see you soon|
+low|adj|alçak, düşük|Prices are quite *low* at this market.|Bu pazarda fiyatlar oldukça düşük.|Yüksekliği, miktarı ya da seviyesi az olan.|low price; low income; a low voice|
+price|noun|fiyat|The *price* of petrol went up again.|Benzinin fiyatı yine arttı.|Bir şeyi almak için ödenen para.|at a low price; price rise; the price of sth|"The price is cheap" yerine "The price is low" denir; ucuz olan ürün, fiyat değil.
+public|adj / noun|kamu, halka açık; halk|The museum is open to the *public* on weekends.|Müze hafta sonları halka açık.|Herkese ait ya da herkesin kullanabildiği; devlete ait.|public transport; in public; the general public|
+often|adv|sık sık|I *often* walk to work when the weather is nice.|Hava güzel olunca sık sık işe yürüyerek giderim.|Birçok kez, düzenli olarak.|how often; quite often|Sıklık zarfı fiilden önce: "I often walk" ("I walk often to work" değil).
+possible|adj|mümkün, olası|Is it *possible* to change my seat?|Koltuğumu değiştirmem mümkün mü?|Olabilir ya da yapılabilir.|as soon as possible; if possible; make sth possible|
+least|det / adv|en az|It's the *least* expensive hotel in the area.|Bölgedeki en ucuz otel.|"little"ın en üstün derecesi; en düşük miktar.|at least; the least; not in the least|
+parent|noun|ebeveyn (anne veya baba)|My *parents* live in a small town near Bursa.|Annemle babam Bursa yakınlarında küçük bir kasabada yaşıyor.|Anne ya da baba; çoğulu (parents) "anne-baba" demektir.|single parent; parents' meeting|"parents" akraba demek değildir; akraba = relatives.
+consider|verb|düşünmek, göz önünde bulundurmak|We are *considering* moving to another city.|Başka bir şehre taşınmayı düşünüyoruz.|Bir karar vermeden önce dikkatle düşünmek.|consider doing sth; consider sb (to be) sth; all things considered|consider'dan sonra fiil -ing alır: "consider moving" ("consider to move" yanlış).
+effect|noun|etki, sonuç|The new law had a big *effect* on small businesses.|Yeni yasanın küçük işletmeler üzerinde büyük etkisi oldu.|Bir şeyin yol açtığı değişiklik.|have an effect on; side effect; in effect|effect isimdir, affect fiildir: "It affects me" ama "It has an effect on me".
+rather|adv|oldukça; -den ziyade|The test was *rather* difficult.|Sınav oldukça zordu.|Oldukça; ya da "would rather" ile tercih bildirir.|would rather; rather than; or rather|
+control|noun / verb|kontrol; kontrol etmek, yönetmek|The pilot lost *control* of the plane for a moment.|Pilot bir an uçağın kontrolünü kaybetti.|Bir şeyi yönetme ya da sınırlama gücü. "Kontrol etmek (incelemek)" anlamı yoktur.|under control; lose control; control prices|"Kontrol etmek, gözden geçirmek" için check kullanılır: "check your answers".
+view|noun|manzara; görüş|We had a great *view* of the sea from our room.|Odamızdan harika bir deniz manzaramız vardı.|Gördüğün manzara ya da bir konudaki fikrin.|in my view; point of view; a view of the sea|
+story|noun|hikâye, öykü; kat|My grandfather tells the best *stories*.|En güzel hikâyeleri dedem anlatır.|Anlatılan olay; haber; Amerikan İngilizcesinde binanın katı.|tell a story; short story; news story|
+local|adj|yerel|We always buy vegetables from the *local* market.|Sebzeyi hep yerel pazardan alırız.|Bulunduğun bölgeye ait.|local people; local government; local time|
+anything|pron|bir şey, herhangi bir şey|Do you need *anything* from the shop?|Dükkândan bir şey lazım mı?|Soru ve olumsuz cümlelerde "bir şey"; olumlu cümlede "ne olursa".|not anything; anything else; anything but|Olumsuz cümlede "nothing" ya da "not anything": "I didn't see anything" ("didn't see nothing" yanlış).
+together|adv|birlikte|We worked *together* on the project.|Projede birlikte çalıştık.|Bir arada, beraber.|get together; together with; put sth together|
+value|noun / verb|değer; değer vermek|I really *value* your advice.|Tavsiyene gerçekten değer veriyorum.|Bir şeyin önemi ya da para karşılığı.|value for money; the value of; place value on|
+hard|adj / adv|zor; sert; çok (çalışmak)|She works very *hard* to support her family.|Ailesine bakmak için çok çalışıyor.|Sıfat: zor ya da sert. Zarf: çok çabayla.|work hard; hard to believe; a hard decision|hardly "çok" değil "neredeyse hiç" demektir: "I hardly work" = neredeyse hiç çalışmam.
+stand|verb|ayakta durmak; dayanmak|I can't *stand* waiting in long queues.|Uzun kuyruklarda beklemeye dayanamam.|Ayakta durmak; olumsuz cümlede "katlanamamak".|stand up; can't stand; stand for|
+visit|verb / noun|ziyaret etmek; ziyaret|We *visited* my aunt in Antalya last summer.|Geçen yaz Antalya'da teyzemi ziyaret ettik.|Bir kişiyi ya da yeri görmeye gitmek.|pay a visit; visit a museum|"visit to my aunt" yanlış; fiil olarak edatsız: "visit my aunt".
+watch|verb / noun|izlemek; kol saati|We *watched* a documentary about whales.|Balinalar hakkında bir belgesel izledik.|Bir süre dikkatle bakmak, özellikle hareketli şeylere.|watch TV; watch out; keep watch|TV ve maç için watch, film için hem watch hem see; tek bir şeye bakmak look at.
+color|noun|renk (İng. colour)|What *color* is your new car?|Yeni arabanın rengi ne?|Renk. İngiliz yazımı colour, Amerikan yazımı color.|bright colours; in colour|"What color is it?" ("Which color is it?" değil).
+party|noun|parti, eğlence; siyasi parti|We're having a *party* for her birthday.|Doğum günü için bir parti veriyoruz.|Eğlence toplantısı ya da siyasi parti.|have a party; political party; birthday party|"make a party" yanlış; "have / throw a party".
+bit|noun|biraz, parça|I'm a *bit* tired today.|Bugün biraz yorgunum.|Küçük miktar; "a bit" günlük dilde "biraz".|a bit; a bit of; bit by bit|
+continue|verb|devam etmek|Please *continue* with your work.|Lütfen çalışmanıza devam edin.|Durmadan sürmek ya da sürdürmek.|continue to do / doing; continue with sth|
+ever|adv|hiç (soruda), şimdiye kadar|Have you *ever* been to Japan?|Hiç Japonya'ya gittin mi?|Soru ve olumsuz cümlelerde "hiç, herhangi bir zaman".|ever since; better than ever; hardly ever|Olumlu cümlede ever kullanılmaz: "I have ever been" yanlış.
+eye|noun|göz|She has beautiful green *eyes*.|Güzel yeşil gözleri var.|Görme organı.|keep an eye on; catch sb's eye; in my eyes|
+base|noun / verb|temel, üs; dayandırmak|The film is *based* on a true story.|Film gerçek bir hikâyeye dayanıyor.|Bir şeyin dayandığı temel; fiil olarak "dayandırmak".|be based on; based in; military base|"based on" (dayanan), "based in" (merkezi ... olan): "a company based in Izmir".
+concern|noun / verb|endişe; ilgilendirmek|There is growing *concern* about air pollution.|Hava kirliliği konusunda artan bir endişe var.|Endişe; ya da birini ilgilendirmek.|concern about; as far as I'm concerned; be concerned with|
+letter|noun|mektup; harf|I wrote a *letter* to my old teacher.|Eski öğretmenime bir mektup yazdım.|Mektup ya da alfabedeki harf.|capital letter; cover letter|
+center|noun|merkez (İng. centre)|The hotel is right in the *center* of town.|Otel tam şehrin merkezinde.|Bir şeyin ortası ya da bir faaliyet merkezi.|city centre; shopping centre; at the centre of|
+lose|verb|kaybetmek|I *lost* my keys again!|Anahtarlarımı yine kaybettim!|Bir şeyi bulamamak ya da yenilmek.|lose weight; lose a game; lose touch|lose (kaybetmek, /luːz/) ile loose (gevşek, /luːs/) karıştırılmamalı.
+yet|adv / conj|henüz; ama|I haven't finished my homework *yet*.|Ödevimi henüz bitirmedim.|Olumsuz/soru cümlelerinde "henüz"; bağlaç olarak "ama yine de".|not yet; yet another; and yet|yet genelde cümle sonuna gelir; already olumlu cümlelerde kullanılır.
+almost|adv|neredeyse|It's *almost* midnight.|Neredeyse gece yarısı.|Tamamen değil ama çok yakın.|almost always; almost all|"almost people" yanlış; "almost all people" ya da "most people".
+development|noun|gelişme, kalkınma|The *development* of the new drug took ten years.|Yeni ilacın geliştirilmesi on yıl sürdü.|Gelişim ya da yeni bir şey üretme süreci.|economic development; recent developments; software development|
+already|adv|zaten, çoktan|I've *already* eaten, thanks.|Ben zaten yedim, teşekkürler.|Beklenenden önce olmuş.|already done; have already|
+test|noun / verb|sınav, test; test etmek|We have a grammar *test* on Friday.|Cuma günü gramer sınavımız var.|Bilgiyi ya da bir şeyin çalışıp çalışmadığını ölçme.|take a test; pass / fail a test; blood test|"make a test" değil, "take / do a test".
+probably|adv|muhtemelen|It will *probably* rain tomorrow.|Yarın muhtemelen yağmur yağacak.|Büyük olasılıkla.||Konumu: will'den sonra ("will probably"), won't'tan önce ("probably won't").
+sale|noun|satış; indirim|The shoes were on *sale* for half price.|Ayakkabılar yarı fiyatına indirimdeydi.|Satış; "on sale" çoğu zaman indirimde demek.|for sale; on sale; sales department|for sale = satılık, on sale = indirimde (Amerikan İng.).
+rate|noun|oran, hız; ücret|The unemployment *rate* fell last year.|İşsizlik oranı geçen yıl düştü.|Bir şeyin ne sıklıkta ya da ne kadar olduğu; ücret.|birth rate; at any rate; exchange rate|
+nothing|pron|hiçbir şey|There's *nothing* in the fridge.|Buzdolabında hiçbir şey yok.|Hiçbir şey. Kendisi olumsuz anlam taşır.|nothing else; for nothing; nothing but|"There isn't nothing" yanlış; "There's nothing" ya da "There isn't anything".
+whole|adj|bütün, tüm|She ate the *whole* cake by herself.|Bütün pastayı tek başına yedi.|Eksiksiz, tamamı.|the whole day; as a whole; on the whole|"the whole + tekil isim": "the whole day" = all day.
+suggest|verb|önermek|I *suggest* that we leave early.|Erken çıkmamızı öneririm.|Bir fikir ya da plan önermek.|suggest doing sth; suggest that sb (should) do|"suggest me to go" yanlış; "suggest that I go" ya da "suggest going".
+language|noun|dil|English is a global *language*.|İngilizce küresel bir dil.|Konuşulan dil ya da ifade biçimi.|foreign language; body language; first language|
+deal|noun / verb|anlaşma; ilgilenmek|It's a *deal*! I'll pay for dinner.|Anlaştık! Yemeği ben ödeyeceğim.|Anlaşma; "deal with" bir sorunla ilgilenmek.|deal with; a great deal of; make a deal|
+send|verb|göndermek|Can you *send* me the photos?|Fotoğrafları bana gönderebilir misin?|Bir şeyi ya da birini bir yere yollamak.|send sb sth; send back; send for|
+expect|verb|beklemek (ummak)|I *expect* the results next week.|Sonuçları gelecek hafta bekliyorum.|Bir şeyin olacağını düşünmek.|expect sb to do; as expected|Bir kişiyi/otobüsü beklemek "wait for"dır; expect "olacağını ummak".
+fall|verb / noun|düşmek; sonbahar (ABD)|Be careful, don't *fall*!|Dikkat et, düşme!|Aşağı düşmek; bir şeyin azalması; Amerikan İngilizcesinde sonbahar.|fall down; fall in love; fall asleep|fall–fell–fallen. "feel" (hissetmek) ile karıştırma.
+return|verb / noun|dönmek; iade etmek|She *returned* home after ten years abroad.|Yurtdışında on yıl geçirdikten sonra eve döndü.|Geri gelmek ya da bir şeyi geri vermek.|return to; in return; return ticket|"return back" gereksiz tekrar; sadece "return".
+water|noun|su|Can I have a glass of *water*, please?|Bir bardak su alabilir miyim lütfen?|Su. Sayılamaz.|tap water; a glass of water|"a water" yerine "a glass / bottle of water".
+per|prep|başına, her|The tickets cost ten euros *per* person.|Biletler kişi başı on avro.|Her bir ... için.|per person; per hour; per cent|
+allow|verb|izin vermek|Smoking is not *allowed* here.|Burada sigara içmeye izin verilmiyor.|Bir şeyin yapılmasına izin vermek.|allow sb to do; be allowed to|"allow me go" yanlış; "allow me to go".
+cause|noun / verb|neden; neden olmak|The storm *caused* a lot of damage.|Fırtına büyük hasara neden oldu.|Bir şeyin olmasına yol açmak; sebep.|cause sth; the cause of; cause sb to do|
+power|noun|güç; elektrik|There was a *power* cut last night.|Dün gece elektrik kesintisi oldu.|Kuvvet, yetki ya da elektrik enerjisi.|in power; power cut; solar power|
+sit|verb|oturmak|Please *sit* down.|Lütfen oturun.|Oturmak.|sit down; sit an exam (İng.)|sit–sat–sat. "set" (yerleştirmek) ile karıştırma.
+walk|verb / noun|yürümek; yürüyüş|Let's go for a *walk* after dinner.|Yemekten sonra yürüyüşe çıkalım.|Yürümek ya da yürüyüş.|go for a walk; walk to work|
+mother|noun|anne|My *mother* is a nurse.|Annem hemşire.|Anne.|mother tongue; mother-in-law|
+among|prep|arasında (çok şey)|She was *among* the best students in her class.|Sınıfının en iyi öğrencileri arasındaydı.|Üç veya daha çok kişi/şey arasında.|among others; among friends|İki şey arasında "between", çok şey arasında "among".
+care|noun / verb|bakım; önemsemek|I don't *care* what other people think.|Başkalarının ne düşündüğü umurumda değil.|Önemsemek; "care for / take care of" bakmak.|take care of; care about; care for|"Take care" vedalaşma ifadesidir: "Kendine iyi bak".
+subject|noun|konu; ders|My favourite *subject* at school was history.|Okulda en sevdiğim ders tarihti.|Konu, okul dersi ya da cümlenin öznesi.|change the subject; subject to|
+develop|verb|geliştirmek, gelişmek|Children *develop* very quickly in their first years.|Çocuklar ilk yıllarında çok hızlı gelişir.|Büyümek, ilerlemek ya da yeni bir şey üretmek.|develop a skill; developing country|
+stay|verb / noun|kalmak|We *stayed* at a small hotel near the beach.|Plaja yakın küçük bir otelde kaldık.|Bir yerde bir süre bulunmak.|stay at / in; stay up; stay with sb|Otelde kalmak "stay at a hotel"; birinin evinde "stay with sb".
+record|noun / verb|kayıt, rekor; kaydetmek|She broke the world *record*.|Dünya rekorunu kırdı.|Kayıt ya da rekor; fiil olarak ses/görüntü kaydetmek.|break a record; keep a record; record a song|Vurgu: isim REcord, fiil reCORD.
+mind|noun / verb|zihin; aldırmak|Do you *mind* if I open the window?|Pencereyi açmamın sakıncası var mı?|Akıl; "mind" fiili "rahatsız olmak".|change your mind; make up your mind; never mind|"Do you mind…?" sorusuna "Hayır, sorun değil" demek için "No / Not at all".
+remember|verb|hatırlamak|I can't *remember* his name.|Adını hatırlayamıyorum.|Akılda tutmak ya da hatırlamak.|remember to do; remember doing|remember to do = yapmayı unutmamak; remember doing = yaptığını hatırlamak.
+past|noun / prep|geçmiş; geçerek|It's ten *past* five.|Saat beşi on geçiyor.|Geçmiş zaman; saatlerde "geçe".|in the past; walk past; half past|"passed" (geçti, fiil) ile "past" karıştırılmamalı.
+office|noun|ofis, büro|She works in an *office* in the city centre.|Şehir merkezinde bir ofiste çalışıyor.|Çalışılan yer ya da resmî görev.|head office; post office; in office|
+force|noun / verb|güç; zorlamak|Nobody *forced* you to come.|Kimse seni gelmeye zorlamadı.|Fiziksel güç; ya da birini bir şeye zorlamak.|force sb to do; air force; by force|
+grow|verb|büyümek; yetiştirmek|My grandmother *grows* tomatoes in her garden.|Babaannem bahçesinde domates yetiştirir.|Büyümek, artmak ya da bitki yetiştirmek.|grow up; grow older; grow vegetables|grow up yalnızca insanlar için "büyümek, yetişkin olmak".
+town|noun|kasaba, şehir|I grew up in a small *town* by the sea.|Deniz kenarında küçük bir kasabada büyüdüm.|Köyden büyük, şehirden küçük yerleşim yeri.|in town; town centre; hometown|
+light|noun / adj|ışık; hafif; açık (renk)|Can you turn on the *light*?|Işığı açabilir misin?|Işık; sıfat olarak hafif ya da açık renk.|turn on the light; light blue; traffic lights|
+stop|verb / noun|durmak; durak|*Stop* talking and listen!|Konuşmayı bırak ve dinle!|Durmak, bırakmak; ya da otobüs durağı.|stop doing; stop to do; bus stop|stop doing = bırakmak; stop to do = bir şey yapmak için durmak.
+several|det|birkaç|I've read that book *several* times.|O kitabı birkaç kez okudum.|İkiden fazla ama çok olmayan.|several times; several of|
+period|noun|dönem, süre|The museum is closed for a short *period*.|Müze kısa bir süre kapalı.|Belli bir zaman aralığı; Amerikan İngilizcesinde nokta işareti.|a period of time; trial period|
+class|noun|sınıf, ders|My English *class* starts at nine.|İngilizce dersim dokuzda başlıyor.|Ders, sınıf ya da toplumsal sınıf.|in class; middle class; first class|
+matter|noun / verb|mesele; önemli olmak|It doesn't *matter* if you're late.|Geç kalman önemli değil.|Konu; fiil olarak "önem taşımak".|What's the matter?; no matter what; a matter of time|
+food|noun|yiyecek, yemek|Turkish *food* is famous all over the world.|Türk yemekleri tüm dünyada ünlüdür.|Yiyecek. Genelde sayılamaz.|fast food; food poisoning|
+social|adj|sosyal, toplumsal|*Social* media has changed the way we communicate.|Sosyal medya iletişim biçimimizi değiştirdi.|Toplumla ya da insanlarla ilişkili.|social media; social life; social worker|
+require|verb|gerektirmek|This job *requires* a lot of patience.|Bu iş çok sabır gerektiriyor.|İhtiyaç duymak, şart koşmak. "need"in resmî karşılığı.|be required to; requirement|
+political|adj|siyasi|They had a long *political* discussion.|Uzun bir siyasi tartışma yaptılar.|Siyasetle ilgili.|political party; political views|
+win|verb|kazanmak (yarışma)|Our team *won* the match 2–1.|Takımımız maçı 2–1 kazandı.|Yarışma, maç ya da ödül kazanmak.|win a prize; win an election|Para kazanmak "earn money"dir; "win money" ancak piyangoda.
+decide|verb|karar vermek|We *decided* to stay at home.|Evde kalmaya karar verdik.|Seçenekler arasından seçim yapmak.|decide to do; decide on; decide whether|"decide to do" (decide doing değil).
+staff|noun|personel, çalışanlar|The hotel *staff* were very friendly.|Otel çalışanları çok güler yüzlüydü.|Bir kurumda çalışan kişilerin tümü.|staff member; teaching staff|staff toplu isimdir: "a staff" değil, "a member of staff".
+figure|noun / verb|rakam; şekil; anlamak|Sales *figures* were better than expected.|Satış rakamları beklenenden iyiydi.|Rakam, insan figürü; "figure out" anlamak, çözmek.|figure out; sales figures; public figure|
+real|adj|gerçek|Is that a *real* diamond?|O gerçek bir elmas mı?|Taklit ya da hayal olmayan.|in real life; the real reason|
+future|noun / adj|gelecek|What are your plans for the *future*?|Gelecek için planların ne?|Gelecek zaman.|in the future; in future (İng.); future plans|
+policy|noun|politika, kural|The company has a strict *policy* on overtime.|Şirketin fazla mesai konusunda katı bir politikası var.|Bir kurumun belirlediği kural ya da yol.|company policy; foreign policy|politics = siyaset; policy = belirli bir kural/strateji.
+answer|noun / verb|cevap; cevaplamak|Please *answer* all the questions.|Lütfen tüm soruları cevaplayın.|Cevap vermek ya da cevap.|answer the phone; the answer to|"answer to a question" (isim) ama fiil edatsız: "answer the question".
+laugh|verb / noun|gülmek|Everyone *laughed* at his joke.|Herkes onun şakasına güldü.|Sesli gülmek.|laugh at; burst out laughing|laugh at bazen "biriyle alay etmek" demektir.
+remain|verb|kalmak, olarak kalmak|Please *remain* seated until the plane stops.|Uçak durana kadar lütfen oturmaya devam edin.|Aynı durumda kalmak. "stay"in resmî karşılığı.|remain calm; the remaining days|
+ago|adv|önce|I moved here three years *ago*.|Buraya üç yıl önce taşındım.|Şu andan geriye doğru süre.|long ago; a week ago|ago geçmiş zamanla (past simple) kullanılır, present perfect ile değil.
+type|noun / verb|tür; yazmak (klavyede)|What *type* of music do you like?|Ne tür müzik seversin?|Tür; fiil olarak klavyede yazmak.|a type of; blood type; type a message|
+shop|noun / verb|dükkân; alışveriş yapmak|I'm going to the *shop* to buy some bread.|Ekmek almak için dükkâna gidiyorum.|Mağaza; fiil olarak alışveriş yapmak.|go shopping; shop assistant|
+security|noun|güvenlik|Airport *security* checked our bags.|Havaalanı güvenliği çantalarımızı kontrol etti.|Tehlikeden korunma ya da güvenlik görevlileri.|security guard; job security; social security|
+receive|verb|almak, teslim almak|Did you *receive* my email?|E-postamı aldın mı?|Gönderilen bir şeyi almak. "get"in resmî karşılığı.|receive a letter; receive treatment|
+note|noun / verb|not; dikkat etmek|I left a *note* on the fridge.|Buzdolabına bir not bıraktım.|Kısa yazılı mesaj; fiil olarak dikkat etmek.|take notes; note that; bank note|Derste not tutmak "take notes"; okul notu ise "grade / mark".
+minute|noun|dakika|The bus will arrive in five *minutes*.|Otobüs beş dakika içinde gelecek.|Dakika; "a minute" kısa bir süre.|wait a minute; last-minute; any minute|
+fund|noun / verb|fon; finanse etmek|The project is *funded* by the EU.|Proje AB tarafından finanse ediliyor.|Belli bir amaç için ayrılan para.|raise funds; fund a project|
+top|noun / adj|üst, tepe; en iyi|Write your name at the *top* of the page.|Adını sayfanın üstüne yaz.|En üst kısım ya da en iyi.|on top of; at the top; top ten|
+game|noun|oyun, maç|Let's play a *game* of chess.|Bir el satranç oynayalım.|Oyun ya da maç.|play a game; computer game; board game|
+involve|verb|içermek; dahil etmek|The job *involves* a lot of travelling.|İş çok seyahat içeriyor.|Bir şeyin parçası olmak ya da birini katmak.|involve doing; be involved in|involve'dan sonra fiil -ing alır: "involves travelling".
+account|noun|hesap; açıklama|I'd like to open a bank *account*.|Bir banka hesabı açmak istiyorum.|Banka/kullanıcı hesabı; olayın anlatımı.|bank account; take into account; on account of|
+half|noun|yarım, yarı|I'll be back in *half* an hour.|Yarım saat içinde döneceğim.|İkiye bölünmüş parçalardan biri.|half an hour; half past; in half|"a half hour" (ABD) ya da "half an hour" (İng.); "a half an hour" yanlış.
+history|noun|tarih|She is studying *history* at university.|Üniversitede tarih okuyor.|Geçmişin incelenmesi ya da bir şeyin geçmişi.|in history; medical history|history geçmiş olaylar; story ise anlatılan hikâye.
+create|verb|yaratmak, oluşturmak|The new factory will *create* 500 jobs.|Yeni fabrika 500 iş yaratacak.|Yeni bir şey ortaya koymak.|create jobs; create an account|
+break|verb / noun|kırmak; mola|Let's take a ten-minute *break*.|On dakikalık mola verelim.|Kırmak, bozmak; ya da kısa dinlenme.|take a break; break the law; break down|break–broke–broken.
+moment|noun|an|Could you wait a *moment*, please?|Bir dakika bekler misiniz lütfen?|Çok kısa bir zaman.|at the moment; for a moment; in a moment|at the moment = şu anda; in a moment = birazdan.
+individual|adj / noun|bireysel; birey|Each student gets *individual* attention.|Her öğrenci bireysel ilgi görüyor.|Tek bir kişiye ait; ya da kişi, birey.|individual needs; an individual|
+across|prep|karşıya, karşısında|The bank is *across* the street.|Banka caddenin karşısında.|Bir yerin bir tarafından diğerine.|across the road; come across; across the country|
+either|det / adv|ikisinden biri; de (olumsuz)|I don't like coffee, and my wife doesn't *either*.|Ben kahve sevmem, eşim de sevmez.|İkisinden biri; olumsuz cümlede "de/da".|either … or; either of|Olumlu cümlede "too", olumsuz cümlede "either": "I don't either".
+music|noun|müzik|What kind of *music* do you listen to?|Ne tür müzik dinliyorsun?|Müzik. Sayılamaz.|listen to music; live music|"a music" yanlış; "a song / a piece of music".
+further|adj / adv|daha fazla; daha ileri|For *further* information, visit our website.|Daha fazla bilgi için web sitemizi ziyaret edin.|Daha fazla ya da daha uzak.|further information; further education|
+reach|verb|ulaşmak, varmak; uzanmak|We *reached* the hotel after midnight.|Otele gece yarısından sonra vardık.|Bir yere varmak ya da bir şeye uzanmak.|reach a decision; out of reach; reach an agreement|"reach to the hotel" yanlış; reach edatsız kullanılır.
+clear|adj / verb|açık, net; temizlemek|Is everything *clear*?|Her şey anlaşıldı mı?|Anlaşılır, berrak; fiil olarak boşaltmak.|make it clear; clear the table; clear up|
+rule|noun / verb|kural; yönetmek|You have to follow the *rules*.|Kurallara uymak zorundasın.|Kural; fiil olarak bir ülkeyi yönetmek.|follow / break the rules; as a rule|
+computer|noun|bilgisayar|I spend too much time on the *computer*.|Bilgisayarda çok fazla zaman geçiriyorum.|Bilgisayar.|on the computer; computer science|
+wait|verb|beklemek|I'll *wait* for you outside.|Seni dışarıda bekleyeceğim.|Bir şeyin olmasını ya da birinin gelmesini beklemek.|wait for; can't wait to|"wait you" yanlış; "wait for you".
+sound|noun / verb|ses; gibi gelmek|That *sounds* like a great idea!|Harika bir fikir gibi geliyor!|Ses; fiil olarak "kulağa ... gelmek".|sound like; sound good; the sound of|"sound" fiilinden sonra sıfat gelir: "sounds good" ("sounds well" değil).
+team|noun|takım, ekip|Our *team* won the championship.|Takımımız şampiyonluğu kazandı.|Birlikte çalışan ya da oynayan grup.|team member; teamwork; on a team|
+along|prep / adv|boyunca|We walked *along* the beach.|Sahil boyunca yürüdük.|Bir şeyin uzunluğu boyunca; ya da birlikte.|along with; get along; come along|
+research|noun / verb|araştırma; araştırmak|She is doing *research* on climate change.|İklim değişikliği üzerine araştırma yapıyor.|Sistematik inceleme. İsim olarak sayılamaz.|do research; carry out research; research into|"a research / researches" yanlış; "a study / some research".
+appear|verb|görünmek; ortaya çıkmak|He *appears* to be very happy.|Çok mutlu görünüyor.|Ortaya çıkmak ya da öyle görünmek.|appear to be; appear on TV|
+drive|verb / noun|araba sürmek; yolculuk|Can you *drive* me to the airport?|Beni havaalanına götürebilir misin?|Araç kullanmak ya da birini araçla götürmek.|drive a car; go for a drive; drive sb crazy|drive–drove–driven.
+activity|noun|etkinlik, faaliyet|The hotel offers many *activities* for children.|Otel çocuklar için birçok etkinlik sunuyor.|Yapılan iş, etkinlik.|outdoor activities; physical activity|
+black|adj|siyah|She was wearing a *black* dress.|Siyah bir elbise giyiyordu.|Siyah renk.|black coffee; black and white|
+produce|verb|üretmek|This factory *produces* car parts.|Bu fabrika araba parçaları üretiyor.|Üretmek ya da ortaya çıkarmak.|produce food; produce results|Vurgu: fiil proDUCE, isim (tarım ürünü) PROduce.
+free|adj|özgür; ücretsiz; boş|Entry to the museum is *free*.|Müzeye giriş ücretsiz.|Ücretsiz, özgür ya da meşgul olmayan.|free time; for free; free of charge|
+general|adj|genel|In *general*, I prefer tea to coffee.|Genel olarak çayı kahveye tercih ederim.|Genel, ayrıntılı olmayan.|in general; general knowledge|
+body|noun|vücut; kurum|Exercise is good for your *body* and mind.|Egzersiz bedenine ve zihnine iyi gelir.|Vücut; resmî bir kuruluş.|human body; governing body|
+toward|prep|-e doğru (İng. towards)|She walked *toward* the door.|Kapıya doğru yürüdü.|Bir yöne doğru; birine karşı tutum.|towards the end; attitude towards|
+please|adv / verb|lütfen; memnun etmek|Could you help me, *please*?|Bana yardım eder misiniz lütfen?|Kibar rica için; fiil olarak memnun etmek.|please do; pleased to meet you|
+sense|noun|duyu; his; anlam|She has a great *sense* of humour.|Harika bir mizah anlayışı var.|Duyu, his ya da anlam.|make sense; sense of humour; common sense|"It makes sense" = mantıklı; "It has sense" yanlış.
+perhaps|adv|belki|*Perhaps* we should ask someone for directions.|Belki birine yol sormalıyız.|Belki. "maybe"den biraz daha resmî.||
+add|verb|eklemek|*Add* some salt to the soup.|Çorbaya biraz tuz ekle.|Bir şeyi başka bir şeye katmak.|add to; add up; in addition|
+everything|pron|her şey|*Everything* is ready for the party.|Parti için her şey hazır.|Her şey. Tekil fiil alır.|everything else|"Everything are" yanlış; "Everything is".
+law|noun|kanun, hukuk|It's against the *law* to drive without a licence.|Ehliyetsiz araba kullanmak kanuna aykırı.|Kanun ya da hukuk alanı.|break the law; by law; study law|
+easy|adj|kolay|The exam was *easier* than I expected.|Sınav beklediğimden kolaydı.|Zor olmayan.|take it easy; easy to use|
+sell|verb|satmak|They *sold* their house last month.|Geçen ay evlerini sattılar.|Para karşılığı vermek.|sell out; sell sth to sb; for sale|sell–sold–sold.
+full|adj|dolu; tok|The bus was *full*, so we waited for the next one.|Otobüs doluydu, bu yüzden bir sonrakini bekledik.|Dolu ya da tok.|full of; full time; full name|
+film|noun|film|Have you seen the new James Bond *film*?|Yeni James Bond filmini gördün mü?|Film. Amerikan İngilizcesinde daha çok "movie".|watch a film; film star|
+model|noun|model; örnek|This is the latest *model* of the phone.|Bu, telefonun en yeni modeli.|Model, örnek ya da manken.|role model; model of|
+war|noun|savaş|My grandfather never talked about the *war*.|Dedem savaştan hiç söz etmezdi.|Savaş.|at war; civil war; world war|
+forward|adv|ileri|I'm looking *forward* to seeing you.|Seni görmeyi dört gözle bekliyorum.|İleriye doğru.|look forward to; move forward|"look forward to + -ing": "to seeing you" ("to see you" yanlış).
+himself|pron|kendisi (erkek)|He hurt *himself* while playing football.|Futbol oynarken kendini yaraladı.|Dönüşlü zamir: kendini, kendisi.|by himself|
+maybe|adv|belki|*Maybe* we can meet tomorrow.|Belki yarın buluşabiliriz.|Belki. Günlük dil.||"maybe" (belki) bitişik; "may be" ise fiil: "It may be late".
+design|noun / verb|tasarım; tasarlamak|She *designs* clothes for a famous brand.|Ünlü bir marka için kıyafet tasarlıyor.|Bir şeyin planı ya da görünüşü; tasarlamak.|graphic design; designed for|
+morning|noun|sabah|I go running every *morning*.|Her sabah koşuya çıkarım.|Sabah.|in the morning; on Monday morning; this morning|"in the morning" ama "on Monday morning".
+pass|verb|geçmek|Did you *pass* your driving test?|Ehliyet sınavını geçtin mi?|Geçmek, sınavı geçmek ya da birine uzatmak.|pass an exam; pass the salt; pass by|"Sınava girmek" take, "sınavı geçmek" pass.
+condition|noun|durum; koşul|The car is in very good *condition*.|Araba çok iyi durumda.|Bir şeyin durumu ya da şart.|on condition that; in good condition; weather conditions|
+near|prep / adj|yakın|Is there a pharmacy *near* here?|Buralarda eczane var mı?|Yakın.|near here; in the near future|"near to" da olur ama genelde sadece "near".
+door|noun|kapı|Please close the *door* behind you.|Lütfen arkanızdan kapıyı kapatın.|Kapı.|front door; next door; door to door|
+human|adj / noun|insan|*Human* rights must be protected.|İnsan hakları korunmalıdır.|İnsan ya da insana ait.|human being; human rights; human nature|
+above|prep|üstünde, yukarısında|The picture hangs *above* the sofa.|Tablo kanepenin üstünde asılı.|Bir şeyden daha yüksekte.|above all; above average|above temas etmeden yukarıda; on ise üzerinde (temas).
+available|adj|mevcut, müsait|Is this room *available* tonight?|Bu oda bu gece müsait mi?|Kullanılabilir, alınabilir ya da müsait.|available for; make sth available|
+position|noun|konum; pozisyon, görev|She applied for the *position* of manager.|Müdürlük pozisyonuna başvurdu.|Yer, duruş ya da bir işteki görev.|in a position to; job position|
