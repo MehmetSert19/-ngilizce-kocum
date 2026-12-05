@@ -21,7 +21,7 @@ annual|adj|yıllık|The *annual* meeting is in May.|Yıllık toplantı mayısta.
 prevent|verb|önlemek|Washing your hands helps *prevent* illness.|Ellerini yıkamak hastalığı önlemeye yardım eder.|Bir şeyin olmasını engellemek.|prevent sb from doing|"prevent sb to do" yanlış.
 rich|adj|zengin|Oranges are *rich* in vitamin C.|Portakal C vitamini bakımından zengin.|Zengin ya da bol.|rich in|
 block|noun / verb|blok; engellemek|A fallen tree *blocked* the road.|Devrilen bir ağaç yolu kapattı.|Blok ya da engellemek.|block of flats|
-payment|noun|ödeme|Payment is due at the end of the month.|Ödeme ay sonunda yapılmalı.|Ödeme.|make a payment|
+payment|noun|ödeme|*Payment* is due at the end of the month.|Ödeme ay sonunda yapılmalı.|Ödeme.|make a payment|
 collection|noun|koleksiyon; toplama|He has a large *collection* of stamps.|Geniş bir pul koleksiyonu var.|Toplanmış şeyler ya da toplama işi.|
 advice|noun|tavsiye|Can I give you some *advice*?|Sana bir tavsiye verebilir miyim?|Öğüt. Sayılamaz.|a piece of advice|"an advice / advices" yanlış; fiil "advise".
 remove|verb|kaldırmak, çıkarmak|Please *remove* your shoes.|Lütfen ayakkabılarınızı çıkarın.|Ortadan kaldırmak. Resmî.|
