@@ -1,0 +1,200 @@
+routine|noun|rutin|Exercise is part of my daily *routine*.|Egzersiz günlük rutinimin parçası.|Düzenli alışkanlık.|
+cake|noun|pasta, kek|She made a chocolate *cake*.|Çikolatalı pasta yaptı.|Pasta.|
+efficiency|noun|verimlilik|We need to improve *efficiency*.|Verimliliği artırmamız gerek.|Verimlilik.|
+membership|noun|üyelik|Gym *membership* costs 40 euros a month.|Spor salonu üyeliği ayda 40 avro.|Üyelik.|
+smooth|adj|pürüzsüz; sorunsuz|The flight was very *smooth*.|Uçuş çok sorunsuzdu.|Düz, kesintisiz.|smoothly|
+portion|noun|porsiyon; pay|The *portions* here are huge.|Buradaki porsiyonlar devasa.|Pay.|
+mirror|noun|ayna|She looked in the *mirror*.|Aynaya baktı.|Ayna.|
+resort|noun|tatil yeri|We stayed at a beach *resort*.|Bir sahil tatil köyünde kaldık.|Tatil yeri; "last resort" son çare.|
+withdraw|verb|çekmek; geri çekilmek|I need to *withdraw* some cash.|Biraz nakit çekmem gerek.|Para çekmek ya da çekilmek.|withdraw–withdrew–withdrawn|
+resistance|noun|direnç|There was strong *resistance* to the change.|Değişikliğe güçlü bir direnç vardı.|Karşı koyma.|
+giant|adj / noun|dev|A *giant* wave hit the boat.|Dev bir dalga tekneye çarptı.|Çok büyük.|
+bid|noun / verb|teklif; girişim|They made a *bid* for the company.|Şirket için teklif verdiler.|Fiyat teklifi.|
+naturally|adv|doğal olarak|*Naturally*, I was disappointed.|Doğal olarak hayal kırıklığına uğradım.|Doğal biçimde; elbette.|
+summary|noun|özet|Write a short *summary* of the text.|Metnin kısa bir özetini yaz.|Özet.|
+radical|adj|köklü, radikal|We need *radical* change.|Köklü bir değişikliğe ihtiyacımız var.|Temelden.|
+tune|noun / verb|ezgi; akort etmek|I can't get that *tune* out of my head.|O ezgiyi kafamdan atamıyorum.|Melodi.|
+van|noun|minibüs, kamyonet|They moved house with a small *van*.|Küçük bir kamyonetle taşındılar.|Kamyonet.|
+mutual|adj|karşılıklı|We have *mutual* respect.|Karşılıklı saygımız var.|Karşılıklı.|mutual friend|
+boot|noun|bot; bagaj (İng.)|Put the bags in the *boot*.|Çantaları bagaja koy.|Bot ya da araba bagajı.|
+fascinate|verb|büyülemek|History *fascinates* me.|Tarih beni büyülüyor.|Çok ilgisini çekmek.|fascinating|
+entitle|verb|hak vermek|You are *entitled* to a refund.|Para iadesi hakkınız var.|Hak tanımak.|be entitled to|
+god|noun|tanrı|They prayed to *God*.|Tanrı'ya dua ettiler.|Tanrı.|
+broadcast|verb / noun|yayınlamak|The match will be *broadcast* live.|Maç canlı yayınlanacak.|Radyo/TV yayını.|
+singer|noun|şarkıcı|She's a famous *singer*.|Ünlü bir şarkıcı.|Şarkıcı.|
+platform|noun|peron; platform|The train leaves from *platform* 3.|Tren 3. perondan kalkıyor.|Peron ya da platform.|
+whenever|conj|ne zaman ... -se|Call me *whenever* you like.|İstediğin zaman ara.|Her ne zaman.|
+apartment|noun|daire (ABD)|They rent an *apartment* downtown.|Şehir merkezinde bir daire kiralıyorlar.|Daire (İng. flat).||"apartment" bina değil, dairedir; bina "block of flats".
+conventional|adj|geleneksel|She prefers *conventional* medicine.|Geleneksel tıbbı tercih ediyor.|Alışılmış.|
+independence|noun|bağımsızlık|The country gained *independence* in 1960.|Ülke 1960'ta bağımsızlığını kazandı.|Bağımsızlık.|
+reverse|verb / noun|tersine çevirmek|You can't *reverse* the decision.|Kararı tersine çeviremezsin.|Geri almak.|
+illustration|noun|resim, örnek|The book has beautiful *illustrations*.|Kitabın güzel resimleri var.|Resim ya da açıklayıcı örnek.|
+loud|adj|yüksek sesli|The music is too *loud*.|Müzik çok yüksek.|Gürültülü.|
+loose|adj|bol, gevşek|These trousers are too *loose*.|Bu pantolon çok bol.|Gevşek.||loose (gevşek, /luːs/) ≠ lose (kaybetmek).
+quantity|noun|miktar|We bought food in large *quantities*.|Bol miktarda yiyecek aldık.|Miktar.|
+poem|noun|şiir|She wrote a *poem* for her mother.|Annesi için bir şiir yazdı.|Şiir.|
+damn|interj|kahretsin|*Damn*! I missed the bus.|Kahretsin! Otobüsü kaçırdım.|Kızgınlık ünlemi (kaba).||Resmî ortamda kullanma.
+pose|verb|oluşturmak; poz vermek|Smoking *poses* a serious health risk.|Sigara ciddi bir sağlık riski oluşturur.|Teşkil etmek.|pose a threat|
+depth|noun|derinlik|What's the *depth* of the pool?|Havuzun derinliği ne?|Derinlik.|in depth|
+significance|noun|önem|The *significance* of the discovery is huge.|Keşfin önemi çok büyük.|Anlam, önem.|
+planet|noun|gezegen|We must protect our *planet*.|Gezegenimizi korumalıyız.|Gezegen.|
+iron|noun / verb|demir; ütülemek|I need to *iron* my shirt.|Gömleğimi ütülemem gerek.|Demir ya da ütü. r okunmaz: /ˈaɪən/.|
+gradually|adv|yavaş yavaş|My English is *gradually* improving.|İngilizcem yavaş yavaş gelişiyor.|Kademeli olarak.|
+approval|noun|onay|We need the manager's *approval*.|Müdürün onayına ihtiyacımız var.|Onay.|
+evaluation|noun|değerlendirme|The *evaluation* will take a week.|Değerlendirme bir hafta sürecek.|Değerlendirme.|
+wealth|noun|zenginlik|Health is more important than *wealth*.|Sağlık zenginlikten daha önemlidir.|Servet.|
+visual|adj|görsel|She has a good *visual* memory.|Görsel hafızası iyi.|Görmeyle ilgili.|
+consult|verb|danışmak|*Consult* your doctor first.|Önce doktoruna danış.|Fikir almak.|
+sponsor|noun / verb|sponsor|The event is *sponsored* by a bank.|Etkinliğin sponsoru bir banka.|Destekçi.|
+stupid|adj|aptal|That was a *stupid* mistake.|Aptalca bir hataydı.|Akılsız.|
+trap|noun / verb|tuzak|Don't fall into the *trap*.|Tuzağa düşme.|Tuzak.|
+badly|adv|kötü; çok|He was *badly* injured.|Ağır yaralandı.|Kötü biçimde.|
+log|noun / verb|kütük; kayıt|*Log* in with your password.|Şifrenle giriş yap.|Kayıt; "log in" oturum açmak.|log in / out|
+crazy|adj|deli|You're *crazy*!|Sen delisin!|Çılgın.|crazy about|
+adjust|verb|ayarlamak; uyum sağlamak|You can *adjust* the seat.|Koltuğu ayarlayabilirsin.|Ayar yapmak.|adjust to|
+dirty|adj|kirli|Your shoes are *dirty*.|Ayakkabıların kirli.|Kirli.|
+zero|number|sıfır|It's *zero* degrees outside.|Dışarısı sıfır derece.|Sıfır.|
+gaze|verb / noun|dikkatle bakmak|She *gazed* at the sea.|Denize daldı.|Uzun uzun bakmak.|
+button|noun|düğme|Press the red *button*.|Kırmızı düğmeye bas.|Düğme.|
+extraordinary|adj|olağanüstü|She has an *extraordinary* voice.|Olağanüstü bir sesi var.|Sıra dışı.|
+hesitate|verb|tereddüt etmek|Don't *hesitate* to call me.|Beni aramaktan çekinme.|Duraksamak.|
+establishment|noun|kuruluş|It's a well-known *establishment*.|Tanınmış bir kuruluş.|Kurum.|
+creative|adj|yaratıcı|She's very *creative*.|Çok yaratıcı.|Yaratıcı.|
+constantly|adv|sürekli|He's *constantly* complaining.|Sürekli şikâyet ediyor.|Hep.|
+probability|noun|olasılık|What's the *probability* of rain?|Yağmur olasılığı nedir?|İhtimal.|
+vegetable|noun|sebze|Eat more *vegetables*.|Daha çok sebze ye.|Sebze.|
+alcohol|noun|alkol|He doesn't drink *alcohol*.|Alkol içmez.|Alkol.|
+remarkable|adj|dikkate değer|She made *remarkable* progress.|Dikkate değer bir ilerleme kaydetti.|Şaşırtıcı derecede iyi.|
+throat|noun|boğaz|I have a sore *throat*.|Boğazım ağrıyor.|Boğaz.|
+dependent|adj|bağımlı|Children are *dependent* on their parents.|Çocuklar anne babalarına bağımlıdır.|Bağlı.|dependent on|
+steel|noun|çelik|The bridge is made of *steel*.|Köprü çelikten.|Çelik.|
+sustain|verb|sürdürmek|We can't *sustain* this pace.|Bu tempoyu sürdüremeyiz.|Devam ettirmek.|sustainable|
+ally|noun|müttefik|The two countries are close *allies*.|İki ülke yakın müttefik.|Müttefik.|
+ethnic|adj|etnik|The city has many *ethnic* groups.|Şehirde birçok etnik grup var.|Etnik.|
+pleasant|adj|hoş|We had a *pleasant* evening.|Hoş bir akşam geçirdik.|Keyifli.|
+exceed|verb|aşmak|Don't *exceed* the speed limit.|Hız sınırını aşma.|Geçmek.|
+historian|noun|tarihçi|She is a *historian*.|Tarihçi.|Tarihçi.|
+sugar|noun|şeker|No *sugar*, please.|Şekersiz lütfen.|Şeker.|
+brilliant|adj|parlak; harika|That's a *brilliant* idea!|Harika bir fikir!|Çok zeki ya da harika.|
+involvement|noun|katılım|Parents' *involvement* helps children learn.|Ebeveyn katılımı çocukların öğrenmesine yardım eder.|Dahil olma.|
+philosophy|noun|felsefe|She studied *philosophy*.|Felsefe okudu.|Felsefe.|
+hypothesis|noun|hipotez|The results support the *hypothesis*.|Sonuçlar hipotezi destekliyor.|Varsayım. Çoğulu hypotheses.|
+bread|noun|ekmek|Buy some *bread* on your way home.|Eve gelirken ekmek al.|Ekmek. Sayılamaz.|a loaf of bread|
+drag|verb|sürüklemek|*Drag* the file into the folder.|Dosyayı klasöre sürükle.|Çekmek.|
+edit|verb|düzenlemek|Can you *edit* my essay?|Makalemi düzenleyebilir misin?|Metni düzeltmek.|
+inner|adj|iç|She has great *inner* strength.|Büyük bir iç gücü var.|İçteki.|
+statistic|noun|istatistik|*Statistics* show crime is falling.|İstatistikler suçun azaldığını gösteriyor.|İstatistik.|
+liability|noun|sorumluluk; yük|The company accepted *liability* for the accident.|Şirket kazanın sorumluluğunu kabul etti.|Hukuki sorumluluk.|
+anticipate|verb|öngörmek|We don't *anticipate* any problems.|Herhangi bir sorun öngörmüyoruz.|Önceden beklemek.|
+league|noun|lig|Our team is top of the *league*.|Takımımız ligin zirvesinde.|Lig.|
+seal|verb / noun|mühürlemek; fok|*Seal* the envelope.|Zarfı kapat.|Kapatmak; fok balığı.|
+grab|verb|kapmak|*Grab* your coat, let's go!|Paltonu kap, gidelim!|Hızla almak.|grab a bite|
+flood|noun / verb|sel|The *flood* destroyed many homes.|Sel birçok evi yok etti.|Su baskını.|
+compensation|noun|tazminat|They received *compensation* for the damage.|Hasar için tazminat aldılar.|Telafi.|
+segment|noun|bölüm|This *segment* of the market is growing.|Pazarın bu kesimi büyüyor.|Parça.|
+compound|noun|bileşik; site|Water is a chemical *compound*.|Su kimyasal bir bileşiktir.|Bileşik.|
+occasionally|adv|ara sıra|I *occasionally* eat fast food.|Ara sıra fast food yerim.|Bazen.|
+spin|verb|dönmek|The wheel *spun* quickly.|Tekerlek hızla döndü.|Dönmek.|
+desert|noun|çöl|The Sahara is a huge *desert*.|Sahra devasa bir çöldür.|Çöl.||desert (çöl) ≠ dessert (tatlı).
+operator|noun|operatör|Call the *operator* for help.|Yardım için operatörü ara.|Operatör.|
+tower|noun|kule|We climbed the Galata *Tower*.|Galata Kulesi'ne çıktık.|Kule.|
+newly|adv|yeni|They're a *newly* married couple.|Yeni evli bir çift.|Yakın zamanda.|
+paragraph|noun|paragraf|Read the first *paragraph*.|İlk paragrafı oku.|Paragraf.|
+advocate|verb / noun|savunmak; savunucu|She *advocates* free education.|Ücretsiz eğitimi savunuyor.|Desteklemek.|
+bath|noun|banyo, küvet|I'll have a hot *bath*.|Sıcak bir banyo yapacağım.|Küvet ya da banyo yapma.|
+blind|adj|kör|He went *blind* in old age.|Yaşlılıkta kör oldu.|Görmeyen.|
+confident|adj|kendinden emin|She's *confident* about the exam.|Sınav konusunda kendinden emin.|Özgüvenli.|
+overcome|verb|üstesinden gelmek|She *overcame* her fear of flying.|Uçma korkusunu yendi.|Yenmek.|
+briefly|adv|kısaca|Tell me *briefly* what happened.|Ne olduğunu kısaca anlat.|Kısa olarak.|
+pure|adj|saf|The water is *pure*.|Su saf.|Katışıksız.|
+regularly|adv|düzenli olarak|She goes to the gym *regularly*.|Düzenli olarak spor salonuna gidiyor.|Düzenli.|
+counsel|verb / noun|danışmanlık; avukat|She *counsels* young people.|Gençlere danışmanlık yapıyor.|Tavsiye vermek.|
+disturb|verb|rahatsız etmek|Please do not *disturb*.|Lütfen rahatsız etmeyin.|Rahatsız etmek.|
+burden|noun|yük|I don't want to be a *burden*.|Yük olmak istemiyorum.|Ağır yük.|
+silent|adj|sessiz|The room was completely *silent*.|Oda tamamen sessizdi.|Sessiz.|
+behave|verb|davranmak|*Behave* yourself!|Uslu dur!|Davranmak.|
+tap|noun / verb|musluk; hafifçe vurmak|Turn off the *tap*.|Musluğu kapat.|Musluk (İng.); dokunmak.|
+alarm|noun|alarm|I set my *alarm* for six.|Alarmımı altıya kurdum.|Alarm.|
+fantastic|adj|harika|We had a *fantastic* holiday.|Harika bir tatil geçirdik.|Mükemmel.|
+valley|noun|vadi|The village is in a green *valley*.|Köy yeşil bir vadide.|Vadi.|
+preference|noun|tercih|Do you have a *preference*?|Bir tercihin var mı?|Tercih.|
+discovery|noun|keşif|It was an important scientific *discovery*.|Önemli bir bilimsel keşifti.|Keşif.|
+dare|verb|cesaret etmek|How *dare* you!|Ne cüretle!|Cesaret etmek.|
+skirt|noun|etek|She wore a long *skirt*.|Uzun bir etek giydi.|Etek.|
+eastern|adj|doğu|*Eastern* Turkey is very cold in winter.|Doğu Türkiye kışın çok soğuk.|Doğudaki.|
+poverty|noun|yoksulluk|Many people live in *poverty*.|Birçok insan yoksulluk içinde yaşıyor.|Fakirlik.|
+registration|noun|kayıt|*Registration* closes on Friday.|Kayıt cuma günü kapanıyor.|Kayıt.|
+cigarette|noun|sigara|He smokes ten *cigarettes* a day.|Günde on sigara içiyor.|Sigara.|
+criticize|verb|eleştirmek|Don't *criticize* him in public.|Onu herkesin önünde eleştirme.|Eleştirmek (İng. criticise).|
+bowl|noun|kase|A *bowl* of soup, please.|Bir kase çorba lütfen.|Kase.|
+cousin|noun|kuzen|My *cousin* lives in Izmir.|Kuzenim İzmir'de yaşıyor.|Kuzen.|
+offense|noun|suç; gücenme (İng. offence)|No *offense*, but I disagree.|Alınma ama katılmıyorum.|Suç ya da kırgınlık.|take offence|
+clause|noun|madde; yan cümle|Read every *clause* in the contract.|Sözleşmedeki her maddeyi oku.|Madde ya da cümlecik.|
+impress|verb|etkilemek|Her English *impressed* me.|İngilizcesi beni etkiledi.|Hayran bırakmak.|impressed; impressive|
+jury|noun|jüri|The *jury* found him guilty.|Jüri onu suçlu buldu.|Jüri.|
+venture|noun|girişim|It's a new business *venture*.|Yeni bir iş girişimi.|Riskli girişim.|
+virus|noun|virüs|The *virus* spread quickly.|Virüs hızla yayıldı.|Virüs.|
+anxiety|noun|kaygı|She suffers from *anxiety*.|Kaygı bozukluğu yaşıyor.|Endişe.|
+illegal|adj|yasa dışı|It's *illegal* to park here.|Buraya park etmek yasa dışı.|Kanuna aykırı.|
+wrap|verb|sarmak|She *wrapped* the gift.|Hediyeyi paketledi.|Paketlemek.|
+harm|noun / verb|zarar|A little rain won't do any *harm*.|Biraz yağmur zarar vermez.|Zarar.|harmful|
+survival|noun|hayatta kalma|The *survival* of the species is at risk.|Türün hayatta kalması tehlikede.|Sağ kalma.|
+teenager|noun|genç (13–19)|My son is a *teenager* now.|Oğlum artık bir genç.|Ergen.|
+specialize|verb|uzmanlaşmak|She *specializes* in children's books.|Çocuk kitapları konusunda uzmanlaşmış.|Uzmanlaşmak.|specialize in|
+moderate|adj|ılımlı, orta|*Moderate* exercise is good for you.|Orta düzeyde egzersiz sana iyi gelir.|Aşırı olmayan.|
+limitation|noun|sınırlama|Every method has its *limitations*.|Her yöntemin sınırlılıkları vardır.|Kısıt.|
+modify|verb|değiştirmek|We *modified* the plan slightly.|Planı biraz değiştirdik.|Değişiklik yapmak.|
+accurate|adj|doğru, kesin|The information is *accurate*.|Bilgi doğru.|Hatasız.|
+angle|noun|açı|Look at it from a different *angle*.|Ona farklı bir açıdan bak.|Açı.|
+comprehensive|adj|kapsamlı|It's a *comprehensive* guide.|Kapsamlı bir rehber.|Her şeyi içeren.|
+rival|noun|rakip|They are old *rivals*.|Eski rakipler.|Rakip.|
+adequate|adj|yeterli|The salary is *adequate*.|Maaş yeterli.|Yeterli.|
+universal|adj|evrensel|Music is a *universal* language.|Müzik evrensel bir dildir.|Herkes için.|
+tourism|noun|turizm|*Tourism* is important for the economy.|Turizm ekonomi için önemli.|Turizm.|
+chest|noun|göğüs; sandık|I have a pain in my *chest*.|Göğsümde ağrı var.|Göğüs.|
+expenditure|noun|harcama|Government *expenditure* on health has risen.|Devletin sağlık harcaması arttı.|Gider (resmî).|
+margin|noun|kenar boşluğu; fark|Write notes in the *margin*.|Kenar boşluğuna not al.|Kenar ya da fark.|
+recovery|noun|iyileşme|I wish you a quick *recovery*.|Sana geçmiş olsun, çabuk iyileş.|İyileşme.|
+mount|verb|artmak; binmek|Pressure is *mounting*.|Baskı artıyor.|Artmak.|
+mate|noun|arkadaş|He's my best *mate*.|O benim en iyi arkadaşım.|Arkadaş (İng. günlük).|
+admire|verb|hayran olmak|I *admire* your courage.|Cesaretine hayranım.|Takdir etmek.|
+gesture|noun|jest, el hareketi|It was a kind *gesture*.|Nazik bir jestti.|Hareket ya da jest.|
+musician|noun|müzisyen|He's a talented *musician*.|Yetenekli bir müzisyen.|Müzisyen.|
+rapid|adj|hızlı|There has been *rapid* growth.|Hızlı bir büyüme oldu.|Çabuk.|
+stair|noun|merdiven basamağı|She ran up the *stairs*.|Merdivenlerden koşarak çıktı.|Basamak; çoğulu merdiven.|
+charm|noun|çekicilik|The village has a lot of *charm*.|Köyün çok cazibesi var.|Çekicilik.|
+slave|noun|köle|He works like a *slave*.|Köle gibi çalışıyor.|Köle.|
+scare|verb|korkutmak|You *scared* me!|Beni korkuttun!|Korkutmak.|scared of|
+amendment|noun|değişiklik|They made an *amendment* to the law.|Yasada değişiklik yaptılar.|Yasa değişikliği.|
+incentive|noun|teşvik|There's no *incentive* to save money.|Para biriktirmek için teşvik yok.|Özendirici.|
+format|noun|biçim|What *format* is the file?|Dosya hangi biçimde?|Biçim.|
+consultant|noun|danışman|She works as a management *consultant*.|Yönetim danışmanı olarak çalışıyor.|Danışman.|
+deficit|noun|açık|The budget *deficit* is growing.|Bütçe açığı büyüyor.|Açık.|
+mortgage|noun|konut kredisi|They took out a *mortgage*.|Konut kredisi çektiler.|Ev kredisi. t okunmaz.|
+abstract|adj|soyut|"Freedom" is an *abstract* noun.|"Özgürlük" soyut bir isimdir.|Soyut; isim olarak makale özeti.|
+overseas|adv / adj|yurtdışı|She works *overseas*.|Yurtdışında çalışıyor.|Denizaşırı.|
+literary|adj|edebî|It's a *literary* magazine.|Edebî bir dergi.|Edebiyatla ilgili.|
+experimental|adj|deneysel|The drug is still *experimental*.|İlaç hâlâ deneysel.|Deneme aşamasında.|
+architecture|noun|mimari|I love Ottoman *architecture*.|Osmanlı mimarisini çok severim.|Mimarlık.|
+possess|verb|sahip olmak|He *possesses* great talent.|Büyük bir yeteneğe sahip.|Sahip olmak (resmî).|
+dig|verb|kazmak|The dog is *digging* a hole.|Köpek çukur kazıyor.|Kazmak.|dig–dug–dug|
+opponent|noun|rakip|She beat her *opponent* easily.|Rakibini kolayca yendi.|Karşı taraf.|
+evolution|noun|evrim|The theory of *evolution*|Evrim teorisi|Evrim, gelişme.|
+versus|prep|karşı|Turkey *versus* Spain|Türkiye – İspanya|Karşı (vs.).|
+lend|verb|ödünç vermek|Can you *lend* me your car?|Arabanı bana ödünç verir misin?|Ödünç vermek.|lend–lent–lent|lend (vermek) ≠ borrow (almak).
+custom|noun|gelenek|It's a local *custom*.|Yerel bir gelenek.|Âdet; customs = gümrük.|
+keen|adj|hevesli|She's *keen* on tennis.|Tenise meraklı.|İstekli.|keen on|
+translate|verb|çevirmek|Can you *translate* this into Turkish?|Bunu Türkçeye çevirebilir misin?|Tercüme etmek.|translate into|
+cough|verb / noun|öksürmek|He has a bad *cough*.|Kötü bir öksürüğü var.|Öksürük. /kɒf/|
+distinct|adj|belirgin, ayrı|There's a *distinct* smell of gas.|Belirgin bir gaz kokusu var.|Açıkça farklı.|
+rough|adj|pürüzlü; kaba|The sea is *rough* today.|Deniz bugün dalgalı.|Pürüzlü, sert ya da yaklaşık.|rough idea|
+surgery|noun|ameliyat|He needs *surgery* on his knee.|Dizinden ameliyat olması gerek.|Cerrahi.|
+buyer|noun|alıcı|We found a *buyer* for the house.|Ev için bir alıcı bulduk.|Satın alan.|
+burst|verb|patlamak|The balloon *burst*.|Balon patladı.|Patlamak.|burst into tears|
+pen|noun|kalem|Can I borrow a *pen*?|Bir kalem ödünç alabilir miyim?|Tükenmez kalem.|
+quietly|adv|sessizce|She closed the door *quietly*.|Kapıyı sessizce kapattı.|Sessizce.|
+laboratory|noun|laboratuvar|She works in a *laboratory*.|Bir laboratuvarda çalışıyor.|Laboratuvar (lab).|
+tube|noun|tüp; metro (Londra)|We took the *tube* to Oxford Street.|Oxford Caddesi'ne metroyla gittik.|Boru ya da Londra metrosu.|
+capability|noun|yetenek, kapasite|The phone has video *capability*.|Telefonun video özelliği var.|Kapasite.|
+province|noun|il|Konya is a large *province*.|Konya büyük bir il.|İl.|
+twin|noun|ikiz|She has a *twin* sister.|İkiz kız kardeşi var.|İkiz.|
